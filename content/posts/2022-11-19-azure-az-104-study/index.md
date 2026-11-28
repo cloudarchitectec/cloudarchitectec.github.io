@@ -1,5 +1,6 @@
 ---
 title: "微軟 Azure 雲端證照: AZ-104 Azure Administrator Associate 40 小時準備攻略"
+seoTitle: "AZ-104 Azure Administrator Associate 40 小時準備攻略"
 date: 2022-11-19
 slug: "2022-11-19-azure-az-104-study"
 cover:

@@ -1,5 +1,6 @@
 ---
 title: "澳洲 FAANG — 微軟員工福利大公開"
+description: "身為澳洲微軟員工有哪些福利？先比較 Google、AWS 與微軟的辦公室環境，再逐項介紹微軟在澳洲提供的員工福利。"
 date: 2023-01-28
 slug: "2023-01-28-faang-benefits"
 cover:

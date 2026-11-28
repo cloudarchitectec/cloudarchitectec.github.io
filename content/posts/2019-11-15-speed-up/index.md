@@ -5,7 +5,7 @@ date: 2019-11-15
 slug: "2019-11-15-speed-up"
 images: ['']
 categories: ["轉職工程師日記"]
-tags: ["程式訓練營", "Coding Bootcamp"]
+tags: ["Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
 draft: true
 ---

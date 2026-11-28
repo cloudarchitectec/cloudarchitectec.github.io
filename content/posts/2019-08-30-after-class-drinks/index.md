@@ -1,6 +1,7 @@
 ---
 
 title: "[轉職工程師日記]： 2019.08.30 下課後跟同學們一起喝一杯～"
+description: "轉職工程師日記：bootcamp 第二週週五，參加老師的課後複習班，發現基本功沒打好就寫不出練習題，見證同學 30 秒解題，下課後再和同學們一起喝一杯。"
 date: 2019-08-30
 slug: "2019-08-30-after-class-drinks"
 cover:
@@ -12,7 +13,7 @@ cover:
     photo_url: "https://unsplash.com/photos/three-clear-glass-cups-with-juice-xBFTjrMIC0c"
 images: ["images/xBFTjrMIC0c-unsplash.jpg"]
 categories: ["轉職工程師日記"]
-tags: ["程式訓練營", "Coding Bootcamp"]
+tags: ["Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
 ---
 

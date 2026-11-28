@@ -1,6 +1,8 @@
 ---
 
 title: "[微軟雲端架構師 (Solution Architect) 職位解析] 5：Sales Pipeline Management"
+description: "微軟雲端架構師職位解析最終章：Sales Pipeline Management。說明雲端架構師如何管理銷售管線、執行上的困難、成本估算，以及日常工作時間分配。"
+seoTitle: "微軟雲端架構師職位解析 5：Sales Pipeline Management"
 date: 2023-07-28
 slug: "2023-07-28-ms-csa-5"
 cover:

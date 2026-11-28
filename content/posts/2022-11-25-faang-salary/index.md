@@ -1,5 +1,6 @@
 ---
 title: "科技大廠 FAANG 的薪資結構解析: 澳洲亞馬遜新鮮人年薪價值 230 萬台幣!?"
+description: "解析科技大廠 FAANG 的薪資結構，以澳洲 Amazon/AWS 新鮮人為例，說明 base salary、superannuation、簽約金與 RSU 股票的組成，以及年薪換算約 230 萬台幣的由來。"
 date: 2022-11-25
 slug: "2022-11-25-faang-salary"
 cover:
@@ -11,8 +12,7 @@ cover:
     photo_url: "https://unsplash.com/photos/assorted-australian-dollar-banknotes-uXHIdfSKPiw"
 images: ["images/uXHIdfSKPiw-unsplash.jpg"]
 categories: ["澳洲職場"]
-tags: ["科技業", "澳洲職場", "薪資"]
-
+tags: ["科技業", "薪資"]
 ---
 
 * * *

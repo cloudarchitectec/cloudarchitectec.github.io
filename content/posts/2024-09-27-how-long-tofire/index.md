@@ -1,6 +1,7 @@
 ---
 
 title: "[好想要退休]：我與退休之間的距離：澳洲工程師是否比台灣更容易達成財務自由 (FIRE)？"
+description: "澳洲工程師比台灣更容易達成財務自由嗎？從我的房貸與投資房經驗出發，反思投資策略，並用 FIRE 運動的 4% 法則估算我與退休之間的距離。"
 date: 2024-09-27
 slug: "2024-09-27-how-long-tofire"
 cover:
@@ -12,7 +13,7 @@ cover:
     photo_url: "https://unsplash.com"
 images: ['images/medium-0*6FlTC363YDM-gs_Z.jpg', 'images/medium-1*rkIptS4JB3s25EeI8Z9KsA.png', 'images/medium-1*tILRbx_NtxQzJL_kx31oQg.png', 'images/medium-1*0zV01KykJx7kRSEZfgZgsA.png']
 categories: ["投資理財"]
-tags: ["好想要退休", "FIRE", "退休規劃"]
+tags: ["FIRE", "退休規劃"]
 episodeseries: ["好想要退休"]
 ---
 

@@ -12,7 +12,7 @@ cover:
     photo_url: "https://unsplash.com/photos/calm-of-water-under-golden-hour-Hn-51uPiyBc"
 images: ["images/Hn-51uPiyBc-unsplash.jpg"]
 categories: ["轉職工程師日記"]
-tags: ["程式訓練營", "Coding Bootcamp"]
+tags: ["Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
 ---
 

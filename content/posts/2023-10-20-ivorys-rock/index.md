@@ -19,13 +19,13 @@ tags: ["澳洲旅遊","布里斯本"]
 
 營地是距離我們家開車約 1.5 小時，在布里斯本西南邊的 Ivory’s Rocks: <https://www.ivorysrock.org.au/>
 
-![](images/medium-1*QHL554_H2WPCApfkYPymuA.jpg)
+![Ivory’s Rock 營地一角](images/medium-1*QHL554_H2WPCApfkYPymuA.jpg)
 
 *營地一角*
 
 由於我們不想在還沒有確定自己是否喜歡露營前投資太多設備，所以沒有買帳篷，而是選擇住貨櫃屋(cabin)裡。
 
-![](images/medium-1*EdUTjlQcoOL7Bl5YLSQlgg.jpg)
+![營地小屋與我的 i30](images/medium-1*EdUTjlQcoOL7Bl5YLSQlgg.jpg)
 
 *小屋與我的 i30*
 
@@ -38,8 +38,8 @@ tags: ["澳洲旅遊","布里斯本"]
 這是一個超級大的華人露營團，加起來大概有 20–30 個人，還有各種年紀的大小朋友(小朋友基本上都是移民二代，完全都是英文溝通)。在這趟旅程中也觀察到不同家庭的教育方式，以及體會到移民一代與二代之間微妙的家庭關係，覺得很有趣。
 
 {{< gallery cols="2" >}}
-{{< figure src="images/medium-1*TEbFVZ6ST0uyTaPcC9S4Bw.jpg" alt="" >}}
-{{< figure src="images/medium-1*OzBtDbWfGdtFiPwEs6hBUg.jpg" alt="" >}}
+{{< figure src="images/medium-1*TEbFVZ6ST0uyTaPcC9S4Bw.jpg" alt="同行友人在草地上搭建帳篷" >}}
+{{< figure src="images/medium-1*OzBtDbWfGdtFiPwEs6hBUg.jpg" alt="同行友人的豪華帳篷" >}}
 {{< /gallery >}}
 
 *同行友人的其中一個豪華帳篷，還有人開露營車來*
@@ -49,8 +49,8 @@ tags: ["澳洲旅遊","布里斯本"]
 我們就靠著我們的 s’more 工廠，成功成為小朋友們最愛的阿姨😆(s’more 是美國人最愛的露營點心，作法是在一片 grain cracker 上放上一片巧克力，然後把烤過的棉花糖放上去，用棉花糖的熱度來融化巧克力，最後再放上一片 grain cracker 夾起來)，超級好吃😋😋😋
 
 {{< gallery cols="2" >}}
-{{< figure src="images/medium-1*0iw3EDTqN4ruET_pNCZZ9g.jpg" alt="" >}}
-{{< figure src="images/medium-1*bqJrXdhSHXUUQLlgAdNgRQ.jpg" alt="" >}}
+{{< figure src="images/medium-1*0iw3EDTqN4ruET_pNCZZ9g.jpg" alt="大家圍著營火烤棉花糖" >}}
+{{< figure src="images/medium-1*bqJrXdhSHXUUQLlgAdNgRQ.jpg" alt="剛做好的 s’more 點心" >}}
 {{< /gallery >}}
 
 *營火以及受到小朋友喜愛的 s’more*

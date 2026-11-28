@@ -5,7 +5,7 @@ date: 2019-12-03
 slug: "2019-12-03-term-2-break-review-session"
 images: ['']
 categories: ["轉職工程師日記"]
-tags: ["程式訓練營", "Coding Bootcamp"]
+tags: ["Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
 draft: true
 ---

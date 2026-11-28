@@ -12,7 +12,7 @@ cover:
     photo_url: "https://unsplash.com/photos/woman-sitting-on-bench-over-viewing-mountain-HS5CLnQbCOc"
 images: ["images/HS5CLnQbCOc-unsplash.jpg"]
 categories: ["轉職工程師日記"]
-tags: ["程式訓練營", "Coding Bootcamp"]
+tags: ["Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
 ---
 2019-09-09

@@ -1,6 +1,7 @@
 ---
 
 title: "[轉職工程師日記]： 2019.09.23-24 個人網站成果發表"
+description: "轉職工程師日記：交完個人網站作業後的成果發表週。同學見面都在問網站做得如何，還有解不出來的 morning challenge、17 頁 Ruby 複習卷與安裝新軟體的緊張。"
 date: 2019-09-24
 slug: "2019-09-24-2nd-presentation-at-acs"
 cover:
@@ -12,7 +13,7 @@ cover:
     photo_url: "https://unsplash.com/photos/person-discussing-while-standing-in-front-of-a-large-screen-in-front-of-people-inside-dim-lighted-room-bzdhc5b3Bxs"
 images: ["images/bzdhc5b3Bxs-unsplash.jpg"]
 categories: ["轉職工程師日記"]
-tags: ["程式訓練營", "Coding Bootcamp"]
+tags: ["Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
 ---
 

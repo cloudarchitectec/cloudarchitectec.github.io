@@ -5,7 +5,7 @@ date: 2020-01-23
 slug: "2020-01-23-final-project-image-uploading-is-happening"
 images: ['']
 categories: ["轉職工程師日記"]
-tags: ["程式訓練營", "Coding Bootcamp"]
+tags: ["Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
 draft: true
 ---

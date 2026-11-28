@@ -12,7 +12,7 @@ cover:
     photo_url: "https://unsplash.com/photos/macbook-pro-on-table-beside-white-imac-and-magic-mouse-hGV2TfOh0ns"
 images: ["images/hGV2TfOh0ns-unsplash.jpg"]
 categories: ["轉職工程師日記"]
-tags: ["程式訓練營", "Coding Bootcamp"]
+tags: ["Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
 ---
 

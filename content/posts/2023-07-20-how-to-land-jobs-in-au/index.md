@@ -11,8 +11,7 @@ cover:
     photo_url: "https://unsplash.com"
 images: ['images/medium-0*UBDJ0UzDuIfVDgwG.jpg', 'images/medium-1*7YCIVXTf2qOdTWXg6ANxFA.png', 'images/medium-1*hxXeBPONyQDXJ3ZZlSRdzQ.png', 'images/medium-1*TC-OX06deeWGxNnbwZLpEQ.png', 'images/medium-1*AAEYAGknPRY4VVdN1kV0Jg.png', 'images/medium-1*6KGdpzZwegqjjnCelIeHlg.png']
 categories: ["澳洲職場"]
-tags: ["澳洲求職必勝法則", "轉職工程師","英文面試"]
-
+tags: ["轉職工程師", "英文面試"]
 episodeseries: ["澳洲求職必勝法則"]
 ---
 
@@ -55,7 +54,7 @@ episodeseries: ["澳洲求職必勝法則"]
 
 - 「更新 LinkedIn Profile，把所有的工作經歷跟成就寫成英文」 (以下是我自己的 LinkedIn 工作經歷描述，供大家參考)
 
-![](images/medium-1*7YCIVXTf2qOdTWXg6ANxFA.png)
+![我的 LinkedIn 工作經歷描述](images/medium-1*7YCIVXTf2qOdTWXg6ANxFA.png)
 
 *我的 LinkedIn 工作經歷描述*
 
@@ -93,13 +92,13 @@ episodeseries: ["澳洲求職必勝法則"]
 
 1. 「澳洲版的 104 人力銀行」 [**Seek.com**](https://www.seek.com.au/)
 
-![](images/medium-1*hxXeBPONyQDXJ3ZZlSRdzQ.png)
+![Seek.com.au 求職網站](images/medium-1*hxXeBPONyQDXJ3ZZlSRdzQ.png)
 
 *Seek.com.au*
 
 **2. 透過 LinkedIn Jobs**
 
-![](images/medium-1*TC-OX06deeWGxNnbwZLpEQ.png)
+![LinkedIn Jobs 職缺搜尋頁面](images/medium-1*TC-OX06deeWGxNnbwZLpEQ.png)
 
 *LinkedIn Jobs*
 
@@ -111,7 +110,7 @@ episodeseries: ["澳洲求職必勝法則"]
 
 以下是兩篇我寫的 Linkedin 文章，供大家參考。其實我突然想到如何經營 Linkedin 也可以寫一篇，想看的人一樣請留言XD
 
-![](images/medium-1*AAEYAGknPRY4VVdN1kV0Jg.png) ![](images/medium-1*6KGdpzZwegqjjnCelIeHlg.png)
+![我分享參加 women in tech meetup 心得的 LinkedIn 貼文](images/medium-1*AAEYAGknPRY4VVdN1kV0Jg.png) ![我擔任 Muses Code JS 工作坊導師的 LinkedIn 貼文](images/medium-1*6KGdpzZwegqjjnCelIeHlg.png)
 
 *LinkedIn posts*
 

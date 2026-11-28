@@ -5,7 +5,7 @@ date: 2020-03-03
 slug: "2020-03-03-internship-second-week"
 images: ['']
 categories: ["轉職工程師日記"]
-tags: ["程式訓練營", "Coding Bootcamp"]
+tags: ["Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
 draft: true
 ---

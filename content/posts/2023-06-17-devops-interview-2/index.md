@@ -1,6 +1,7 @@
 ---
 
 title: 澳洲面試心得：跨國能源公司 DevOps 工程師 II：行為面試
+description: "澳洲跨國能源公司 DevOps 工程師第二輪面試心得：與 GM of Engineering & Architecture 和 Head of Portfolio 的傳統行為面試，包含意料之外的面試題與我的反問。"
 date: 2023-06-17
 slug: "2023-06-17-devops-interview-2"
 cover:

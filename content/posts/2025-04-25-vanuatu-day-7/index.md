@@ -1,6 +1,7 @@
 ---
 
 title: "[太平洋小島上的大冒險]：2025.04.25 Vanuatu Day 7 導航騙我、奶奶救我：宅宅迷路日到火焰之夜"
+description: "萬那杜獨旅第七天：被導航騙去沒開的巧克力工廠，意外找到愛店 Grace Cafe，接著入住大推的 Hideaway Island Resort，晚上欣賞海灘酒吧火焰秀。"
 date: 2025-04-25
 slug: "2025-04-25-vanuatu-day-7"
 cover:

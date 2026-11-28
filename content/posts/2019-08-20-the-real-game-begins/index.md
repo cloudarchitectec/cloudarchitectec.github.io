@@ -1,6 +1,7 @@
 ---
 
 title: "[轉職工程師日記]： 2019.08.20 好戲登場"
+description: "轉職工程師日記：coding bootcamp 正式開課第一天。Windows 組安裝軟體手忙腳亂，接著學電腦硬體架構與 command line，午休社交更是讓 I 人壓力山大。"
 date: 2019-08-20
 slug: "2019-08-20-the-real-game-begins"
 cover:
@@ -12,7 +13,7 @@ cover:
     photo_url: "https://unsplash.com"
 images: ['images/medium-0*tccay5yVUk7f1Hm7.jpg', 'images/medium-1*VNE86kjdCT4cTLI1VdM3HQ.jpg', 'images/medium-1*NyILRsUnysMY9zenjmapLg.jpg']
 categories: ["轉職工程師日記"]
-tags: ["程式訓練營", "Coding Bootcamp"]
+tags: ["Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
 ---
 

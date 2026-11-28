@@ -46,6 +46,15 @@ def test_valid_published_post_passes_all_core_rules():
         (GOOD_POST, "wrong-slug", "slug must match"),
         (GOOD_POST.replace('categories: ["澳洲職場"]\n', ""), "test-slug", "categories"),
         (wrap('title: "Published"\ndate: 2025-01-01\nslug: "published"'), "published", "cover.image"),
+        (GOOD_POST.replace("date: 2025-01-01", "date: 2026-12-01"), "test-slug", "description"),
+        (
+            GOOD_POST.replace('title: "Test post"\n', f'title: "Test post"\ndescription: "{"長" * 121}"\n'),
+            "test-slug",
+            "description is 121 characters",
+        ),
+        (GOOD_POST + "\n# Section\n", "test-slug", "level-1 heading"),
+        (GOOD_POST.replace('categories: ["澳洲職場"]', 'categories: ["澳洲職場"]\ntags: ["程式訓練營"]'), "test-slug", "retired synonym"),
+        (GOOD_POST.replace('categories: ["澳洲職場"]', 'categories: ["澳洲職場"]\ntags: ["澳洲職場"]'), "test-slug", "repeats a category"),
     ],
 )
 def test_required_post_metadata_is_enforced(text: str, directory: str, expected: str):

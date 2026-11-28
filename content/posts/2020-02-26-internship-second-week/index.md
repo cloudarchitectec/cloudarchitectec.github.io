@@ -8,7 +8,7 @@ cover:
   alt: "[轉職工程師日記]： 2020-02-26 Internship – Second Week"
 images: ['images/89245870_135401031158136_6879449233414422528_n.jpg']
 categories: ["轉職工程師日記"]
-tags: ["程式訓練營", "Coding Bootcamp"]
+tags: ["Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
 draft: true
 ---

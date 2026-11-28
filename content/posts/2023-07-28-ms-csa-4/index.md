@@ -1,6 +1,8 @@
 ---
 
 title: "[微軟雲端架構師 (Solution Architect) 職位解析] 4：Technical Presentation/Workshops"
+description: "微軟雲端架構師職位解析第四集：Technical Presentation 與 Workshop。以倒數計時的方式，記錄從 workshop 前八天開始準備到當天執行的完整過程。"
+seoTitle: "微軟雲端架構師職位解析 4：Technical Presentation/Workshops"
 date: 2023-07-28
 slug: "2023-07-28-ms-csa-4"
 cover:

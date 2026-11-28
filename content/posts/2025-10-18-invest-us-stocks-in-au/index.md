@@ -1,6 +1,7 @@
 ---
 
 title: "[好想要退休]：在澳洲想投資美股該如何進行？直接買美股 ETF 會比投入 ASX 好嗎？"
+description: "在澳洲投資全球股市，該直接買美股 VT 還是 ASX 上的 VGS？以澳洲稅務居民的角度，比較兩者的費用成本、稅務與美國遺產稅風險。"
 date: 2025-10-18
 slug: "2025-10-18-invest-us-stocks-in-au"
 cover:
@@ -12,7 +13,7 @@ cover:
     photo_url: "https://unsplash.com/photos/black-flat-screen-computer-monitor-N__BnvQ_w18"
 categories: ["投資理財"]
 images: ["images/black-flat-computer-monitor.jpg"]
-tags: ["ETF","FIRE","好想要退休"]
+tags: ["ETF", "FIRE"]
 episodeseries: ["好想要退休"]
 ---
 

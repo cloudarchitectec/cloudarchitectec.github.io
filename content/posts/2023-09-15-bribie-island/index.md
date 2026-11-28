@@ -1,5 +1,6 @@
 ---
 title: "澳洲布里斯本：開車可抵達的可愛小島 Bribie Island 一日遊"
+description: "布里斯本近郊、開車就能抵達的小島 Bribie Island 一日遊，距離市區約 85 公里。分享陪 Learner Driver 朋友上高速公路的經驗，以及島上的 Gather & Feast 咖啡店。"
 date: 2023-09-15
 slug: "2023-09-15-bribie-island"
 cover:
@@ -52,8 +53,8 @@ youtube.com](https://youtube.com/shorts/dZvqFVXJ_N4)[](https://youtube.com/short
 我們兩個先在免費的博物館裡玩得不亦樂乎，然後就去吃了當地知名的炸魚薯條店 [Savige’s Seafood](https://maps.app.goo.gl/vjGiqj46dK4dPDgo8?g_st=ic)，真心好吃耶！
 
 {{< gallery cols="2" >}}
-{{< figure src="images/medium-1*PRfER5bu-3M8hd1XDEEhFA.jpg" alt="" >}}
-{{< figure src="images/medium-1*IHBDUL_0F-t_2T5fHN05xg.jpg" alt="" >}}
+{{< figure src="images/medium-1*PRfER5bu-3M8hd1XDEEhFA.jpg" alt="Savige’s Seafood 炸魚薯條店外觀" >}}
+{{< figure src="images/medium-1*IHBDUL_0F-t_2T5fHN05xg.jpg" alt="Savige’s Seafood 的海鮮拼盤" >}}
 {{< /gallery >}}
 
 *Savige’s Seafood*

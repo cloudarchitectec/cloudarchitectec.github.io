@@ -11,8 +11,7 @@ cover:
     photo_url: "https://unsplash.com"
 images: ['images/medium-0*e6sW2xjAmuheAzMv.jpg']
 categories: ["澳洲職場"]
-tags: ["澳洲求職必勝法則","英文面試"]
-
+tags: ["英文面試"]
 episodeseries: ["澳洲求職必勝法則"]
 ---
 

@@ -12,7 +12,7 @@ cover:
     photo_url: "https://unsplash.com/photos/person-working-on-blue-and-white-paper-on-board-qWwpHwip31M"
 images: ["images/qWwpHwip31M-unsplash.jpg"]
 categories: ["轉職工程師日記"]
-tags: ["程式訓練營", "Coding Bootcamp"]
+tags: ["Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
 ---
 

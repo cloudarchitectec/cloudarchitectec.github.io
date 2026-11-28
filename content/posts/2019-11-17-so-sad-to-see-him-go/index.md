@@ -5,7 +5,7 @@ date: 2019-11-17
 slug: "2019-11-17-so-sad-to-see-him-go"
 images: ['']
 categories: ["轉職工程師日記"]
-tags: ["程式訓練營", "Coding Bootcamp"]
+tags: ["Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
 draft: true
 ---

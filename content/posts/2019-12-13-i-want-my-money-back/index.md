@@ -5,7 +5,7 @@ date: 2019-12-13
 slug: "2019-12-13-i-want-my-money-back"
 images: ['']
 categories: ["轉職工程師日記"]
-tags: ["程式訓練營", "Coding Bootcamp"]
+tags: ["Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
 draft: true
 ---

@@ -89,8 +89,8 @@ episodeseries: ["紐西蘭旅記"]
 ### Redwood 紅木森林健行
 
 {{< gallery cols="2" >}}
-{{< figure src="images/medium-1*zVSFD5Igb8e0nNWKoqUm-g.jpg" alt="" >}}
-{{< figure src="images/medium-1*VaESvSGforp84FHtAq6GRQ.jpg" alt="" >}}
+{{< figure src="images/medium-1*zVSFD5Igb8e0nNWKoqUm-g.jpg" alt="在 Redwood 紅木森林的巨大紅木前合照" >}}
+{{< figure src="images/medium-1*VaESvSGforp84FHtAq6GRQ.jpg" alt="Redwood 紅木森林裡的蕨類與溪流" >}}
 {{< /gallery >}}
 
 *Redwood*

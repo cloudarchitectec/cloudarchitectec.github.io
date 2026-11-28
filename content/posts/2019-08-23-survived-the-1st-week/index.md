@@ -8,7 +8,7 @@ cover:
   alt: "程式訓練營第一週成功生存"
 images: ['images/medium-1*sx9_6EWCiRQfo1zL3E5ZYg.jpg']
 categories: ["轉職工程師日記"]
-tags: ["程式訓練營", "Coding Bootcamp"]
+tags: ["Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
 ---
 

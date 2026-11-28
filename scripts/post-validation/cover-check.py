@@ -13,6 +13,10 @@ MD_IMG_WITH_ALT = re.compile(
     r"""!\[([^\]]*)\]\(\s*([^)\s]+)(?:\s+(?:"[^"]*"|'[^']*'|\([^)]*\)))?\s*\)"""
 )
 HUGO_FIGURE = re.compile(r"""\{\{<\s*figure\b[^>]*?\bsrc\s*=\s*["']([^"']+)["']""")
+# A figure shortcode whose alt is missing or empty (group 1 is the src).
+HUGO_FIGURE_NO_ALT = re.compile(
+    r"""\{\{<\s*figure\b(?![^>]*\balt\s*=\s*["'][^"'\s])[^>]*?\bsrc\s*=\s*["']([^"']+)["'][^>]*>\}\}"""
+)
 # ASCII words joined only by - or _ with no spaces: a filename/slug pasted as alt
 # ("fire-between-woman-and-boy"), not a descriptive phrase.
 SLUGLIKE_ALT = re.compile(r"^[A-Za-z0-9]+(?:[-_][A-Za-z0-9]+)+$")
@@ -271,7 +275,7 @@ def extract_image_modifiers(text: str) -> dict[str, set[str]]:
 
 
 def check_alt_text(text: str) -> list[str]:
-    """Warn when an alt reads as a filename/slug instead of a descriptive phrase."""
+    """Warn when an alt is missing or reads as a filename/slug instead of a descriptive phrase."""
     warnings: list[str] = []
     fm, body = split_post(text)
 
@@ -283,10 +287,14 @@ def check_alt_text(text: str) -> list[str]:
 
     for match in MD_IMG_WITH_ALT.finditer(body):
         alt = match.group(1).strip()
-        if SLUGLIKE_ALT.match(alt):
+        if not alt:
+            warnings.append(f"image has no alt text: {match.group(2)}")
+        elif SLUGLIKE_ALT.match(alt):
             warnings.append(
                 f'image alt looks like a filename/slug: "{alt}" — use a descriptive phrase'
             )
+    for match in HUGO_FIGURE_NO_ALT.finditer(body):
+        warnings.append(f"figure has no alt text: {match.group(1)}")
 
     return warnings
 

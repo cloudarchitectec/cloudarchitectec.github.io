@@ -12,7 +12,7 @@ cover:
     photo_url: "https://unsplash.com/photos/a-couple-of-passports-sitting-on-top-of-a-bed-cLX3P0H1TQE"
 images: ["images/cLX3P0H1TQE-unsplash.jpg", "images/travel-expense-pie.png"]
 categories: ["投資理財"]
-tags: ["旅遊", "投資理財", "ETF", "FIRE", "旅遊預算"]
+tags: ["旅遊", "ETF", "FIRE", "旅遊預算"]
 ---
 
 旅行越多，我越了解自己想把錢花在哪裡。

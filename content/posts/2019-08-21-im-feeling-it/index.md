@@ -12,7 +12,7 @@ cover:
     photo_url: "https://unsplash.com"
 images: ['images/medium-0*BSj9yl-OTGs5uKYD.jpg', 'images/medium-1*7a1x7n2BZAQeg_gBhC4KfQ.jpg', 'images/medium-1*EK-BV5tt74fIsFBNXx8H6w.jpg', 'images/medium-1*rfFRUsSLioLKW7Je957Rvw.jpg', 'images/medium-1*_SCp5ZN1j1qxdBtGuQueoQ.jpg', 'images/medium-1*XgWjsWSwsIsIJ0IUQAYwwg.jpg', 'images/medium-1*7EQG-I-GJB0mHfammLy-7Q.jpg']
 categories: ["轉職工程師日記"]
-tags: ["程式訓練營", "Coding Bootcamp"]
+tags: ["Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
 ---
 

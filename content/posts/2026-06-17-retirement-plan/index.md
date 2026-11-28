@@ -12,7 +12,7 @@ cover:
     photo_url: "https://unsplash.com/photos/two-blue-beach-chairs-near-body-of-water-cEukkv42O40"
 images: ["images/cEukkv42O40-unsplash.jpg"]
 categories: ["投資理財"]
-tags: ["好想要退休", "FIRE", "退休規劃"]
+tags: ["FIRE", "退休規劃"]
 episodeseries: ["好想要退休"]
 ---
 

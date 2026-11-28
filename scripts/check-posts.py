@@ -148,6 +148,7 @@ def validate_post(md_file: Path, dir_name: str) -> tuple[list[str], list[str], b
     errors.extend(frontmatter_check.check(text, dir_name))
     errors.extend(cover_check.check(text))
     warnings.extend(cover_check.check_alt_text(text))
+    warnings.extend(frontmatter_check.tag_warnings(text))
 
     size_warnings, size_errors = size_check.check_post_images(
         md_file, text, cover_check.extract_image_paths, cover_check.extract_image_modifiers
