@@ -1,5 +1,6 @@
 ---
 title: "如何評估現職是否適合你 — 工作小任務(work tasks) 評分表"
+description: "想換工作卻不確定現職適不適合你？介紹工作小任務（work tasks）評分表：記錄每天的工作任務並逐項評分，並以 Solution Architect 為例實際分析。"
 date: 2023-04-01
 slug: "2023-04-01-work-tasks"
 cover:

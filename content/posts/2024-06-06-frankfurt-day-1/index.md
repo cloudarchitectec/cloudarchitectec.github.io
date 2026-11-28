@@ -1,6 +1,7 @@
 ---
 
 title: "[一個女生的歐洲獨旅]： 2024.04.28 德國 法蘭克福 (Frankfurt) Day 1 — 最美跟最壞的風景都是人"
+seoTitle: "一個女生的歐洲獨旅：法蘭克福 Day 1 — 最美跟最壞的風景都是人"
 date: 2024-06-06
 slug: "2024-06-06-frankfurt-day-1"
 cover:

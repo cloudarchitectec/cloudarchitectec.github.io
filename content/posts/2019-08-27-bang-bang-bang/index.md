@@ -1,6 +1,7 @@
 ---
 
 title: "[轉職工程師日記]： 2019.08.27 Bang Bang Bang"
+description: "轉職工程師日記：bootcamp 第二週，從勵志星期一的「Fail forward」標語、贏下課前 Kahoot! 問答小遊戲，到和澳洲同學用中文對話，也開始感受到課程壓力。"
 date: 2019-08-27
 slug: "2019-08-27-bang-bang-bang"
 cover:

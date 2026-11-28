@@ -12,7 +12,7 @@ cover:
     photo_url: "https://unsplash.com"
 images: ['images/medium-0*E__KYju_lVrQDjj6.jpg', 'images/medium-1*sAkqF--a_kKj6Od1HW-Lyg.png', 'images/medium-1*V7gvWqb2-VbwTCRswWCzbQ.png', 'images/medium-1*FOBkY0d_lhvkB8xMehVwRA.png']
 categories: ["投資理財"]
-tags: ["好想要退休","FIRE","退休規劃"]
+tags: ["FIRE", "退休規劃"]
 episodeseries: ["好想要退休"]
 ---
 

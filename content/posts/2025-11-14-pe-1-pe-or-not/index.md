@@ -1,5 +1,6 @@
 ---
 title: "[我要升官加薪] 上集：天上掉下來的 Principal Engineer 職缺，我該爭取嗎？"
+description: "團隊突然開出 Principal Engineer 內部職缺，限時兩週申請，我該不該爭取？分析推力與阻力，以及向主管問清楚職責與薪資後的結尾大轉折。"
 date: 2025-11-14
 slug: "2025-11-14-pe-1-pe-or-not"
 cover:

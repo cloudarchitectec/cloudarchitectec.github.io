@@ -1,6 +1,7 @@
 ---
 
 title: "[Carnival Splendor 澳洲南太平洋郵輪] 2023.05.15 — Day 1 雪梨登船"
+description: "Carnival Splendor 南太平洋郵輪遊記第一天：從雪梨 Circular Quay 登船，記錄 check-in 流程、陽台房價格與九天行程概要，以及 Welcome Aboard Show。"
 date: 2023-05-15
 slug: "2023-05-15-carnival-splendor-day-1"
 cover:

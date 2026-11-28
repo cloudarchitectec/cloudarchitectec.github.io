@@ -22,7 +22,7 @@ images:
   - "images/flowers.jpeg"
   - "images/kaykak.jpeg"
 categories: ["旅行紀錄"]
-tags: ["旅遊", "澳洲", "黃金海岸", "獨旅", "自駕"]
+tags: ["旅遊", "澳洲旅遊", "黃金海岸", "獨旅", "自駕"]
 ---
 
 這個人造的 super long weekend，我決定一個人開車去黃金海岸渡假。

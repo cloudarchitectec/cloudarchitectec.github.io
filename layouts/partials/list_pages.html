@@ -1,0 +1,9 @@
+{{- /* Collection paginated by _default/list.html. head.html paginates the same
+     collection to emit per-page canonical URLs and titles, so both callers must
+     share this partial: .Paginate fails if called with different arguments. */ -}}
+{{- $pages := union .RegularPages .Sections }}
+{{- if .IsHome }}
+{{- $pages = where site.RegularPages "Type" "in" site.Params.mainSections }}
+{{- $pages = where $pages "Params.hiddenInHomeList" "!=" "true" }}
+{{- end }}
+{{- return $pages }}

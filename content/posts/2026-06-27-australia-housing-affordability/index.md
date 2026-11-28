@@ -1,5 +1,6 @@
 ---
 title: "澳洲的中產階級，到底還買不買得起房？"
+description: "澳洲的中產階級還買得起房嗎？從一般雙薪家庭的收入出發，看房價數字、頭期款門檻，以及為什麼現在買房比上一代更難。"
 date: 2026-06-27
 slug: "2026-06-27-australia-housing-affordability"
 cover:
@@ -11,7 +12,7 @@ cover:
     photo_url: "https://unsplash.com/photos/gray-wooden-house-178j8tJrNlc"
 images: ["images/178j8tJrNlc-unsplash.jpg"]
 categories: ["投資理財"]
-tags: ["澳洲生活", "理財", "房地產"]
+tags: ["澳洲房地產"]
 ---
 
 {{< exchange-note >}}

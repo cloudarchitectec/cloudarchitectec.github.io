@@ -12,7 +12,7 @@ cover:
     photo_url: "https://unsplash.com"
 images: ['images/medium-0*_0-V-suAcMoCTTFl.jpg']
 categories: ["投資理財"]
-tags: ["好想要退休", "FIRE","澳洲房地產", "退休規劃"]
+tags: ["FIRE", "澳洲房地產", "退休規劃"]
 episodeseries: ["好想要退休"]
 ---
 

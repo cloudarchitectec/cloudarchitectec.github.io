@@ -595,7 +595,23 @@ def prompt_category(draft_categories: list[str], tags: list[str]) -> list[str]:
     return [chosen]
 
 
+def normalise_tags(tags: list[str]) -> list[str]:
+    """Replace retired synonyms from data/tags.yaml and report each change."""
+    fm = _load_module("frontmatter_check", FRONTMATTER_CHECK)
+    result: list[str] = []
+    for tag in tags:
+        approved = fm.TAG_SYNONYMS.get(tag, tag)
+        if approved != tag:
+            click.echo(f"🏷️  標籤「{tag}」已統一為「{approved}」(data/tags.yaml)")
+        if approved not in result:
+            result.append(approved)
+    for warning in fm.tag_warnings("---\ntags: [" + ", ".join(f'"{t}"' for t in result) + "]\n---\n"):
+        click.echo(f"⚠️  {warning}")
+    return result
+
+
 def prompt_tags(draft_tags: list[str]) -> list[str]:
+    draft_tags = normalise_tags(draft_tags)
     default = ", ".join(draft_tags)
     if draft_tags:
         click.echo(f"🏷️  草稿標籤: {', '.join(draft_tags)}")
@@ -603,7 +619,7 @@ def prompt_tags(draft_tags: list[str]) -> list[str]:
         raw = click.prompt("標籤 (逗號分隔，可留空)", default=default).strip()
         tags = [t.strip() for t in raw.split(",") if t.strip()]
         if tags or not raw:
-            return tags
+            return normalise_tags(tags) if raw != default else tags
         click.echo("❌ 請輸入至少一個標籤，或保留空白。")
 
 
@@ -865,6 +881,12 @@ def main(input_file: str, no_hugo: bool, cover_image: str | None, cover_alt: str
     click.echo(f"\n📝 Title: {title}")
 
     date_input = click.prompt("📅 Date (YYYY-MM-DD)", default=today_date()).strip()
+
+    frontmatter_check = _load_module("frontmatter_check", FRONTMATTER_CHECK)
+    description_problems = frontmatter_check.description_errors(fm_scalar(fm.get("description")), date_input)
+    if description_problems:
+        click.echo(f"❌ Draft front matter: {description_problems[0]}")
+        sys.exit(1)
 
     bare = bare_slug_from_draft(fm, input_path.stem)
     slug = compose_final_slug(date_input, bare)

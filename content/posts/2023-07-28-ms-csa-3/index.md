@@ -1,6 +1,8 @@
 ---
 
 title: "[微軟雲端架構師 (Solution Architect) 職位解析] 3：Technical Guidance/Customer Meetings"
+description: "微軟雲端架構師職位解析第三集：以客戶 CTO 來信詢問 DSC 為例，記錄從準備方案、比較 Azure Automanage 等解法，到與客戶 Domain Architect 會議的完整過程。"
+seoTitle: "微軟雲端架構師職位解析 3：Technical Guidance/Customer Meetings"
 date: 2023-07-28
 slug: "2023-07-28-ms-csa-3"
 cover:

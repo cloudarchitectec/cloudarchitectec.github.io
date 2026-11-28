@@ -1,6 +1,7 @@
 ---
 
 title: "[轉職工程師日記]： 2019.08.29 找到適合自己的位置"
+description: "轉職工程師日記：bootcamp 第二週的同學觀察。聊聊我對經營同學人脈的看法、同學因健康因素轉到 part-time 課程，以及如何在團體中找到適合自己的位置。"
 date: 2019-08-29
 slug: "2019-08-29-how-to-position-yourself"
 cover:

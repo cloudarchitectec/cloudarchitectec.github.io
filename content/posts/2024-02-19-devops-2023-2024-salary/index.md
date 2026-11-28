@@ -1,5 +1,6 @@
 ---
 title: "澳洲職場統計數據：2024 澳洲 DevOps 工程師薪資大揭秘"
+description: "2024 年澳洲 DevOps 工程師薪資大揭秘：DevOps 與軟體工程師的差異、DevOps 技能樹，以及 2023 與 2024 年的澳洲 DevOps 工程師薪資範圍。"
 date: 2024-02-19
 slug: "2024-02-19-devops-2023-2024-salary"
 cover:

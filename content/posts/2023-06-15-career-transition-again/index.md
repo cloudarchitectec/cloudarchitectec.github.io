@@ -1,5 +1,6 @@
 ---
 title: "轉職可以一轉再轉嗎？薪水是轉職最重要的考量？"
+description: "從英文系轉職 IT 後，我又想再轉一次。比較留在微軟與能源公司 DevOps 工程師 offer，探討薪資與職涯發展哪個更重要，以及轉職能否一轉再轉。"
 date: 2023-06-15
 slug: "2023-06-15-career-transition-again"
 cover:

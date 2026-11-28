@@ -26,8 +26,8 @@ episodeseries: ["一個女生的歐洲獨旅"]
 先去旅館先寄放行李後，我在地鐵站買了這個巧克力可頌。德國的 pastry 都好吃到一個爆炸！這個巧克力可頌外酥內軟中間的巧克力醬還不會太甜，太神了！他們都用什麼食譜，太好吃了吧！
 
 {{< gallery cols="2" >}}
-{{< figure src="images/medium-1*Y_XMlPB_I1-OVpHJNmcF2w.jpg" alt="" >}}
-{{< figure src="images/medium-1*6-K-Yc0e6KuHflRDNLpn0w.jpg" alt="" >}}
+{{< figure src="images/medium-1*Y_XMlPB_I1-OVpHJNmcF2w.jpg" alt="Yorma’s 麵包店櫃檯的德國麵包" >}}
+{{< figure src="images/medium-1*6-K-Yc0e6KuHflRDNLpn0w.jpg" alt="在 Yorma’s 買的巧克力可頌" >}}
 {{< /gallery >}}
 
 *Yorma’s 是我在德國最愛的麵包店！*

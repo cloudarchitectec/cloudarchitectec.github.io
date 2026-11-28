@@ -1,5 +1,6 @@
 ---
 title: "澳洲求職必勝法則：利用 Tech Meet-ups 增加工作人脈、經營職場品牌，提高錄取機率!"
+description: "Tech meet-ups 是澳洲科技業建立人脈的好管道。分享如何透過 Meetup 找活動，以及我在雪梨、布里斯本與坎培拉參加過、覺得不錯的科技聚會。"
 date: 2023-12-15
 slug: "2023-12-15-tech-connections"
 cover:
@@ -11,14 +12,12 @@ cover:
     photo_url: "https://unsplash.com"
 images: ['images/medium-0*M-Nsha3Kr5GQFhi_.jpg', 'images/medium-1*cUxo55MxD-zjIxzSzIHw8Q.png', 'images/medium-1*Mf2_XB6J4I6s3JQg-WUjRA.png', 'images/medium-1*Tas7j8ZA1GVKhLmMkeUUKw.png', 'images/medium-1*vNUhERllI0LNMPp4aa6hFQ.png', 'images/medium-1*sFJD3jQZURveaRmypOKonQ.png', 'images/medium-1*TYCUwHvFWpXFnzR1ett3rA.png', 'images/medium-1*9jJ12WPnePR-vuJ_IF3HTg.png', 'images/medium-1*WnBcHvtXznF5SCPBr-wFrA.png', 'images/medium-1*Ts4-MJD68Kw2BzNl2z11lQ.png', 'images/medium-0*TozX87zgUY3ia-IV.jpg.jpg', 'images/medium-1*owy9aRx6zJK_mHlUZiVlsA.png', 'images/medium-1*SF8Npxo4g2o6puU29vjyNQ.png']
 categories: ["澳洲職場"]
-tags: ["澳洲求職必勝法則"]
-
 episodeseries: ["澳洲求職必勝法則"]
 ---
 
 Tech meet-ups 是澳洲科技業非常盛行的活動，由主辦團體根據不同主題請講者來與大家分享任何技術、文化以及新知。你可以通過 [Meetups](https://www.meetup.com/lp/how-to-group-start?utm_medium=SEM&utm_source=google&utm_campaign=mmrk_adwords_orgacq_au_branded_ny23&utm_term=group&utm_content=lp_grp_v2&gclid=Cj0KCQiA0oagBhDHARIsAI-Bbgdp11Txnrid62gvvvBf09LPS1i95SDv497XJ2pROE7oMqmxORXPLmQaAhPdEALw_wcB) 網站來尋找自己有興趣的 meetups 聚會，他們同時也有手機 app 可以下載 — [Android](https://play.google.com/store/apps/details?id=com.meetup&hl=en-AU&pli=1) 及 [iPhone](https://apps.apple.com/us/app/meetup-social-events-groups/id375990038)。如果想的話，你也可以號召志同道合的好友成立一個 meetup 團體喔～
 
-![](images/medium-1*cUxo55MxD-zjIxzSzIHw8Q.png)
+![Meetup 網站首頁](images/medium-1*cUxo55MxD-zjIxzSzIHw8Q.png)
 
 *Meet up website*
 
@@ -30,7 +29,7 @@ Meetup 通常會提供食物 (大多是披薩) 以及酒水 (啤酒汽水等等)
 
 **1. Muses Code JS**：<https://www.meetup.com/en-AU/MusesCodeJS/>
 
-![](images/medium-1*Mf2_XB6J4I6s3JQg-WUjRA.png)
+![Muses Code JS meetup 群組頁面](images/medium-1*Mf2_XB6J4I6s3JQg-WUjRA.png)
 
 介紹：如果你是一個在科技界工作的女性或其他性別認同 (LGBTQ+) 的人，想要學習寫程式卻不知從何開始？或者你已經會寫程式了，但想要更深入地學習 JavaScript 和 Node? 想要擴大人脈，結識有共同興趣的新朋友嗎? 那麼這個群組正適合你。我們舉辦技術以及非技術工作坊，以協助你在 IT 職業生涯中成長，同時也幫助初學者踏入科技領域。
 
@@ -38,7 +37,7 @@ Meetup 通常會提供食物 (大多是披薩) 以及酒水 (啤酒汽水等等)
 
 **2. Women Who Code Sydney**：<https://www.meetup.com/en-AU/Women-Who-Code-Sydney/>
 
-![](images/medium-1*Tas7j8ZA1GVKhLmMkeUUKw.png)
+![Women Who Code Sydney meetup 群組頁面](images/medium-1*Tas7j8ZA1GVKhLmMkeUUKw.png)
 
 *Women Who Code*
 
@@ -48,7 +47,7 @@ Meetup 通常會提供食物 (大多是披薩) 以及酒水 (啤酒汽水等等)
 
 **3. Ruby on Rails Oceania Sydney**：<https://www.meetup.com/en-AU/Ruby-On-Rails-Oceania-Sydney/>
 
-![](images/medium-1*vNUhERllI0LNMPp4aa6hFQ.png)
+![Ruby on Rails Oceania Sydney meetup 群組頁面](images/medium-1*vNUhERllI0LNMPp4aa6hFQ.png)
 
 介紹：Ruby on Rails 開發者熱衷於開發一些最優秀、業界領先的網路應用程式。我們同樣熱愛我們的社群，並歡迎新成員加入我們這個不斷擴大的有趣群體。我們在雪梨每月都會舉辦聚會，進行演講並討論有關 Ruby on Rails、軟體開發的相關主題。
 
@@ -56,7 +55,7 @@ Meetup 通常會提供食物 (大多是披薩) 以及酒水 (啤酒汽水等等)
 
 **4. Sydney CSS**：<https://www.meetup.com/en-AU/sydcss/>
 
-![](images/medium-1*sFJD3jQZURveaRmypOKonQ.png)
+![Sydney CSS meetup 群組頁面](images/medium-1*sFJD3jQZURveaRmypOKonQ.png)
 
 介紹：SydCSS 是雪梨唯一專注於 CSS 相關事物的團體。如果你想要深入了解 floats 和 flexboxes，或者了解 LESS 和 Sass 的區別，這裡就是適合你的聚會地點。我們會聚在一起討論最新的技巧和技術，所以如果您和我們一樣熱愛一切與 CSS 有關的事物，現在就加入我們的群組吧！
 
@@ -66,11 +65,11 @@ Meetup 通常會提供食物 (大多是披薩) 以及酒水 (啤酒汽水等等)
 
 **1. ReactJS**：<https://www.meetup.com/en-AU/reactbris/>
 
-![](images/medium-1*TYCUwHvFWpXFnzR1ett3rA.png) 
+![ReactBris 標誌](images/medium-1*TYCUwHvFWpXFnzR1ett3rA.png) 
 
 *ReactBris Logo*
 
-![](images/medium-1*9jJ12WPnePR-vuJ_IF3HTg.png)
+![ReactBris 群組介紹與近期活動](images/medium-1*9jJ12WPnePR-vuJ_IF3HTg.png)
 
 *ReactBris 介紹＆近期活動*
 
@@ -80,7 +79,7 @@ Meetup 通常會提供食物 (大多是披薩) 以及酒水 (啤酒汽水等等)
 
 **2. GDG Brisbane**：<https://www.meetup.com/en-AU/gdg-brisbane/>
 
-![](images/medium-1*WnBcHvtXznF5SCPBr-wFrA.png)
+![GDG Brisbane meetup 群組頁面](images/medium-1*WnBcHvtXznF5SCPBr-wFrA.png)
 
 *GDG (Google Developer Group)*
 
@@ -88,13 +87,13 @@ Meetup 通常會提供食物 (大多是披薩) 以及酒水 (啤酒汽水等等)
 
 **3. Brisbane AWS User Group**：<https://www.meetup.com/en-AU/aws-brisbane/>
 
-![](images/medium-1*Ts4-MJD68Kw2BzNl2z11lQ.png)
+![Brisbane AWS User Group meetup 群組頁面](images/medium-1*Ts4-MJD68Kw2BzNl2z11lQ.png)
 
 介紹：歡迎加入 Brisbane AWS 用戶群組！ 我們每個月舉辦的 AWS Meetup 活動將為您敞開學習雲端技術的大門。Brisbane AWS 用戶群組是一個由 IT 專業人員、商業人士、創新者和企業家組成的社群，我們對 Amazon Web Services 抱有極大的熱情。AWS 不斷挑戰我們以不同的方式來思考我們的工作，讓我們更大膽、更靈活、更有創造力。
 
 心得：前前東家 AWS (Amazon Web Services) 布里斯本辦的 meet up 團體。活動通常是在布里斯本 AWS 辦公室進行，主題大多都是跟 AWS 雲端技術相關。辦公室位於市中心 30 樓，風景很好。因為公司大、活動經費多，我上次去覺得食物好吃 (是廚師外燴，而不像一般活動都只是訂披薩而已)，布里斯本 AWS 辦公室還有特殊的 beer tap （中文我不會說，但請看以下示意圖）。這個是布里斯本辦公室特有的，有機會去的人一定要體驗看看XD 就當作免費去參觀 AWS 辦公室也值得XD
 
-![](images/medium-0*TozX87zgUY3ia-IV.jpg.jpg)
+![酒吧啤酒龍頭（beer tap）示意圖](images/medium-0*TozX87zgUY3ia-IV.jpg.jpg)
 
 *beer tap 示意圖，圖片來源：<https://englishlive.ef.com/zh-tw/blog/english-in-the-real-world/bar-pub/>*
 
@@ -102,7 +101,7 @@ Meetup 通常會提供食物 (大多是披薩) 以及酒水 (啤酒汽水等等)
 
 **4. Brisbane Azure User Group**：<https://www.meetup.com/en-AU/Brisbane-Azure-User-Group/>
 
-![](images/medium-1*owy9aRx6zJK_mHlUZiVlsA.png)
+![Brisbane Azure User Group meetup 群組頁面](images/medium-1*owy9aRx6zJK_mHlUZiVlsA.png)
 
 介紹：此社群旨在代表昆士蘭地區迅速增長的 Azure 社群，為大家提供一個聚會、學習、討論和探索 Microsoft Azure 平台的場所。聚會定於每月的第二個星期三晚上（6–8pm）舉行，地點將設在微軟布里斯本辦公室。大多數聚會將包括較短的技術分享和較長的深度技術會議，使我們有機會定期深入研究 Microsoft Azure 平台。
 
@@ -112,7 +111,7 @@ Meetup 通常會提供食物 (大多是披薩) 以及酒水 (啤酒汽水等等)
 
 **1. Canberra AWS User Group**：<https://www.meetup.com/en-AU/awscbr/>
 
-![](images/medium-1*SF8Npxo4g2o6puU29vjyNQ.png)
+![Canberra AWS User Group meetup 群組頁面](images/medium-1*SF8Npxo4g2o6puU29vjyNQ.png)
 
 介紹：歡迎加入 AWS 坎培拉用戶組！我們致力於建立一個 AWS 用戶的社區，讓大家可以聚在一起，分享彼此的經驗，並從組內其他成員中學習。我們討論人們如何使用 AWS，樂於聽取人們對平台喜歡和不喜歡的看法，並歡迎任何對 AWS 和雲端運算感興趣的人加入我們！
 

@@ -12,7 +12,7 @@ cover:
     photo_url: "https://unsplash.com/photos/black-and-white-robot-toy-on-red-wooden-table-zwd435-ewb4"
 images: ["images/zwd435-ewb4-unsplash.jpg"]
 categories: ["澳洲職場"]
-tags: ["AI", "軟實力", "軟體工程師", "GitHub Copilot"]
+tags: ["AI", "軟實力", "軟體工程師", "Copilot"]
 ---
 
 我們公司使用 Microsoft Copilot 已經一陣子了(很難用，不要問🤣)，前陣子更是全面導入企業版 GitHub Copilot。不是那種「大家體驗看看」的等級，而是真正投入正式日常工作流程。

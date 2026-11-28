@@ -1,6 +1,7 @@
 ---
 
 title: "[一個女生的歐洲獨旅]： 2024.04.29 德國 法蘭克福 (Frankfurt) Day 2 — 不來也沒關係的城市"
+seoTitle: "一個女生的歐洲獨旅：法蘭克福 Day 2 — 不來也沒關係的城市"
 date: 2024-06-06
 slug: "2024-06-06-frankfurt-day-2"
 cover:

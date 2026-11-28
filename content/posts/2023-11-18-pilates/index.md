@@ -1,5 +1,6 @@
 ---
 title: "我在澳洲練皮拉提斯：Studio Pilates vs Pronto Pilates 課程比較"
+description: "在澳洲開始練皮拉提斯的心得：為什麼選擇皮拉提斯而非健身房，比較 Studio Pilates 與 Pronto Pilates 的收費、暖身與動作流暢度，以及三個月後的改變。"
 date: 2023-11-18
 slug: "2023-11-18-pilates"
 cover:

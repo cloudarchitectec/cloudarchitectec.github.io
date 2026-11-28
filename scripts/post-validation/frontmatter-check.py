@@ -24,11 +24,21 @@ parse_cover = _cover.parse_cover
 split_post = _cover.split_post
 
 FOOTER_LEGACY = re.compile(r"\{\{<\s*footer\s*>\}\}")
+# The layout renders the post title as the page's only <h1>.
+BODY_H1 = re.compile(r"^#[ \t]+\S", re.MULTILINE)
+CODE_FENCE_BLOCK = re.compile(r"^```.*?^```", re.MULTILINE | re.DOTALL)
+
+# Search/social preview text. Without `description`, PaperMod falls back to the
+# auto summary, which can run to hundreds of characters. Posts dated before
+# DESCRIPTION_REQUIRED_FROM are covered by the rendered-length gate in
+# scripts/verify-build.sh instead.
+DESCRIPTION_MAX_CHARS = 120
+DESCRIPTION_REQUIRED_FROM = "2026-11-28"
 
 
-def _load_categories_registry():
-    path = _DIR.parent / "categories_registry.py"
-    spec = importlib.util.spec_from_file_location("categories_registry", path)
+def _load_script_module(name: str):
+    path = _DIR.parent / f"{name}.py"
+    spec = importlib.util.spec_from_file_location(name, path)
     if spec is None or spec.loader is None:
         raise ImportError(f"Cannot load {path}")
     mod = importlib.util.module_from_spec(spec)
@@ -36,8 +46,15 @@ def _load_categories_registry():
     return mod
 
 
+def _load_categories_registry():
+    return _load_script_module("categories_registry")
+
+
 _categories = _load_categories_registry()
 ALLOWED_CATEGORIES = _categories.load_allowed_categories()
+_tags_registry = _load_script_module("tags_registry")
+APPROVED_TAGS, TAG_SYNONYMS = _tags_registry.load_registry()
+SERIES_NAMES = set(_load_script_module("episodeseries_registry").load_series_list())
 
 
 def get_fm_scalar(fm: str, key: str) -> str | None:
@@ -120,6 +137,52 @@ def check_episodeseries(fm: str) -> list[str]:
     return errors
 
 
+def check_tags(fm: str) -> list[str]:
+    """Tag rules from data/tags.yaml that are unambiguous enough to block."""
+    errors: list[str] = []
+    for tag in get_fm_array(fm, "tags"):
+        if tag in TAG_SYNONYMS:
+            errors.append(f"tag {tag!r} is a retired synonym — use {TAG_SYNONYMS[tag]!r} (data/tags.yaml)")
+        elif tag in ALLOWED_CATEGORIES or tag in SERIES_NAMES:
+            errors.append(
+                f"tag {tag!r} repeats a category or episode-series name — remove it; that page already lists the post"
+            )
+    return errors
+
+
+def tag_warnings(text: str) -> list[str]:
+    """New tags need EC's confirmation before they join data/tags.yaml."""
+    fm, _ = split_post(text)
+    warnings: list[str] = []
+    for tag in get_fm_array(fm, "tags"):
+        if tag in APPROVED_TAGS or tag in TAG_SYNONYMS or tag in ALLOWED_CATEGORIES or tag in SERIES_NAMES:
+            continue
+        similar = _tags_registry.similar_tags(tag, APPROVED_TAGS)
+        hint = f"; similar existing tag(s): {', '.join(similar)}" if similar else ""
+        warnings.append(
+            f"new tag {tag!r} not in data/tags.yaml — check for an existing tag with the same meaning and confirm with EC{hint}"
+        )
+    return warnings
+
+
+def description_errors(description: str | None, post_date: str | None, draft: bool = False) -> list[str]:
+    """Front-matter description rule, shared with the blog publisher."""
+    description = (description or "").strip()
+    if description:
+        if len(description) > DESCRIPTION_MAX_CHARS:
+            return [
+                f"description is {len(description)} characters "
+                f"(max {DESCRIPTION_MAX_CHARS}; aim for about 80–110)"
+            ]
+        return []
+    if not draft and (post_date or "")[:10] >= DESCRIPTION_REQUIRED_FROM:
+        return [
+            "required front matter missing: description "
+            f"(about 80–110 characters, max {DESCRIPTION_MAX_CHARS})"
+        ]
+    return []
+
+
 def check(text: str, dir_name: str) -> list[str]:
     """Return front matter and body convention violations."""
     fm, body = split_post(text)
@@ -135,8 +198,14 @@ def check(text: str, dir_name: str) -> list[str]:
 
     errors.extend(check_categories(fm))
     errors.extend(check_episodeseries(fm))
+    errors.extend(check_tags(fm))
+    errors.extend(
+        description_errors(get_fm_scalar(fm, "description"), get_fm_scalar(fm, "date"), is_draft(fm))
+    )
 
     body_stripped = body.rstrip()
+    if BODY_H1.search(CODE_FENCE_BLOCK.sub("", body_stripped)):
+        errors.append("body uses a level-1 heading (# ...); use ## for sections — the title is the page h1")
     if FOOTER_LEGACY.search(body_stripped):
         errors.append(
             "remove {{< footer >}} from body — post footer renders from layouts/partials/post-footer.html"

@@ -123,10 +123,10 @@ disablePathToLower = true
   [params.assets]
     # Using existing logo as favicon
     favicon = "ec-logo.png"
-    # favicon16x16 = "favicon-16x16.png"  # Uncomment when you have PNG files
-    # favicon32x32 = "favicon-32x32.png"  # Uncomment when you have PNG files  
+    favicon16x16 = "favicon-16x16.png"
+    favicon32x32 = "favicon-32x32.png"
     apple_touch_icon = "ec-logo.png"
-    # safari_pinned_tab = "safari-pinned-tab.svg"  # Uncomment when you have SVG files
+    safari_pinned_tab = "safari-pinned-tab.svg"
 
   [params.label]
     text = "Cloud Architect EC"

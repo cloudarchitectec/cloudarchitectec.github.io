@@ -1,5 +1,7 @@
 ---
 title: "微軟 Azure 和 AWS 證照更新規定比較 — ChatGPT 比我更會考證照考試？順利更新 Azure Solutions Architect Expert 證照！"
+description: "比較 Azure 與 AWS 雲端證照的更新規定，分享更新 Azure Solutions Architect Expert 的經驗，並測試 ChatGPT 能否通過 Azure Administrator 證照更新考試。"
+seoTitle: "Azure 和 AWS 證照更新規定比較：ChatGPT 比我更會考證照考試？"
 date: 2023-11-04
 slug: "2023-11-04-azure-vs-aws-certs-ft-chatgpt"
 cover:

@@ -11,8 +11,6 @@ cover:
     photo_url: "https://unsplash.com"
 images: ['images/medium-0*IcY5dAmbSyvZdlXl.jpg', 'images/medium-1*FHBszSnAcT6KbLuEzONPlg.png', 'images/medium-1*WiMdaXsTAlswUtPIgTwfyA.png', 'images/medium-1*Bjr1jWxTvM02DgtNu0o-rQ.jpg', 'images/medium-1*majJdF6On50KL0IyVSTNug.png', 'images/medium-1*vVQCjERdwFMAtipQzFYQGQ.png']
 categories: ["澳洲生活"]
-tags: ["澳洲生活"]
-
 ---
 
 * * *

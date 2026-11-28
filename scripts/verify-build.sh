@@ -55,7 +55,9 @@ grep -qF "轉職工程師日記系列" "${PUBLIC_DIR}/posts/2019-08-29-how-to-po
 
 EPISODE_TERM="${PUBLIC_DIR}/episodeseries/轉職工程師日記/index.html"
 [ -f "$EPISODE_TERM" ] || (echo "❌ Episode series term page missing: $EPISODE_TERM" && exit 1)
-echo "✅ Episode series taxonomy term page built"
+grep -qF 'series-term-list' "$EPISODE_TERM" \
+  || (echo "❌ Episode series term page not rendered by layouts/episodeseries/term.html" && exit 1)
+echo "✅ Episode series taxonomy term page built with the series template"
 
 CATEGORY_TERM="${PUBLIC_DIR}/categories/轉職工程師日記/index.html"
 [ -f "$CATEGORY_TERM" ] || (echo "❌ Career category term page missing: $CATEGORY_TERM" && exit 1)
@@ -200,6 +202,47 @@ if leaked:
         print(f"   ... and {len(leaked) - 10} more")
     sys.exit(1)
 print("✅ No draft posts in public/")
+PY
+
+PUBLIC_DIR="${PUBLIC_DIR}" "$VENV_PYTHON" <<'PY'
+from html.parser import HTMLParser
+from pathlib import Path
+import os
+import sys
+
+MAX_CHARS = 160
+
+
+class MetaParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.description = None
+        self.redirect = False
+
+    def handle_starttag(self, tag, attrs):
+        attributes = dict(attrs)
+        if tag != "meta":
+            return
+        if attributes.get("name") == "description":
+            self.description = attributes.get("content") or ""
+        if (attributes.get("http-equiv") or "").lower() == "refresh":
+            self.redirect = True
+
+
+problems = []
+for page in sorted((Path(os.environ["PUBLIC_DIR"]) / "posts").glob("*/index.html")):
+    parser = MetaParser()
+    parser.feed(page.read_text(encoding="utf-8"))
+    if parser.redirect:
+        continue
+    length = len((parser.description or "").strip())
+    if not 0 < length <= MAX_CHARS:
+        problems.append(f"{page.parent.name}: {length} characters")
+if problems:
+    print(f"❌ Post meta descriptions must be 1–{MAX_CHARS} characters; add a front-matter description:")
+    print("\n".join(f"   {p}" for p in problems))
+    sys.exit(1)
+print(f"✅ Post meta descriptions are within {MAX_CHARS} characters")
 PY
 
 HTTP_HITS="$(grep -rE '(src|href)=\\?"http://' "${PUBLIC_DIR}" --include='*.html' --include='*.xml' 2>/dev/null || true)"

@@ -1,6 +1,7 @@
 ---
 
 title: "[微軟雲端架構師 (Solution Architect) 職位解析] 2：Solution Architecting"
+description: "微軟雲端架構師職位解析第二集：以經典的 3-tier web app 遷移為例，從地端架構轉換到 AWS 雲端架構圖，說明 solution architecting 實際上在做什麼。"
 date: 2023-07-28
 slug: "2023-07-28-ms-csa-2"
 cover:
