@@ -12,7 +12,7 @@ cover:
     photo_url: "https://unsplash.com/photos/teacher-giving-question-dark-skinned-professional-teacher-giving-the-question-for-her-smart-pupils-IfG0gYY32G4"
 images: ["images/IfG0gYY32G4-unsplash.jpg"]
 categories: ["轉職工程師日記"]
-tags: ["Coding Bootcamp"]
+tags: ["程式訓練營", "Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
 ---
 

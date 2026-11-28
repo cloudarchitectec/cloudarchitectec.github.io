@@ -8,7 +8,7 @@ cover:
   alt: "[轉職工程師日記]： 2020.02.21 Internship – Survived the First Week"
 images: ['images/87033110_170804301040403_8636623888689659904_n.jpg', 'images/87044098_191884335365396_1040341405232267264_n.jpg', 'images/86935389_559356518012915_7477196840069234688_n.jpg', 'images/87037672_236776254002169_1176147622591725568_n.jpg', 'images/87018620_2262422097398510_4067544310910812160_n.jpg']
 categories: ["轉職工程師日記"]
-tags: ["Coding Bootcamp"]
+tags: ["程式訓練營", "Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
 draft: true
 ---

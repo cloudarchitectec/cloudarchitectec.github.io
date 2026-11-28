@@ -12,7 +12,7 @@ cover:
     photo_url: "https://unsplash.com/photos/empty-road-RTivRcYz1Bw"
 images: ["images/RTivRcYz1Bw-unsplash.jpg"]
 categories: ["轉職工程師日記"]
-tags: ["Coding Bootcamp"]
+tags: ["程式訓練營", "Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
 ---
 2019-09-25 戴爾小哥

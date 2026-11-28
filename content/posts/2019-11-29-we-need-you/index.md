@@ -5,7 +5,7 @@ date: 2019-11-29
 slug: "2019-11-29-we-need-you"
 images: ['']
 categories: ["轉職工程師日記"]
-tags: ["Coding Bootcamp"]
+tags: ["程式訓練營", "Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
 draft: true
 ---

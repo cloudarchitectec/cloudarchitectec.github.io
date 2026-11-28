@@ -12,7 +12,7 @@ cover:
     photo_url: "https://unsplash.com/photos/white-way-out-text-on-a-dark-background-iTJ9qdICuZo"
 images: ["images/iTJ9qdICuZo-unsplash.jpg"]
 categories: ["轉職工程師日記"]
-tags: ["Coding Bootcamp"]
+tags: ["程式訓練營", "Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
 ---
 

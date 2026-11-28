@@ -12,7 +12,7 @@ cover:
     photo_url: "https://unsplash.com/photos/red-apple-fruit-on-four-pyle-books-OyCl7Y4y0Bk"
 images: ["images/OyCl7Y4y0Bk-unsplash.jpg"]
 categories: ["轉職工程師日記"]
-tags: ["Coding Bootcamp"]
+tags: ["程式訓練營", "Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
 ---
 

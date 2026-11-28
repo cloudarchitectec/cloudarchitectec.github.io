@@ -5,7 +5,7 @@ date: 2020-02-04
 slug: "2020-02-04-final-project-finish-line"
 images: ['']
 categories: ["轉職工程師日記"]
-tags: ["Coding Bootcamp"]
+tags: ["程式訓練營", "Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
 draft: true
 ---

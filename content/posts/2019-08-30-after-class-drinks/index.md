@@ -13,7 +13,7 @@ cover:
     photo_url: "https://unsplash.com/photos/three-clear-glass-cups-with-juice-xBFTjrMIC0c"
 images: ["images/xBFTjrMIC0c-unsplash.jpg"]
 categories: ["轉職工程師日記"]
-tags: ["Coding Bootcamp"]
+tags: ["程式訓練營", "Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
 ---
 

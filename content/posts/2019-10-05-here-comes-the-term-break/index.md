@@ -12,7 +12,7 @@ cover:
     photo_url: "https://unsplash.com/photos/a-drink-sitting-next-to-a-sign-that-says-have-a-break-mJZn0eZUzh0"
 images: ["images/mJZn0eZUzh0-unsplash.jpg"]
 categories: ["轉職工程師日記"]
-tags: ["Coding Bootcamp"]
+tags: ["程式訓練營", "Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
 ---
 

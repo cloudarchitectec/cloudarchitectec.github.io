@@ -5,7 +5,7 @@ date: 2020-01-14
 slug: "2020-01-14-final-project-documentation"
 images: ['']
 categories: ["轉職工程師日記"]
-tags: ["Coding Bootcamp"]
+tags: ["程式訓練營", "Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
 draft: true
 ---

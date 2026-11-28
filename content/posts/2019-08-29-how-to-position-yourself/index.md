@@ -13,7 +13,7 @@ cover:
     photo_url: "https://unsplash.com/photos/man-in-track-suit-wearing-vr-headset-standing-on-tennis-court-JQ0YVavMKLo"
 images: ["images/JQ0YVavMKLo-unsplash.jpg"]
 categories: ["轉職工程師日記"]
-tags: ["Coding Bootcamp"]
+tags: ["程式訓練營", "Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
 ---
 

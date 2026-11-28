@@ -53,7 +53,7 @@ def test_valid_published_post_passes_all_core_rules():
             "description is 121 characters",
         ),
         (GOOD_POST + "\n# Section\n", "test-slug", "level-1 heading"),
-        (GOOD_POST.replace('categories: ["澳洲職場"]', 'categories: ["澳洲職場"]\ntags: ["程式訓練營"]'), "test-slug", "retired synonym"),
+        (GOOD_POST.replace('categories: ["澳洲職場"]', 'categories: ["澳洲職場"]\ntags: ["房地產"]'), "test-slug", "retired synonym"),
         (GOOD_POST.replace('categories: ["澳洲職場"]', 'categories: ["澳洲職場"]\ntags: ["澳洲職場"]'), "test-slug", "repeats a category"),
     ],
 )

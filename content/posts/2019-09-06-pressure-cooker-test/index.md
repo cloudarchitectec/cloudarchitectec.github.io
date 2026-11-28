@@ -8,7 +8,7 @@ cover:
   alt: "[轉職工程師日記]： 2019.09.06 差點沒通過壓力測試"
 images: ['images/69692014_602334746967902_2410745854546673664_n.jpg', 'images/69920733_392338554991930_6859941603625140224_n.jpg', 'images/ec-app.JPG']
 categories: ["轉職工程師日記"]
-tags: ["Coding Bootcamp"]
+tags: ["程式訓練營", "Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
 ---
 
