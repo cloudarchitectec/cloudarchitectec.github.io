@@ -1,6 +1,6 @@
 ---
 title: "澳洲求職必勝法則：Phone Screening 電話初篩策略應答分析與實戰分享"
-description: "澳洲求職的電話初篩（phone screening）是什麼？說明它與 phone interview 的差別、澳洲求職流程，以及實際被問到的 phone screening 問題與應答策略。"
+description: "澳洲求職的電話初篩（phone screening）是什麼？分享我實際被人資問到的題目和回答方式。"
 date: 2023-05-11
 slug: "2023-05-11-phone-screening"
 cover:

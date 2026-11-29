@@ -1,5 +1,6 @@
 ---
 title: "Amazon：你不知道的亞馬遜辦公室 — IT 設備販賣機"
+description: "Amazon 辦公室有 IT 設備販賣機，刷員工證就能免費拿充電頭和傳輸線！"
 date: 2023-03-24
 slug: "2023-03-24-it-vending-machine"
 cover:

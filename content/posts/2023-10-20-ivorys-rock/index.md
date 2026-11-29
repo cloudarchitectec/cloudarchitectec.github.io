@@ -1,5 +1,6 @@
 ---
 title: "澳洲布里斯本：人生第一次露營就上手？Ivorys Rock 露營初體驗"
+description: "人生第一次露營，跟著華人露營團到布里斯本西南邊的 Ivorys Rock，沒買帳篷改住貨櫃屋XD"
 date: 2023-10-20
 slug: "2023-10-20-ivorys-rock"
 cover:

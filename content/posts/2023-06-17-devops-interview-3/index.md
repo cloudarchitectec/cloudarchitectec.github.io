@@ -1,6 +1,7 @@
 ---
 
 title: 澳洲面試心得：跨國能源公司 DevOps 工程師 III：不好意思，我想要再加試一場！
+description: "通過兩輪面試後，我主動要求再見 hiring manager 一次！分享我接 offer 前做的盡職調查，以及談薪水的過程。"
 date: 2023-06-17
 slug: "2023-06-17-devops-interview-3"
 cover:
@@ -118,7 +119,7 @@ HR:「那你覺得你在這個團隊可以得到你想要的職涯發展嗎?」(
 
   I really enjoyed the conversations with {hiring manager}and I’m genuinely excited about the upcoming projects that the DevOps and Platform team has.
 
-  I also had a great conversation with {Engineering Director} and {Head of Portfolio} during the culture interview, and I really appreciate {company name}’s effort in making the tech industry more inclusive and diversified.
+  I also had a great conversation with {Head of Solution Architecture} and {Head of Portfolio} during the culture interview, and I really appreciate {company name}’s effort in making the tech industry more inclusive and diversified.
 
   I look forward to discussing this opportunity with you more. Please do not hesitate to reach out if there is any additional information I can provide to support your decision-making.
 

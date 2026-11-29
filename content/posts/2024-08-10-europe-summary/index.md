@@ -1,8 +1,10 @@
 ---
 
 title: "[一個女生的歐洲獨旅]： 荷德瑞奧 17 天自助總花費以及心得"
+description: "一個女生的歐洲獨旅總結：17 天走過荷蘭、德國、奧地利、瑞士的行程、花費和行李，以及女生獨旅常見問題。"
 date: 2024-08-10
-slug: "2024-08-10-2025-europe-summary"
+slug: "2024-08-10-europe-summary"
+aliases: ["/posts/2024-08-10-2025-europe-summary/"]
 cover:
   image: "images/medium-1*pMJSHzZJX9thwjQS9n7lkQ.jpg"
   alt: "歐洲獨旅回程國泰航空機艙"

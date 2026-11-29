@@ -1,5 +1,6 @@
 ---
 title: "雲端證照真的會帶領你走向夢想中的工作嗎? AWS 與 Azure 證照的解析"
+description: "AWS 和 Azure 雲端證照比較：學習路線規劃、考試方式和學習資源，以及雲端證照到底有沒有用。"
 date: 2023-02-04
 slug: "2023-02-04-cloud-certs"
 cover:

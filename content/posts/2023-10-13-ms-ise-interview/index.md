@@ -1,5 +1,6 @@
 ---
 title: "澳洲面試心得：微軟 Industry Solution Engineering — Software Engineer"
+description: "才剛離開微軟，居然又收到微軟的面試邀請！分享 Industry Solution Engineering 部門 Software Engineer 的三關面試。"
 date: 2023-10-13
 slug: "2023-10-13-ms-ise-interview"
 cover:
@@ -14,11 +15,6 @@ categories: ["澳洲職場"]
 tags: ["英文面試", "微軟"]
 
 ---
-
----
-
-### 澳洲微軟 Industry Solution Engineering — Software Engineer 面試經驗分享
-
 
 如果有在追蹤我的朋友，看到這篇文章一定會覺得很奇怪「EC 你不是今年八月才從微軟離職嗎? 怎麼又會去微軟面試 software engineer 這個職位?」
 

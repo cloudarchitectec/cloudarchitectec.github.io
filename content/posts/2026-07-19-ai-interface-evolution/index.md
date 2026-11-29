@@ -1,5 +1,6 @@
 ---
 title: "你以為你會用 AI？從跟 ChatGPT 聊天到 AI Agent 的五個階段，你在哪一階？"
+description: "大家都說在用 AI，講的卻可能不是同一件事！我把 AI 工具從網頁聊天到自己打造 AI Agent 分成五個階段。"
 date: 2026-07-19
 slug: "2026-07-19-ai-interface-evolution"
 cover:

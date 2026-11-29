@@ -1,6 +1,6 @@
 ---
 title: "Software Engineer、Cloud Engineer、DevOps Engineer 熱門職位技能樹大公開：都是工程師，我們寫的程式居然不一樣？"
-description: "Software Engineer、Cloud Engineer 與 DevOps Engineer 有什麼不同？用實際 code samples 解析三種熱門工程師職位的技能樹與工作內容。"
+description: "Software Engineer、Cloud Engineer 和 DevOps Engineer 差在哪？用實際的程式碼範例比較三個職位的技能樹。"
 seoTitle: "Software、Cloud、DevOps Engineer 技能樹大公開：寫的程式居然不一樣？"
 date: 2023-09-01
 slug: "2023-09-01-cloud-roles"
@@ -16,10 +16,6 @@ categories: ["澳洲職場"]
 tags: ["雲端架構師"]
 
 ---
-
-
-
-### Software Engineer、Cloud Engineer、DevOps Engineer 熱門職位技能樹大公開：都是工程師，我們寫的程式居然不一樣？
 
 
 ### 前言
@@ -99,7 +95,7 @@ DevOps 工程師的技能樹有：
   * cloud infrastructure: AWS, Azure or GCP
   * **infrastructure as code (IaC)** : 如果是 AWS 平台那就是 AWS CloudFormation in Json or YAML、SDK、CDK。如果是 Azure 平台那就是 Bicep 或 Azure Resource Manager。如果是要跨平台的話，目前業界最常用的工具是 Terraform。
   * **程式語言** ：最常見的是 TypeScript 或 Python。
-  * CI/CD tools: AWS 的 CodePipeline 系列、Azure 的 Azure DevOps、第三方軟體像是 Jenkins、OptusDeploy 等等
+  * CI/CD tools: AWS 的 CodePipeline 系列、Azure 的 Azure DevOps、第三方軟體像是 Jenkins、Octopus Deploy 等等
   * Logging/monitoring： AWS CloudWatch、Azure Monitor、DataDog、Splunk 等等
   * **Scripting** ：Bash script, PowerShell script
 

@@ -3,7 +3,7 @@
 title: "澳洲首次置業指南-昆士蘭篇II：2023 首次購屋補助怎麼領？First Home Owner Grant 申請攻略"
 date: 2023-09-23
 lastmod: 2026-07-22
-description: "昆士蘭首次置業補助金（First Home Owner Grant）的申請資格、房產規定、申請時間與居住義務逐項說明。本文為 2023 年版本，補助金額其後已調高。"
+description: "昆州首次置業補助金（First Home Owner Grant）怎麼領？整理申請資格、房產規定和居住規定。"
 slug: "2023-09-23-qld-first-home-2"
 cover:
   image: "images/g39p1kDjvSY-unsplash.jpg"

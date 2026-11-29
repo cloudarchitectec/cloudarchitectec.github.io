@@ -1,7 +1,7 @@
 ---
 
 title: "[兩個女生的紐西蘭自駕滑雪行]：2024.09.02–09.03 Whakapapa 雪場自駕+裝備+課程體驗總整理"
-description: "紐西蘭北島自駕滑雪行：入住 National Park Backpackers，在北島最大的 Whakapapa 雪場上整天滑雪課，整理雪場交通、裝備租借與課程體驗。"
+description: "紐西蘭北島 Whakapapa 雪場單板初體驗，整理自駕、滑雪裝備和課程，哪些該買、哪些租就好。"
 date: 2024-09-01
 slug: "2024-09-01-nz-day3"
 cover:

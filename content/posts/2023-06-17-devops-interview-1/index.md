@@ -1,6 +1,7 @@
 ---
 
 title: 澳洲面試心得：跨國能源公司 DevOps 工程師 I：技術面試
+description: "澳洲跨國能源公司 DevOps 工程師技術面試：面試官問的技術題，以及我的英文回答。"
 date: 2023-06-17
 slug: "2023-06-17-devops-interview-1"
 cover:

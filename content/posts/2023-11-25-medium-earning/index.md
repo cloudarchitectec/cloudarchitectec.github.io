@@ -1,5 +1,6 @@
 ---
 title: "經營 Medium 一年，我到底賺了多少錢？"
+description: "經營 Medium 一年：怎麼成為 Medium 收費作者、文章收入怎麼計算，以及我到底賺了多少錢。"
 date: 2023-11-25
 slug: "2023-11-25-medium-earning"
 cover:
@@ -12,10 +13,6 @@ cover:
 images: ['images/medium-0*IcY5dAmbSyvZdlXl.jpg', 'images/medium-1*FHBszSnAcT6KbLuEzONPlg.png', 'images/medium-1*WiMdaXsTAlswUtPIgTwfyA.png', 'images/medium-1*Bjr1jWxTvM02DgtNu0o-rQ.jpg', 'images/medium-1*majJdF6On50KL0IyVSTNug.png', 'images/medium-1*vVQCjERdwFMAtipQzFYQGQ.png']
 categories: ["澳洲生活"]
 ---
-
-
-
-### 經營 Medium 一年，我到底賺了多少錢？
 
 
 ### 來賓請掌聲鼓勵鼓勵

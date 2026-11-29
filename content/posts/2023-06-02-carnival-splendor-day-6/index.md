@@ -1,6 +1,7 @@
 ---
 
 title: "[Carnival Splendor 澳洲南太平洋郵輪] 2023.05.20 — Day 6 Mystery Island (Vanuatu)"
+description: "Carnival Splendor 郵輪停靠萬那杜的 Mystery Island，參加號稱保證看到海龜的行程，結果呢？"
 seoTitle: "Carnival Splendor 南太平洋郵輪 Day 6：Mystery Island (Vanuatu)"
 date: 2023-06-02
 slug: "2023-06-02-carnival-splendor-day-6"
@@ -40,7 +41,7 @@ Mystery Island 感覺是一個非常商業化的小島，例如一上島就看�
 本文澳幣換算台幣的金額以「1 澳幣≈22 台幣」粗略換算，方便讀者參考；實際匯率會隨時間變動，請以換匯當時的匯率為準。
 {{< /exchange-note >}}
 
-浮潛完曬了一會太陽，我們就去了一個 $5（約 110 台幣）0（約 1,100 台幣） 的 cave & sea turtle tour (其實他們還有一個 $45（約 990 台幣） 的 lagoon & cave tour，兩者在說明板上的路線不同，但實際上我們搭了同一艘船，所以等於白白多付 $5)。
+浮潛完曬了一會太陽，我們就去了一個 $50（約 1,100 台幣） 的 cave & sea turtle tour (其實他們還有一個 $45（約 990 台幣） 的 lagoon & cave tour，兩者在說明板上的路線不同，但實際上我們搭了同一艘船，所以等於白白多付 $5)。
 
 雖然說是保證看到海龜，船上的工作人員在航程中也指了好幾處，但我跟 Ashley 完全沒看到。總共坐船時間約 1 小時，這個價格我覺得不是太推薦這個行程。
 

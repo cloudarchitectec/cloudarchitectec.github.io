@@ -1,6 +1,6 @@
 ---
 title: "微軟員工績效評估 (Microsoft Employee Performance Review)"
-description: "微軟如何做員工績效評估？介紹內部工具 Connect 的時程、需要填寫的內容與經理評論流程，並分享我自己寫 Connect 的經驗。"
+description: "微軟員工的績效評估怎麼進行？介紹內部工具 Connect 要寫哪些內容，以及我第一次寫 Connect 的經驗。"
 date: 2023-06-03
 slug: "2023-06-03-ms-performance-review"
 cover:

@@ -1,6 +1,7 @@
 ---
 
 title: "[太平洋小島上的大冒險]：2025.04.20 Vanuatu Day 2 一片死寂的災後週日市區"
+description: "萬那杜第二天，學會搭沒有時刻表、也沒有固定路線的神奇公車，也逛了 Port Vila 的市集和超市。"
 date: 2025-04-20
 slug: "2025-04-20-vanuatu-day-2"
 cover:

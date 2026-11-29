@@ -1,7 +1,7 @@
 ---
 
 title: "[Carnival Splendor 澳洲南太平洋郵輪] 2023.05.21 — Day 7 Signal Island (New Caledonia)"
-description: "Carnival Splendor 郵輪第七天到 Signal Island。得知 Mystery Island 的游泳事故，在島上與野生海龜一起游泳，晚上參加 80 年代搖滾螢光趴。"
+description: "Carnival Splendor 郵輪來到 Signal Island，忍著礁岩割腳下水浮潛，終於和兩隻野生海龜一起游泳！"
 seoTitle: "Carnival Splendor 郵輪 Day 7：Signal Island (New Caledonia)"
 date: 2023-06-02
 slug: "2023-06-02-carnival-splendor-day-7"
@@ -14,9 +14,6 @@ tags: ["旅遊", "郵輪"]
 episodeseries: ["Carnival Splendor 郵輪"]
 ---
 
----
-
-### [Carnival Splendor 澳洲南太平洋郵輪] 2023.05.21 — Day 7 Signal Island (New Caledonia)
 
 ![郵輪房務創意毛巾猩猩](images/medium-1*yORzMq9nnIiyo08AWv_vcQ.jpg "毛巾猩猩(?)")
 

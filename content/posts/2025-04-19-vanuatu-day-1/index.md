@@ -1,6 +1,7 @@
 ---
 
 title: "[太平洋小島上的大冒險]：2025.04.19 Vanuatu Day 1 一個女生勇闖萬那杜"
+description: "一個女生勇闖萬那杜！首都 Port Vila 剛經歷大地震，入關就排了一個多小時。"
 date: 2025-04-19
 slug: "2025-04-19-vanuatu-day-1"
 cover:

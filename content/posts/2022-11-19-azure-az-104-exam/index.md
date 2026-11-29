@@ -1,6 +1,6 @@
 ---
 title: "微軟 Azure 雲端證照: AZ-104 Azure Administrator Associate 考試心得"
-description: "Azure AZ-104 Azure Administrator Associate 考試心得：為什麼我覺得它比 AWS Associate 證照更難、多變的題型與不能回頭檢查的題目，以及個人雲端證照分析。"
+description: "微軟 Azure AZ-104 考試心得，考完我只覺得也太難了吧XD 跟大家分享我考過八張雲端證照的難易度排名。"
 date: 2022-11-19
 slug: "2022-11-19-azure-az-104-exam"
 cover:

@@ -1,6 +1,6 @@
 ---
 title: "2023 年中澳洲生活回顧"
-description: "2023 年過了一半，回頭檢視去年底許下的 rest and vest 目標：在新工作站穩腳跟、開車探索布里斯本，也聊聊 FAANG 科技業的 rest and vest 文化。"
+description: "2023 年過了一半，說好的 rest and vest 呢？加入微軟不到一年，我又開始找新工作了XD"
 date: 2023-05-07
 slug: "2023-05-07-2023-life"
 cover:

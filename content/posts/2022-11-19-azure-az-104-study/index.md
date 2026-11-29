@@ -1,5 +1,6 @@
 ---
 title: "微軟 Azure 雲端證照: AZ-104 Azure Administrator Associate 40 小時準備攻略"
+description: "我花三週、40 小時考過微軟 Azure AZ-104！分享我用過的學習資源和真心評價。"
 seoTitle: "AZ-104 Azure Administrator Associate 40 小時準備攻略"
 date: 2022-11-19
 slug: "2022-11-19-azure-az-104-study"

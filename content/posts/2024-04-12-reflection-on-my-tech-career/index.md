@@ -1,5 +1,6 @@
 ---
 title: "文組轉職澳洲科技大廠工程師—我的科技業職涯的反思"
+description: "文組轉職工程師，成功的關鍵到底是什麼？回顧我在 Amazon、微軟和能源公司的三段經歷。"
 date: 2024-04-12
 slug: "2024-04-12-reflection-on-my-tech-career"
 draft: true

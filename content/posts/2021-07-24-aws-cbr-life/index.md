@@ -1,6 +1,6 @@
 ---
 title: "2021 上半年坎培拉 AWS生活四個月分享"
-description: "結束 AWS Tech U 畢業生計畫後，搬到坎培拉加入 Federal Team 的四個月生活分享，包含第一次參與國防部 Kubernetes 實驗項目、提交 pull request 的心得。"
+description: "結束 AWS Tech U 畢業生計畫，搬到坎培拉，並加入政府客戶團隊的第四個月！"
 date: 2021-07-24
 slug: "2021-07-24-aws-cbr-life"
 cover:

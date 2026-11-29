@@ -1,5 +1,6 @@
 ---
 title: "澳洲求職必勝法則：前微軟雲端架構師的英文面試攻略"
+description: "收到面試通知後，怎麼準備英文面試？從收集資訊到準備 Why this company、Why this position、Why me 三大問。"
 date: 2023-01-21
 slug: "2023-01-21-eng-interview"
 cover:

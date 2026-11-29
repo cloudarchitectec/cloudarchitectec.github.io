@@ -1,6 +1,7 @@
 ---
 
 title: "[好想要退休]：讓我們來談談澳洲人最愛的澳洲指數基金 ETFs 組合"
+description: "澳洲人最常見的 ETF 組合是 VAS 和 VGS，教你看懂 ETF fact sheet，並比較 VAS、VGS、IVV、A200 和 VHY。"
 date: 2024-10-19
 slug: "2024-10-19-etf"
 cover:
