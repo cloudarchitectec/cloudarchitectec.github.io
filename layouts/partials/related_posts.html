@@ -32,6 +32,9 @@
     <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
     {{- end }}
   </ul>
+  {{- with index ($page.GetTerms "categories") 0 }}
+  <p class="related-posts-more"><a href="{{ .RelPermalink }}">更多「{{ .LinkTitle }}」文章 →</a></p>
+  {{- end }}
 </nav>
   {{- end -}}
 {{- end -}}

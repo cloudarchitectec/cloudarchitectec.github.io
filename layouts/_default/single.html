@@ -57,9 +57,6 @@
   <footer class="post-footer">
     {{- $tags := .Language.Params.Taxonomies.tag | default "tags" }}
     <ul class="post-tags">
-      {{- with index ($.GetTerms "categories") 0 }}
-      <li class="post-tags-category"><a href="{{ .RelPermalink }}">更多「{{ .LinkTitle }}」文章 →</a></li>
-      {{- end }}
       {{- range ($.GetTerms $tags) }}
       <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
       {{- end }}

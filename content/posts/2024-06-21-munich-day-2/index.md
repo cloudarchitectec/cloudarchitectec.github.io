@@ -11,7 +11,7 @@ cover:
   caption: "從新天鵝堡遠眺舊天鵝堡"
 images: ['images/overlook.jpg', 'images/medium-1*_Nf9bG9WsRZnmWhx5x0-Ng.jpg', 'images/medium-1*c-JLOZwfQOcAgIM_V1Silw.jpg', 'images/medium-1*SZwEaOh11Ke3Kib768magA.jpg', 'images/medium-1*BhJj-sE7lXIPl3aNgtjz8g.jpg', 'images/medium-1*DUCT3ogbvLT56TuYUlNnFw.jpg', 'images/medium-1*WB02YiElLutRyeP8coe6TA.jpg', 'images/medium-1*7OqqYQ30RTxqiGCYlZw4yw.jpg', 'images/medium-1*JEigA0W7iUQ5sI0mJ2XZXg.jpg', 'images/medium-0*uDgkbRN29kumZlPU.png']
 categories: ["旅行紀錄"]
-tags: ["旅遊", "德國", "獨旅", "歐洲"]
+tags: ["德國", "獨旅", "歐洲"]
 episodeseries: ["一個女生的歐洲獨旅"]
 ---
 

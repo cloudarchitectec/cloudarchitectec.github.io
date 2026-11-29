@@ -8,7 +8,7 @@ cover:
   alt: "火車窗外的烏茲別克鄉間風景與遠山"
 images: ["images/Charvak.JPG", "images/amirsoy-1.JPG", "images/amirsoy-2.JPG", "images/cover.JPG", "images/magic-city-1.JPG", "images/magic-city-2.JPG", "images/magic-city-3.JPG", "images/magic-city-4.JPG", "images/museum.JPG", "images/paper-post-card.JPG", "images/post-office.JPG", "images/restaurant-1.JPG", "images/restaurant-2.JPG", "images/subway-1.JPG", "images/subway-2.JPG", "images/subway-3.JPG", "images/subway-4.JPG", "images/tea-on-the-train.JPG"]
 categories: ["旅行紀錄"]
-tags: ["烏茲別克", "中亞", "旅遊"]
+tags: ["烏茲別克", "中亞"]
 episodeseries: ["勇闖烏茲別克"]
 ---
 

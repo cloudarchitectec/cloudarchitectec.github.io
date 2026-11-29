@@ -9,7 +9,7 @@ cover:
   alt: "萬那杜旅遊總結回憶"
 images: ['images/medium-0*1yEMcLGX3TExcBjX.jpg']
 categories: ["旅行紀錄"]
-tags: ["旅遊","萬那杜","獨旅","自駕"]
+tags: ["萬那杜", "獨旅", "自駕"]
 episodeseries: ["萬那杜旅記"]
 ---
 

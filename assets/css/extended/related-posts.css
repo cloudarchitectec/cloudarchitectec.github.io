@@ -34,3 +34,22 @@
   font-size: 15px;
   line-height: 1.5;
 }
+
+.related-posts-more {
+  margin: 1rem 0 0;
+}
+
+.related-posts-more a {
+  display: inline-block;
+  padding: 0 14px;
+  font-size: 14px;
+  line-height: 34px;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+  text-decoration: none;
+}
+
+.related-posts-more a:hover {
+  background: var(--code-bg);
+}

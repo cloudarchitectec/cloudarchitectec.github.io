@@ -14,7 +14,7 @@ cover:
     photo_url: "https://unsplash.com/photos/green-trees-beside-sea-during-daytime-HhHxc_Eo25w"
 images: ['images/HhHxc_Eo25w-unsplash.jpg', 'images/medium-0*vhZbyYyLxbPgLK8q.jpg', 'images/medium-0*QcchKBHhmEXEnYp_.jpg', 'images/medium-0*7WzJ_c1ClUre89qX.jpg', 'images/medium-0*MoG9skNBqOdBbm8e.jpg', 'images/medium-0*0i5Qtp7dsBw_-J9O.jpg', 'images/medium-0*DCghkyylWU5GChrP.jpg', 'images/medium-0*e9919yt2HkiYs2cK.jpg', 'images/nadi-beach-hammock.jpg', 'images/fiji-time-display.jpg', 'images/first-coffee.jpg', 'images/kanu-restaurant.jpg', 'images/prawn-tempura.jpg', 'images/crab-curry.jpg', 'images/ice-cream-beach.jpg', 'images/hotel-night.jpg', 'images/hotel-villa.jpg']
 categories: ["旅行紀錄"]
-tags: ["旅遊", "斐濟"]
+tags: ["斐濟"]
 episodeseries: ["斐濟旅記"]
 ---
 

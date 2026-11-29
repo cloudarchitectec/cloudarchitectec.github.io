@@ -9,7 +9,7 @@ cover:
   alt: "達豪集中營紀念館入口"
 images: ['images/medium-1*weSmOSbr-w_a2akWZOQVcw.jpg', 'images/medium-1*6UGvwmWxSrGC4S_l6QbPWw.jpg', 'images/medium-1*Twt_naRZU_POlmkxBbmQiw.jpg', 'images/medium-1*Y_XMlPB_I1-OVpHJNmcF2w.jpg', 'images/medium-1*6-K-Yc0e6KuHflRDNLpn0w.jpg', 'images/medium-1*XKk5lxiilyKXRF87sHuC5g.jpg', 'images/medium-1*PLmWB1-iDtv-E5iHMPu6FQ.jpg', 'images/medium-1*piurj-K_PCo94LzSty-ynA.jpg', 'images/medium-1*T6qAnQOYgSjV4tS9A7LkkA.jpg', 'images/medium-1*c8EGVih_Twvp9wmzczPt8Q.jpg', 'images/medium-1*fU2MDjmfGXGTfMZUK7QY3w.jpg', 'images/medium-1*UPvLV2JFps1e7pBw6tedlg.jpg', 'images/medium-0*7Abpr4b15mBmDLsK.png']
 categories: ["旅行紀錄"]
-tags: ["獨旅","旅遊", "歐洲",  "德國"]
+tags: ["獨旅", "歐洲", "德國"]
 episodeseries: ["一個女生的歐洲獨旅"]
 ---
 

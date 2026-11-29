@@ -13,7 +13,7 @@ cover:
     photo_url: "https://unsplash.com"
 images: ['images/medium-0*fYVrU-_MGwq3cCGa.jpg', 'images/medium-1*l4agWJo9uDFS4v_vxzPkbQ.jpg', 'images/medium-1*KUckbp9srZcQfyH0Sw-mcg.jpg', 'images/medium-1*RmSzmQImTeB5cfExNZd0cQ.jpg', 'images/medium-1*kuMTQe2hpKMN3xn8cLWUDg.png']
 categories: ["旅行紀錄"]
-tags: ["旅遊","自駕","滑雪","紐西蘭"]
+tags: ["自駕", "滑雪", "紐西蘭"]
 episodeseries: ["紐西蘭旅記"]
 ---
 

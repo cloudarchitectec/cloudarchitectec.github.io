@@ -9,7 +9,7 @@ cover:
   alt: "National Park 背包客棧"
 images: ['images/medium-1*4NXWlJYxDtxz6NWisDdDpA.jpg', 'images/medium-1*gk5xpoyK4lLNepyubVabGw.jpg', 'images/medium-1*BeoM54StZPRhqubSf3dYkg.jpg', 'images/medium-1*oKNMisLM9lFFS9zSmmQ1qg.jpg', 'images/medium-1*G8ZSgbFrJivp9jVludIg1g.jpg', 'images/medium-1*bIsOY3PCp6E-f7sbgPC-Fg.jpg', 'images/medium-1*QJDG0XJOtRKw58JXU-ZiZw.jpg', 'images/medium-1*pcdGJnoAuEoiXiWIyJeVmg.jpg', 'images/medium-1*DJDj6y_mE_8gHDb25CxUSA.jpg']
 categories: ["旅行紀錄"]
-tags: ["旅遊","自駕","滑雪","紐西蘭"]
+tags: ["自駕", "滑雪", "紐西蘭"]
 episodeseries: ["紐西蘭旅記"]
 ---
 

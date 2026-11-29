@@ -9,7 +9,7 @@ cover:
   alt: "萬那杜度假村大雷雨天"
 images: ['images/medium-1*1dvQ_m94wE11rwuF1utkEA.jpg', 'images/medium-1*XaBo3JQWHOiv-0XJkZLXDQ.jpg', 'images/medium-1*TI58yAZwRPlx9Wx0NC67aw.jpg', 'images/medium-1*Tzjd4I2s4Wc1b2rFx08OxA.jpg', 'images/medium-1*-rgP0lF28c0gicgFiv3vrQ.jpg']
 categories: ["旅行紀錄"]
-tags: ["旅遊","萬那杜","獨旅","自駕"]
+tags: ["萬那杜", "獨旅", "自駕"]
 episodeseries: ["萬那杜旅記"]
 ---
 

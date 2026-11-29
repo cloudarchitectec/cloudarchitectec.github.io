@@ -12,7 +12,7 @@ cover:
     photo_url: "https://unsplash.com/photos/a-beach-with-a-boat-in-the-water-9H5WPTx2FHc"
 images: ["images/9H5WPTx2FHc-unsplash.jpg", "images/kuata-island.jpg", "images/manta-ray-beach.jpg", "images/shells.jpg", "images/shell-bracelet.jpg", "images/island-rock.jpg", "images/kuata-room.jpg", "images/kuata-bar.jpg", "images/buffet-plate.jpg", "images/three-cup-chicken.jpg", "images/dessert.jpg", "images/fried-bread.jpg", "images/pineapple-fanta.jpg", "images/kuata-beach.jpg", "images/kuata-shore.jpg", "images/anklet.jpg", "images/signatures.jpg", "images/boat-departure.jpg"]
 categories: ["旅行紀錄"]
-tags: ["旅遊", "斐濟"]
+tags: ["斐濟"]
 episodeseries: ["斐濟旅記"]
 ---
 

@@ -11,7 +11,7 @@ cover:
   caption: "今天的毛巾動物是什麼呢? (下文有答案)"
 images: ['images/medium-1*_py8lpX0RHKA53ZMEMP2bw.jpg', 'images/medium-1*--9Pw_aiyqSGzhUf2ZieUQ.jpg', 'images/medium-1*QIggv6ObbyFwbpMKfAXchA.jpg', 'images/medium-1*7PgD26vI-d-yONvrGR-qEw.jpg', 'images/medium-1*KbwckbPHton3dvodP2-OQg.jpg', 'images/medium-1*pFEUKRkQrGBUcK7CPCSwxA.jpg', 'images/medium-1*PL5k02W0pByIHUcKRJ7ffw.jpg', 'images/medium-1*mW5U1eIHTAk5xFCjC0CE-g.jpg', 'images/medium-1*sj7OZg5di7AAyxWxN0KN1Q.jpg', 'images/medium-1*Kl99scnbT80o6Vyh5HnuGg.jpg']
 categories: ["旅行紀錄"]
-tags: ["旅遊", "新喀里多尼亞", "郵輪"]
+tags: ["新喀里多尼亞", "郵輪"]
 episodeseries: ["Carnival Splendor 郵輪"]
 ---
 

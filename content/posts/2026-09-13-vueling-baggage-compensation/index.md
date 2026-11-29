@@ -12,7 +12,7 @@ cover:
     photo_url: "https://unsplash.com/photos/vueling-airplane-on-the-runway-with-motion-blur-TQpjIUIAAGQ"
 images: ["images/TQpjIUIAAGQ-unsplash.jpg", "images/kz0_v5wVauY-unsplash.jpg", "images/claim.jpg"]
 categories: ["旅行紀錄"]
-tags: ["旅遊", "西班牙", "航空", "歐洲"]
+tags: ["西班牙", "航空", "歐洲"]
 ---
 
 上一篇文章寫了我在巴塞隆納機場遺失行李的荒謬歷程：行李從機場轉盤消失，我根據 AirTag 的追蹤定位一路追查到民宅，但向西班牙警方求助無門。行李箱最後甚至去了阿爾及利亞旅行 😂

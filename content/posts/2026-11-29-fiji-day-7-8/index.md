@@ -12,7 +12,7 @@ cover:
     photo_url: "https://unsplash.com/photos/a-beach-with-trees-and-hills-in-the-background-sqrD447aTGw"
 images: ["images/sqrD447aTGw-unsplash.jpg", "images/manta-ray-island.jpg", "images/manta-ray-bay.jpg", "images/beach-villa-room.jpg", "images/island-surf-cocktail.jpg", "images/massage-room.jpg", "images/fish-in-shallows.jpg", "images/lounge-night.jpg", "images/dinner-menu.jpg", "images/fish-fillet.jpg", "images/cake.jpg", "images/white-wine.jpg", "images/pancake-breakfast.jpg", "images/school-mural.jpg", "images/football-ground.jpg", "images/pink-house.jpg", "images/church-interior.jpg", "images/doormat.jpg", "images/soso-beach.jpg", "images/turtle-bowls.jpg", "images/mangoes.jpg", "images/activities-hut.jpg", "images/instant-noodles.jpg", "images/palm-sunset.jpg"]
 categories: ["旅行紀錄"]
-tags: ["旅遊", "斐濟"]
+tags: ["斐濟"]
 episodeseries: ["斐濟旅記"]
 ---
 

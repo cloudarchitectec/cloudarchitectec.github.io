@@ -10,7 +10,7 @@ cover:
   alt: "歐洲獨旅回程國泰航空機艙"
 images: ['images/medium-1*pMJSHzZJX9thwjQS9n7lkQ.jpg', 'images/medium-1*VSBL1Ga01lA0h_ugMTmCvA.png', 'images/medium-1*737C75lS7B1NQxbjQqlVQw.jpg', 'images/medium-0*6QLsmelpga0ynQ4B.png']
 categories: ["旅行紀錄"]
-tags: ["獨旅","旅遊", "歐洲", "荷蘭", "德國", "瑞士", "奧地利"]
+tags: ["獨旅", "歐洲", "荷蘭", "德國", "瑞士", "奧地利"]
 episodeseries: ["一個女生的歐洲獨旅"]
 ---
 

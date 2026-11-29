@@ -12,7 +12,7 @@ cover:
     photo_url: "https://unsplash.com"
 images: ['images/medium-0*MY-EdliKyYS6OBxE.jpg']
 categories: ["澳洲生活"]
-tags: ["職涯", "旅遊"]
+tags: ["職涯"]
 
 ---
 

@@ -12,7 +12,7 @@ cover:
     photo_url: "https://unsplash.com/photos/a-red-and-purple-sunset-over-a-body-of-water-an3rlRJ3wYw"
 images: ["images/an3rlRJ3wYw-unsplash.jpg", "images/nadi-sandbar.jpg", "images/artificial-beach.jpg", "images/beach-night.jpg", "images/pesto-pasta.jpg", "images/fried-banana.jpg", "images/iced-coffee.jpg", "images/breakfast.jpg", "images/cat.jpg", "images/door-number.jpg", "images/fiji-drinks.jpg", "images/mashed-potato.jpg", "images/massage-room.jpg", "images/bye-fiji.jpg", "images/plane-meal.jpg", "images/thai-menu.jpg", "images/pink-soup.jpg"]
 categories: ["旅行紀錄"]
-tags: ["旅遊", "斐濟"]
+tags: ["斐濟"]
 episodeseries: ["斐濟旅記"]
 ---
 

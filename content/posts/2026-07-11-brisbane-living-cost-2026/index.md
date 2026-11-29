@@ -12,7 +12,7 @@ cover:
     photo_url: "https://unsplash.com/photos/city-skyline-under-blue-sky-and-white-clouds-during-daytime-_T2PLeqMoGU"
 images: ["images/_T2PLeqMoGU-unsplash.jpg"]
 categories: ["澳洲生活"]
-tags: ["布里斯本", "澳洲", "生活成本"]
+tags: ["布里斯本", "生活成本"]
 ---
 
 身為一個生活在澳洲超過十年的台灣人，這幾年我最常被問的問題之一，不是「你在 AWS 做什麼」，也不是「轉去 DevOps 後悔嗎」，而是「布里斯本是不是比雪梨便宜很多，我該搬過去嗎?」。
