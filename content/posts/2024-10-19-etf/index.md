@@ -1,6 +1,7 @@
 ---
 
 title: "[好想要退休]：讓我們來談談澳洲人最愛的澳洲指數基金 ETFs 組合"
+description: "澳洲人最愛的指數基金 ETF 組合是哪些？手把手教你看懂 ETF 基金說明書（fact sheet），也分享我為什麼不照常見的建議買 VAS 和 VGS。"
 date: 2024-10-19
 slug: "2024-10-19-etf"
 cover:

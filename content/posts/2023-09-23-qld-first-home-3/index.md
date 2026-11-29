@@ -3,7 +3,7 @@
 title: "澳洲首次置業指南-昆士蘭篇III：2023 印花稅減免怎麼算？QLD First Home Concession 節稅懶人包"
 date: 2023-09-23
 lastmod: 2026-07-22
-description: "昆士蘭首次置業印花稅減免（First Home Concession）的資格、計算方式，以及如何同時符合三項首購補助。本文為 2023 年版本，印花稅制度已大幅修改。"
+description: "昆士蘭首購族的印花稅可以省多少？整理首次置業印花稅減免的資格，以及怎麼同時拿到三項首購補助。本文寫於 2023 年，印花稅制度之後已大幅修改。"
 seoTitle: "昆士蘭首次置業印花稅減免怎麼算？QLD First Home Concession 懶人包"
 slug: "2023-09-23-qld-first-home-3"
 cover:

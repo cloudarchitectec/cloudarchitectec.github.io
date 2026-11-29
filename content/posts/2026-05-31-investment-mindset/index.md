@@ -1,5 +1,6 @@
 ---
 title: "台澳 ETF 投資思維大對決！台灣人在瘋正2，澳洲人卻在算 Franking Credits？"
+description: "台灣人瘋槓桿型 ETF 正2，澳洲人卻在算股利抵免（Franking Credits）？在澳洲生活十多年的我，拆解台澳散戶投資思維大不同背後的稅制差異。"
 date: 2026-05-31
 slug: "2026-05-31-investment-mindset"
 aliases: ["/posts/2026-05-31-investmend-mindset/"]
