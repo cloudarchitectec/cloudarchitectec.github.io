@@ -1,5 +1,6 @@
 ---
 title: "Gemini vs ChatGPT 人設大不同！科技業職場觀察：AI 如何解讀多元包容、性別意識跟政治正確"
+description: "如果我升官，是因為我是女生嗎？我把這個職場性別問題丟給 Gemini 和 ChatGPT，沒想到兩個 AI 的人設差這麼多，一個像嚴厲的職場導師，一個像資深前輩。"
 date: 2025-10-31
 slug: "2025-10-31-ai-on-diverity"
 cover:

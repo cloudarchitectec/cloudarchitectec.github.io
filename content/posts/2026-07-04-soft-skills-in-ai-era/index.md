@@ -1,5 +1,6 @@
 ---
 title: "AI 沒有取代工程師，但正在重新定義什麼叫做「好的工程師」"
+description: "公司全面導入 GitHub Copilot 後，一位很優秀的同事 AI 額度用完，居然好幾天都沒什麼進度。這讓我開始思考：AI 時代，工程師最需要的能力到底是什麼？"
 
 date: 2026-07-04
 slug: "2026-07-04-soft-skills-in-ai-era"

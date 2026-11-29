@@ -1,7 +1,7 @@
 ---
 
 title: 澳洲面試心得：跨國能源公司 DevOps 工程師 II：行為面試
-description: "澳洲跨國能源公司 DevOps 工程師第二輪面試心得：與 GM of Engineering & Architecture 和 Head of Portfolio 的傳統行為面試，包含意料之外的面試題與我的反問。"
+description: "澳洲能源公司 DevOps 工程師第二關行為面試，居然被問「一台車可以放幾顆網球？」和「你想要什麼超能力？」分享這些意料之外的面試題，以及我是怎麼回答的。"
 date: 2023-06-17
 slug: "2023-06-17-devops-interview-2"
 cover:

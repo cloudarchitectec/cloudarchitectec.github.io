@@ -1,5 +1,6 @@
 ---
 title: "微軟 Azure 雲端證照: AZ-500 Azure Security Engineer Associate 資訊安全工程師八小時速成攻略"
+description: "非資安背景的我，只花不到 8 小時準備就考過微軟 Azure AZ-500！分享三個免費的學習資源，以及考試中比我預期還多的題目類型。"
 seoTitle: "AZ-500 Azure Security Engineer Associate 八小時速成攻略"
 date: 2023-07-02
 slug: "2023-07-02-az-500"
@@ -15,11 +16,6 @@ categories: ["澳洲職場"]
 tags: ["雲端證照"]
 
 ---
-
-
-
-### 微軟 Azure 雲端證照: 八小時速成攻略通過微軟 AZ-500 Azure Security Engineer Associate 資訊安全工程師認證
-
 
 > 💡 適合：非資安專業背景、全職準備考試、希望用最少時間搞懂 AZ-500 考試重點的人！（以下為我 2023 年準備考試的經驗，僅供參考！）
 

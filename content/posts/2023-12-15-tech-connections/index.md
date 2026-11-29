@@ -1,6 +1,6 @@
 ---
 title: "澳洲求職必勝法則：利用 Tech Meet-ups 增加工作人脈、經營職場品牌，提高錄取機率!"
-description: "Tech meet-ups 是澳洲科技業建立人脈的好管道。分享如何透過 Meetup 找活動，以及我在雪梨、布里斯本與坎培拉參加過、覺得不錯的科技聚會。"
+description: "在澳洲找科技業工作，一定要善用科技聚會（tech meet-ups）！分享我在雪梨、布里斯本和坎培拉參加過、覺得不錯的聚會，有的還能順便蹭一頓免費晚餐XD"
 date: 2023-12-15
 slug: "2023-12-15-tech-connections"
 cover:

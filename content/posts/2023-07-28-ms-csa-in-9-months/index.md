@@ -1,5 +1,6 @@
 ---
 title: "微軟雲端架構師 (Azure Cloud Solution Architect) 入職九個月的反思：那些職務想像與現實的差距"
+description: "加入微軟當雲端架構師九個月，我得到了什麼？分享這段時間的收穫，以及那些和我當初想像不一樣的地方，例如我以為 Solution Architect 是一個技術職位……"
 seoTitle: "微軟 Azure 雲端架構師入職九個月的反思：職務想像與現實的差距"
 date: 2023-07-28
 slug: "2023-07-28-ms-csa-in-9-months"
@@ -16,9 +17,6 @@ tags: ["微軟", "Solution Architect","雲端架構師"]
 episodeseries: ["微軟雲端架構師職位解析"]
 ---
 
-
-
-### 微軟雲端架構師 (Azure Cloud Solution Architect) 入職九個月的反思：那些職務想像與現實的差距
 
 ### 前言
 

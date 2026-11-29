@@ -1,5 +1,6 @@
 ---
 title: "轉職 IT 不踩雷：文組轉職工程師的 Coding Bootcamp 挑選指南"
+description: "文組想轉職工程師，該讀程式訓練營（coding bootcamp）嗎？分享我當年怎麼挑學校，以及入學前一定要問的 12 個問題，幫你轉職 IT 不踩雷。"
 date: 2025-07-11
 slug: "2025-07-11-why-coding-bootcamp"
 cover:
