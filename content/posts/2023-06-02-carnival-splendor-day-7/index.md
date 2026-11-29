@@ -33,8 +33,7 @@ episodeseries: ["Carnival Splendor 郵輪"]
 
 ### Signal Island
 
-![Signal Island碼頭登陸點](images/medium-1*pkrhyBIJ7puIz4dS-AWQ5A.jpg) Signal Island Jetty
-
+![Signal Island碼頭登陸點](images/medium-1*pkrhyBIJ7puIz4dS-AWQ5A.jpg "Signal Island Jetty")
 {{< exchange-note >}}
 本文澳幣換算台幣的金額以「1 澳幣≈22 台幣」粗略換算，方便讀者參考；實際匯率會隨時間變動，請以換匯當時的匯率為準。
 {{< /exchange-note >}}
@@ -50,8 +49,7 @@ episodeseries: ["Carnival Splendor 郵輪"]
 
 ### 與野生海龜一起游泳
 
-![Signal Island淺海水域](images/medium-1*TogxxI52YCC_-OmRdC5TiA.jpg) 海水很淺
-
+![Signal Island淺海水域](images/medium-1*TogxxI52YCC_-OmRdC5TiA.jpg "海水很淺")
 Signal island 的沙灘野生超多礁岩，想要進去海裡浮潛，一開始得走過 10 分鐘的礁岩沙灘，我的腳掌完全痛爆，腳上又多了更多割傷，真心是痛到爆炸！強烈建議大家還是先在 Kmart 買好 water shoes/reef shoes 再來，我當初有去找但沒找到，現在非常後悔，因為我的腳隔了幾天都還在痛，強烈建議大家一定要帶!
 
 ![Signal Island野生海龜奇遇](images/medium-1*eLSS1RBwMshMewdIJxK7cQ.jpg "野生海龜!!!")

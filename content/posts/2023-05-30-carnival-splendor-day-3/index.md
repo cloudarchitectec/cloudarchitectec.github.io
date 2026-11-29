@@ -23,8 +23,7 @@ episodeseries: ["Carnival Splendor 郵輪"]
 
 ### 義大利麵烹飪課 $45（約 990 台幣）pp
 
-![郵輪義大利麵料理課程準備](images/medium-1*DuXkVGMAABrvBJ5TKkLgBg.jpg) 事前準備
-
+![郵輪義大利麵料理課程準備](images/medium-1*DuXkVGMAABrvBJ5TKkLgBg.jpg "事前準備")
 今天的第一個行程是製作義大利麵，我們跟著郵輪的餐廳主廚(其他廚師也會在一旁指導)，一起做了條狀義大利麵(不是 spaghetti) 跟義大利麵餃 (ravioli)，非常有趣！
 
 ![手工義大利麵餃製作完成品](images/medium-1*2ICrlpB91ri065acmRb-EA.jpg "手工義大利麵餃製作完成品")

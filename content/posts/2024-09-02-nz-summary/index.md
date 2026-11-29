@@ -77,8 +77,7 @@ EC 在 2012 年時一個人去過紐西蘭南島，我記得當年拿台灣護�
 
 ### 行程
 
-![哈比村魔戒拍攝經典場景](images/medium-1*KUckbp9srZcQfyH0Sw-mcg.jpg) 哈比村
-
+![哈比村魔戒拍攝經典場景](images/medium-1*KUckbp9srZcQfyH0Sw-mcg.jpg "哈比村")
 08/31
 
   * 我們的飛機時間為 6.45am — 11.55am，抵達時已經中午了 (澳洲跟紐西蘭有 2 小時的時差XD)。租車後我們沒有在奧克蘭多做停留，立刻驅車前往漢密爾頓花園 (Hamilton Gardens)。當天只跑了一個行程就結束了XD

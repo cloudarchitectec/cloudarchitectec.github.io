@@ -58,14 +58,12 @@ episodeseries: ["微軟雲端架構師職位解析"]
 
   * Azure Arc:[**Azure Arc overview — Azure Arc | Microsoft Learn**](https://learn.microsoft.com/en-us/azure/azure-arc/overview)
 
-![Azure Arc混合雲服務架構圖](images/medium-1*NCCF2ZCjRs_AI-ytO1MD6g.png) Azure Arc
-
+![Azure Arc混合雲服務架構圖](images/medium-1*NCCF2ZCjRs_AI-ytO1MD6g.png "Azure Arc")
 其實 Azure Arc 是我覺得微軟最酷、跟其他雲服務最不一樣的服務! Azure Arc 可以讓你把在 on-premises 環境裡的 Windows & Linux servers 或是其他雲服務平台 (AWS/GCP etc) 的伺服器，變成像是 native Azure Virtual Machines 一樣。所以在 Azure Arc 上你就可以使用 Azure native services like tagging, Azure Policy, Virtual Machine Insights 等等服務來管理你在其他地方的伺服器，超級酷!
 
   * Azure Update Management Center:[**Update management center (preview) overview | Microsoft Learn**](https://learn.microsoft.com/en-us/azure/update-center/overview?tabs=azure-vms)
 
-![Azure更新管理中心服務界面](images/medium-1*m7HTbvFawlbPttKD4Naf_Q.png) Azure UMC
-
+![Azure更新管理中心服務界面](images/medium-1*m7HTbvFawlbPttKD4Naf_Q.png "Azure UMC")
 Azure Update Management Center (UMC) 則是 Azure 最新的伺服器 patching 服務。
 
 這裡又要吐槽一下微軟，Azure Update Management Center 算是這個服務的 2.0 版本。你們知道 1.0 版本叫做什麼嗎? 1.0 版本叫做 Azure Update Management，哈哈哈哈哈! 就只差了一個 center 而已，你說夠不夠混淆?
