@@ -119,7 +119,7 @@ HR:「那你覺得你在這個團隊可以得到你想要的職涯發展嗎?」(
 
   I really enjoyed the conversations with {hiring manager}and I’m genuinely excited about the upcoming projects that the DevOps and Platform team has.
 
-  I also had a great conversation with {Engineering Director} and {Head of Portfolio} during the culture interview, and I really appreciate {company name}’s effort in making the tech industry more inclusive and diversified.
+  I also had a great conversation with {Head of Solution Architecture} and {Head of Portfolio} during the culture interview, and I really appreciate {company name}’s effort in making the tech industry more inclusive and diversified.
 
   I look forward to discussing this opportunity with you more. Please do not hesitate to reach out if there is any additional information I can provide to support your decision-making.
 

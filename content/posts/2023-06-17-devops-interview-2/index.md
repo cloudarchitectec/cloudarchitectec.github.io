@@ -17,7 +17,7 @@ tags: ["DevOps 工程師","澳洲面試心得"]
 episodeseries: ["DevOps 面試紀錄"]
 ---
 
-Round 2: Culture Interview with the GM of Engineering & Architecture and the Head of Portfolio
+Round 2: Culture Interview with the Head of Solution Architecture and the Head of Portfolio
 
 ### 從對話式面試經驗，回歸傳統面試模式
 

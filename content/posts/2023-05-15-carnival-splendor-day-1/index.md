@@ -20,7 +20,7 @@ episodeseries: ["Carnival Splendor 郵輪"]
 
 ### 前言
 
-住在布里斯本的我跟住在塔斯馬尼亞的友人 Ashley 決定一起進行一個為期九天的南太平洋郵輪之旅。這是我人生第一次的郵輪旅行，Ashley 則是在十年前參加過一個類似的郵輪行程。這趟郵輪之行從雪梨出發，途中會經過 Vanuatu (台灣: 萬那杜/中國: 瓦努阿圖) 的 Mystery Island 跟 New Caledonia (新喀里多尼亞)的 Noumea 小島、Lifou 小島。除去登船當天以及下船當天，我們會有四天在海上的行程以及四天在小島上的行程。
+住在布里斯本的我跟住在塔斯馬尼亞的友人 Ashley 決定一起進行一個為期 10 天 9 夜的南太平洋郵輪之旅。這是我人生第一次的郵輪旅行，Ashley 則是在十年前參加過一個類似的郵輪行程。這趟郵輪之行從雪梨出發，途中會經過 Vanuatu (台灣: 萬那杜/中國: 瓦努阿圖) 的 Mystery Island 跟 New Caledonia (新喀里多尼亞)的 Noumea 小島、Lifou 小島。除去登船當天以及下船當天，我們會有四天在海上的行程以及四天在小島上的行程。
 
 我們訂的是有陽台的雙人房，一個人大概是 1200 澳幣，我覺得就一趟包吃包住的旅行來說價位還算合理。詳細的行程資訊請參考郵輪公司的官方網站:[Carnival Splendor](https://www.carnival.com.au/cruise-ships/carnival-splendor?gclid=Cj0KCQjwu-KiBhCsARIsAPztUF1B8jgTP6Wzn-B7RAF8712AR9k2fl12NQaL460P8mqYZKXyv6O8cewaArifEALw_wcB)。
 

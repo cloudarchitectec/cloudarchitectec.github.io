@@ -39,9 +39,9 @@ categories: ["澳洲生活"]
 
 不得不說 Amazon 的職場生活真的讓我歎為觀止，裡面的職場文化跟資源都太豐富了，現在的我還是非常以曾經身為一個 Amazonian 為榮！
 
-離開 Amazon 後我進入了微軟，雖然在另一個世界級的軟體公司工作是一件很幸運的事，但不得不說那可能是我在職場最不開心的一段時間XD 所以我只待了短短八個月，就毅然覺得我必須要再來轉職一次！
+離開 Amazon 後我進入了微軟，雖然在另一個世界級的軟體公司工作是一件很幸運的事，但不得不說那可能是我在職場最不開心的一段時間XD 所以我只待了短短九個月，就毅然覺得我必須要再來轉職一次！
 
-這次我挑戰的是 DevOps Engineering，其實我根本沒有 DevOps 背景 (我的背景是 web development + cloud computing)，也不能真的算是一個 software engineer (之前認真寫 code 都是在 coding bootcamp 的學習時期，在 Amazon 我也只寫了 CloudFormation，在微軟八個月一行 code 都沒有寫)，沒想到還是幸運拿到了 DevOps Engineer 的工作，我之前也分享過我成為 DevOps 工程師半年的心得：
+這次我挑戰的是 DevOps Engineering，其實我根本沒有 DevOps 背景 (我的背景是 web development + cloud computing)，也不能真的算是一個 software engineer (之前認真寫 code 都是在 coding bootcamp 的學習時期，在 Amazon 我也只寫了 CloudFormation，在微軟九個月一行 code 都沒有寫)，沒想到還是幸運拿到了 DevOps Engineer 的工作，我之前也分享過我成為 DevOps 工程師半年的心得：
 
 [**轉職 DevOps 工程師的第六個月：從焦慮到找到穩定節奏**](/posts/2024-01-25-DevOps-for-6-months/):
 
@@ -49,7 +49,7 @@ categories: ["澳洲生活"]
 
 現在的我也已經在這個職位滿一年了！說實話，這個職位的工作內容是我最喜歡的，而且整個團隊的氣氛也非常好。
 
-今年五月我去了一趟歐洲三個禮拜(對我的旅程有興趣的人，可以參考我的[一個女生的歐洲獨旅](/posts/2024-08-10-europe-summary/)系列)、八月底我去了一趟紐西蘭北島學習滑單板 (snowboarding)，上週六才剛回來。
+今年五月我去了一趟歐洲 17 天(對我的旅程有興趣的人，可以參考我的[一個女生的歐洲獨旅](/posts/2024-08-10-europe-summary/)系列)、八月底我去了一趟紐西蘭北島學習滑單板 (snowboarding)，上週六才剛回來。
 
 [**[一個女生的歐洲獨旅]： 荷德瑞奧 17 天自助總花費以及心得**](/posts/2024-08-10-europe-summary/)  
  

@@ -95,7 +95,7 @@ DevOps 工程師的技能樹有：
   * cloud infrastructure: AWS, Azure or GCP
   * **infrastructure as code (IaC)** : 如果是 AWS 平台那就是 AWS CloudFormation in Json or YAML、SDK、CDK。如果是 Azure 平台那就是 Bicep 或 Azure Resource Manager。如果是要跨平台的話，目前業界最常用的工具是 Terraform。
   * **程式語言** ：最常見的是 TypeScript 或 Python。
-  * CI/CD tools: AWS 的 CodePipeline 系列、Azure 的 Azure DevOps、第三方軟體像是 Jenkins、OptusDeploy 等等
+  * CI/CD tools: AWS 的 CodePipeline 系列、Azure 的 Azure DevOps、第三方軟體像是 Jenkins、Octopus Deploy 等等
   * Logging/monitoring： AWS CloudWatch、Azure Monitor、DataDog、Splunk 等等
   * **Scripting** ：Bash script, PowerShell script
 
