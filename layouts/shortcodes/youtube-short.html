@@ -1,0 +1,11 @@
+{{- /* Portrait YouTube Short. Usage: {{< youtube-short id="VIDEO_ID" title="說明" >}} */ -}}
+{{- $id := .Get "id" -}}
+{{- $title := .Get "title" | default "YouTube video" -}}
+<figure class="post-video-short">
+  <iframe src="https://www.youtube-nocookie.com/embed/{{ $id }}" title="{{ $title }}"
+    loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  {{- with .Get "caption" }}
+  <figcaption>{{ . | markdownify }}</figcaption>
+  {{- end }}
+</figure>

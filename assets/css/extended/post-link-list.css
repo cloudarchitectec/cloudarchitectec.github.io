@@ -6,7 +6,7 @@
 }
 
 .series-nav-list,
-.series-nav-recent {
+.series-nav-window {
   margin: 0;
   padding: 0 0 0 1.1rem;
   list-style: disc;
@@ -14,7 +14,7 @@
 
 .series-term-list li,
 .series-nav-list li,
-.series-nav-recent li {
+.series-nav-window li {
   padding: 0;
   line-height: 1.6;
 }
@@ -24,24 +24,24 @@
 }
 
 .series-nav-list li,
-.series-nav-recent li {
+.series-nav-window li {
   margin: 0.35rem 0;
   display: list-item;
 }
 
 .series-nav-list li::marker,
-.series-nav-recent li::marker {
+.series-nav-window li::marker {
   color: var(--secondary);
 }
 
 .series-nav-list li.is-current,
-.series-nav-recent li.is-current {
+.series-nav-window li.is-current {
   font-weight: 600;
 }
 
 .series-term-list a,
 .series-nav-list a,
-.series-nav-recent a,
+.series-nav-window a,
 .series-nav-all-link,
 .related-posts-list a {
   color: var(--secondary);
@@ -52,7 +52,7 @@
 
 .series-term-list a:hover,
 .series-nav-list a:hover,
-.series-nav-recent a:hover,
+.series-nav-window a:hover,
 .series-nav-all-link:hover,
 .related-posts-list a:hover {
   color: var(--primary);
@@ -60,7 +60,7 @@
 }
 
 .series-nav-list li.is-current a,
-.series-nav-recent li.is-current a {
+.series-nav-window li.is-current a {
   color: var(--primary);
   pointer-events: none;
   cursor: default;

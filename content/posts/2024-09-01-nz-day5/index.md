@@ -12,7 +12,7 @@ tags: ["旅遊","自駕","滑雪","紐西蘭"]
 episodeseries: ["紐西蘭旅記"]
 ---
 
-* * *
+
 
 ### [兩個女生的紐西蘭自駕滑雪行]：2024.09.05–09.06 滑完雪就是要泡湯！療癒的 Rotorua 行程
 
@@ -44,23 +44,19 @@ episodeseries: ["紐西蘭旅記"]
 
 接著我們就驅車前往下一個城市 Rotorua! 非常幸運剛好碰到他們每週四一次的夜市！吃了超多亞洲街頭小吃，非常開心😋
 
-{{< gallery cols="3" >}}
+{{< gallery cols="3" caption="夜市小吃" >}}
 {{< figure src="images/medium-1*XB2f9tZXntnQiY7ejJ2fjg.jpg" alt="Rotorua 夜市亞洲街頭小吃" >}}
 {{< figure src="images/medium-1*TEJ97gg9qTVSPhf_tvJc1Q.jpg" alt="紐西蘭夜市美食攤位" >}}
 {{< figure src="images/medium-1*anIbvt1DsBaa2hUzASP0Xw.jpg" alt="夜市多元文化美食" >}}
 {{< /gallery >}}
 
-*夜市小吃*
-
 不得不說我們這趟去紐西蘭真的覺得紐西蘭人口好少，走在路上或是商店裡都沒有人（紐西蘭國土是台灣七倍，但人口只有七百萬)。感覺經濟活動有相對蕭條，難怪很多紐西蘭人都跑來澳洲工作🤣
 
-{{< gallery cols="3" >}}
+{{< gallery cols="3" caption="Rotorua 也有一個很大的湖～" >}}
 {{< figure src="images/medium-1*-OXBwAy0bT5NoQ8C5bhThg.jpg" alt="Rotorua 湖畔悠閒散步" >}}
 {{< figure src="images/medium-1*oWblLoaanFTCVRQCPGIpBg.jpg" alt="Rotorua 湖邊公園風景" >}}
 {{< figure src="images/medium-1*KspSuGUmUNdG6cMOn9ia7A.jpg" alt="Rotorua 大湖壯麗景色" >}}
 {{< /gallery >}}
-
-*Rotorua 也有一個很大的湖～*
 
 ### Ciabatta Bakery
 
@@ -75,12 +71,10 @@ episodeseries: ["紐西蘭旅記"]
 
 ### Skyline 溜溜車
 
-{{< gallery cols="2" >}}
+{{< gallery cols="2" caption="Skyline" >}}
 {{< figure src="images/medium-1*6E1rYoWwlPgZ36zGc2dqoA.jpg" alt="Rotorua Skyline 溜溜車體驗" >}}
 {{< figure src="images/medium-1*TZR0Ea-y_gt5TFLsLgQBGw.jpg" alt="Skyline 溜索冒險活動" >}}
 {{< /gallery >}}
-
-*Skyline*
 
 接著跑去 Skyline，本來還在糾結溜溜車要玩幾次，後來心一橫想說來都來了，那就玩好玩滿，於是買了五次溜溜車加一次溜索的終極套裝行程😆
 
@@ -88,12 +82,10 @@ episodeseries: ["紐西蘭旅記"]
 
 ### Redwood 紅木森林健行
 
-{{< gallery cols="2" >}}
+{{< gallery cols="2" caption="Redwood" >}}
 {{< figure src="images/medium-1*zVSFD5Igb8e0nNWKoqUm-g.jpg" alt="在 Redwood 紅木森林的巨大紅木前合照" >}}
 {{< figure src="images/medium-1*VaESvSGforp84FHtAq6GRQ.jpg" alt="Redwood 紅木森林裡的蕨類與溪流" >}}
 {{< /gallery >}}
-
-*Redwood*
 
 結束 Skyline 的行程，我們前往 Redwood 紅木森林健行。真的是滿漂亮的，但路線設計有點莫名奇妙，感覺就是為了達到想要達到的長度，所以左邊繞一圈，右邊繞一圈🤣
 
@@ -105,9 +97,7 @@ episodeseries: ["紐西蘭旅記"]
 
 Until next time 🏔️
 
-{{< gallery cols="2" >}}
+{{< gallery cols="2" caption="紐西蘭伴手禮" >}}
 {{< figure src="images/medium-1*id4CbaG1DZ53J4SjuslDrg.jpg" alt="紐西蘭特產巧克力" >}}
 {{< figure src="images/medium-1*bJ57HYvOEPc2wChyxPsXpg.jpg" alt="Cookie Time 餅乾" >}}
 {{< /gallery >}}
-
-*紐西蘭伴手禮*

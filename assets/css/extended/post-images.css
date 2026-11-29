@@ -38,12 +38,52 @@
   margin-inline: auto;
 }
 
-.post-figure figcaption {
+/* Captions: small, muted and centred so they read as part of the photo,
+   not body text. Upright, since synthetic italics distort CJK glyphs. */
+.post-content .post-figure > figcaption,
+.post-content .post-gallery-figure > figcaption {
   color: var(--secondary);
-  font-size: 0.9rem;
-  font-style: italic;
+  font-size: 0.85rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.5;
   text-align: center;
-  margin-top: 0.5rem;
+  margin: 0.6rem 0 0;
+}
+
+.post-gallery-figure {
+  margin: 1.25rem 0;
+}
+
+/* Portrait YouTube Shorts: same footprint as a standalone portrait photo. */
+.post-video-short {
+  max-width: 340px;
+  margin: 1.25rem auto;
+}
+
+.post-video-short iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  border: 0;
+  border-radius: 4px;
+}
+
+.post-content .post-video-short > figcaption {
+  color: var(--secondary);
+  font-size: 0.85rem;
+  font-weight: 400;
+  text-align: center;
+  margin: 0.6rem 0 0;
+}
+
+.post-gallery-figure > .post-gallery {
+  margin: 0;
+}
+
+/* The theme's img margin would push photos past the grid and under the caption. */
+.post-gallery-figure .post-figure img {
+  margin: 0;
 }
 
 .post-gallery {
@@ -69,6 +109,14 @@
   height: 100%;
   object-fit: cover;
   aspect-ratio: 4 / 3;
+}
+
+.post-gallery--portrait .post-figure img {
+  aspect-ratio: 3 / 4;
+}
+
+.post-gallery--square .post-figure img {
+  aspect-ratio: 1 / 1;
 }
 
 @media (max-width: 768px) {

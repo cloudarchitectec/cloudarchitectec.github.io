@@ -68,6 +68,6 @@
 </picture>
 {{- end }}
 {{- with .Title }}
-<figcaption>{{ . }}</figcaption>
+<figcaption>{{ . | markdownify }}</figcaption>
 {{- end }}
 </figure>

@@ -16,7 +16,7 @@ tags: ["微軟", "Solution Architect","雲端架構師"]
 episodeseries: ["微軟雲端架構師職位解析"]
 ---
 
-* * *
+
 
 ### 微軟雲端架構師 (Azure Cloud Solution Architect) 入職九個月的反思：那些職務想像與現實的差距
 

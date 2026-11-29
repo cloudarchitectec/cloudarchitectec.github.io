@@ -17,7 +17,7 @@ tags: ["雲端架構師"]
 
 ---
 
-* * *
+
 
 ### Software Engineer、Cloud Engineer、DevOps Engineer 熱門職位技能樹大公開：都是工程師，我們寫的程式居然不一樣？
 
@@ -62,9 +62,7 @@ tags: ["雲端架構師"]
 
 如果我們用 vanilla JavaScript 舉例，左邊的程式碼會生成一個按鈕，按下去後會出現 HelloWorld 這個字。
 
-![產生 HelloWorld 按鈕的 JavaScript 範例程式碼](images/medium-1*dfEZmprhjLRQ-EhGWGVL9g.png)
-
-*JavaScript Code from W3School*
+![產生 HelloWorld 按鈕的 JavaScript 範例程式碼](images/medium-1*dfEZmprhjLRQ-EhGWGVL9g.png "JavaScript Code from W3School")
 
 複雜一點的例子可以用 React 這個奠基於 JavaScript 的 frontend framework (目前的業界標準應該是用 TypeScript 寫居多) 來寫一個圈圈叉叉的遊戲 。下面的程式碼是個 React functional component ，左手邊的這幾行程式，會變成右手邊那一個圈圈叉叉的遊戲。(題外話：圈圈叉叉這個遊戲的英文叫做 Tic-Tac-Toe，很有趣吧)。如果想看完整的程式碼或是想要自己玩玩看，這個程式碼來自 [React 的官方部落格](https://react.dev/blog/2023/03/16/introducing-react-dev)。
 
@@ -84,15 +82,11 @@ AWS 跟微軟也有自己的 consulting department，例如我之前工作的 AW
 
 所以一個雲端顧問/雲端工程師會寫的程式碼如下。這是用 CloudFormation in YAML 寫出來的程式碼，目的是在 AWS 上面部署一個有 public IP 的 EC2 instance，完整說明可以參考[官方文件](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-instance.html)。
 
-![部署 EC2 instance 的 CloudFormation YAML 範例](images/medium-1*S6AtYTqhXWKoe6V9YXsGJg.png)
-
-*EC2 in yaml from AWS*
+![部署 EC2 instance 的 CloudFormation YAML 範例](images/medium-1*S6AtYTqhXWKoe6V9YXsGJg.png "EC2 in yaml from AWS")
 
 如果我們舉一個比較複雜的例子，假設我們要在 AWS 上部署一個 Wordpress 網站跟一個 MySQL DB 作為資料庫，那我們的程式碼就會像圖片裡那樣。完整的程式碼來自 [AWS 網站](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/sample-templates-applications-ap-southeast-2.html)的[這個連結](https://s3.ap-southeast-2.amazonaws.com/cloudformation-templates-ap-southeast-2/WordPress_Single_Instance.template)。
 
-![部署 WordPress 與 MySQL 的 CloudFormation 範本](images/medium-1*xeIZ_bTlaYfiXqpDIWnCFw.png)
-
-*CloudFormation template from AWS*
+![部署 WordPress 與 MySQL 的 CloudFormation 範本](images/medium-1*xeIZ_bTlaYfiXqpDIWnCFw.png "CloudFormation template from AWS")
 
 ### DevOps 工程師 (DevOps Engineer)
 
@@ -113,9 +107,7 @@ DevOps 工程師的技能樹有：
 
 讓我們以 Azure DevOps Pipeline 的程式碼為例，完整程式碼可以參考[微軟網站](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/templates?view=azure-devops&pivots=templates-includes)。
 
-![Azure DevOps Pipeline 範本程式碼](images/medium-1*rJfwKwq1-XkI3sCHPvHKVQ.png)
-
-*Azure DevOps Pipeline template from Microsoft*
+![Azure DevOps Pipeline 範本程式碼](images/medium-1*rJfwKwq1-XkI3sCHPvHKVQ.png "Azure DevOps Pipeline template from Microsoft")
 
 就 DevOps 工程師的日常來說，雖然寫程式是日常，但很大部分的重點其實是在 tooling 跟 automation 上面。
 

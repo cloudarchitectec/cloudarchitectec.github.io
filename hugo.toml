@@ -25,6 +25,18 @@ disablePathToLower = true
   tag = "tags"
   episodeseries = "episodeseries"
 
+# Ranks "你可能也喜歡" recommendations by shared tags, then category.
+[related]
+  includeNewer = true
+  threshold = 1
+  toLower = false
+  [[related.indices]]
+    name = "tags"
+    weight = 100
+  [[related.indices]]
+    name = "categories"
+    weight = 40
+
 [minify]
   disableXML = true
   minifyOutput = true

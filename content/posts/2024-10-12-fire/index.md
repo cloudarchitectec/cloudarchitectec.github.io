@@ -20,7 +20,7 @@ episodeseries: ["好想要退休"]
 
 如果你還沒有看過上一篇「我與退休之間的距離」，好奇 EC 怎麼算出我離退休還有 18 年的距離，請閱讀：[《[好想要退休]：我與退休之間的距離：澳洲工程師是否比台灣更容易達成財務自由 (FIRE)？》](/posts/2024-09-27-how-long-tofire/)
 
-* * *
+
 
 這篇文章我想要來分享一下我最近研究的一個成功案例。
 
@@ -50,11 +50,11 @@ episodeseries: ["好想要退休"]
 
 以下是該網友的關於通膨跟為什麼要這麼早退休的回覆：
 
-* * *
+
 
 ![PTT 宅男退休分享文截圖第一頁](images/medium-1*POjgwMluh9qI2nOqAR8Jgw.jpg)
 
-*![PTT 宅男退休分享文截圖第二頁](images/medium-1*38JWFFErSC_uEtd6rDrTow.jpg)*
+![PTT 宅男退休分享文截圖第二頁](images/medium-1*38JWFFErSC_uEtd6rDrTow.jpg)
 
 ### 心得
 

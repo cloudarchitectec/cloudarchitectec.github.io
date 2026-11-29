@@ -1,10 +1,29 @@
+{{- $page := . -}}
 {{- $cat := index .Params.categories 0 -}}
 {{- if $cat -}}
   {{- $pool := where site.RegularPages "Type" "posts" -}}
   {{- $pool = where $pool "Draft" false -}}
-  {{- $pool = where $pool "Params.categories" "intersect" (slice $cat) -}}
-  {{- $pool = where $pool "Permalink" "ne" .Permalink -}}
-  {{- $related := first 3 ($pool.ByDate.Reverse) -}}
+  {{- /* Same-series posts are already listed by series_nav. */ -}}
+  {{- with .Params.episodeseries -}}
+    {{- $pool = complement (where $pool "Params.episodeseries" "intersect" .) $pool -}}
+  {{- end -}}
+  {{- /* Tag/category matches first, then the newest posts in the same category. */ -}}
+  {{- $newest := (where $pool "Params.categories" "intersect" (slice $cat)).ByDate.Reverse -}}
+  {{- $candidates := ($pool.Related $page) | append $newest -}}
+  {{- $related := slice -}}
+  {{- $seenLinks := slice -}}
+  {{- $seenSeries := slice -}}
+  {{- range $candidates -}}
+    {{- $series := "" -}}
+    {{- with .Params.episodeseries }}{{ $series = index . 0 }}{{ end -}}
+    {{- $fresh := and (lt (len $related) 3) (ne .Permalink $page.Permalink) (not (in $seenLinks .Permalink)) -}}
+    {{- /* At most one post per series keeps the list varied. */ -}}
+    {{- if and $fresh (or (eq $series "") (not (in $seenSeries $series))) -}}
+      {{- $related = $related | append . -}}
+      {{- $seenLinks = $seenLinks | append .Permalink -}}
+      {{- with $series }}{{ $seenSeries = $seenSeries | append . }}{{ end -}}
+    {{- end -}}
+  {{- end -}}
   {{- if gt (len $related) 0 -}}
 <nav class="related-posts" aria-label="你可能也喜歡">
   <h2 class="related-posts-heading">你可能也喜歡</h2>

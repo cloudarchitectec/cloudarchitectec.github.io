@@ -58,7 +58,7 @@ A: 當我發現自己已經開始需要研究保險的時候XDDD
 
 ![澳洲退休金保險對比分析](images/medium-1*n02Wjg6x5DVnDwajCdY7fg.png)
 
-* * *
+
 
 #### 2\. 買保險比想像中麻煩！
 

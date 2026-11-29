@@ -21,7 +21,7 @@ tags: ["AWS", "雲端架構師"]
 ### 澳洲亞馬遜 AWS Professional Services 員工的必經關卡 — Awesome Builder
 
 
-* * *
+
 
 Awesome Builder (簡稱 AB) 是 AWS Professional Services Team 新進員工的必經關卡，分為三個階段，每個階段都要通過 3–5 位考官的認可 (考官人選包含直屬經理、同部門的前輩、不同部門但平常需要合作的同事)，才能順利通過。
 

@@ -16,7 +16,7 @@ tags: ["AWS"]
 
 ---
 
-* * *
+
 
 ### 從 AWS (Amazon Web Services) 到微軟 Azure：為什麼我決定跳槽到另一朵雲？
 
@@ -43,9 +43,7 @@ AWS 是雲端科技的龍頭，市占率大概是 1/3，遠遠超過第二名的
 
 ![微軟Surface耳機周邊產品](images/medium-1*fDf1HKJUmjR28mfykR-6fA.jpg)
 
-![微軟Surface配件組合套裝](images/medium-1*RZMi4d4OgM93QCOIJrLgZA.jpg)
-
-*Surface headphones 2, surface mouse, surface pen and surface dock*
+![微軟Surface配件組合套裝](images/medium-1*RZMi4d4OgM93QCOIJrLgZA.jpg "Surface headphones 2, surface mouse, surface pen and surface dock")
 
 Surface Headphones 是我這輩子唯一考慮過要買的微軟產品!!! 我的天啊! 微軟真心超大方的，光這一盒設備加起來市值就是 $900 澳幣(近台幣兩萬)。算是為新工作帶來了一個好的開頭XD
 

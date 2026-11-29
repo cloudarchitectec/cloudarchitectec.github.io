@@ -19,9 +19,7 @@ episodeseries: ["萬那杜旅記"]
 
 事後我跟奶奶聊天，奶奶說早餐的確是 7–7:30 供應，但她今天睡過頭了🤣🤣🤣
 
-![民宿陽台悠閒早餐](images/medium-1*nBkAuiQCo0QWzRA2jhxGtw.jpg)
-
-*坐在陽台吃早餐，其實也是滿愜意的*
+![民宿陽台悠閒早餐](images/medium-1*nBkAuiQCo0QWzRA2jhxGtw.jpg "坐在陽台吃早餐，其實也是滿愜意的")
 
 然後我跟她反應了沒熱水的事，她說應該是沒瓦斯了，她今天會處理。
 
@@ -29,12 +27,10 @@ episodeseries: ["萬那杜旅記"]
 
 ### 神奇的萬那杜公車
 
-{{< gallery cols="2" >}}
+{{< gallery cols="2" caption="萬那杜巴士" >}}
 {{< figure src="images/medium-1*xe_ec0to0XYST_WM7wk8DQ.jpg" alt="萬那杜老舊私營巴士" >}}
 {{< figure src="images/medium-1*oYu-2XiLel_ITQ6Q8Qoc_A.jpg" alt="當地特色小巴交通" >}}
 {{< /gallery >}}
-
-*萬那杜巴士*
 
 萬那杜的公車沒有固定形式，只能靠車牌前面的 B 來辨認，感覺很像私營小巴，因為真的每台車都不一樣，多數巴士的內裝也都非常老舊、各有各的風格，我試著跟其中一個巴士司機聊了一下，他似乎沒辦法跟我解釋其中奧祕，只跟我說反正就是認車牌。
 
@@ -59,14 +55,12 @@ episodeseries: ["萬那杜旅記"]
 一開始她推薦我去一個海邊，但那個地方是我週五打算去的景點，於是她就推薦了我去市區附近的 Banyan bar。
 
 
-{{< gallery cols="2" >}}
+{{< gallery cols="2" caption="Banyan Bar" >}}
 {{< figure src="images/medium-1*ua_ZWPNFTjcTX4KIbvBgcw.jpg" alt="Banyan Bar 海邊酒吧" >}}
 {{< figure src="images/medium-1*h0HtVaj0NgkE_UuMxE7tsQ.jpg" alt="海濱餐廳休憩環境" >}}
 {{< figure src="images/medium-1*i-78nDAdb3S-DEgXOlChdg.jpg" alt="太平洋海邊風情" >}}
 {{< figure src="images/medium-1*zF4Q-uHNOViv4-rEPAa4qw.jpg" alt="Banyan Bar 用餐空間" >}}
 {{< /gallery >}}
-
-*Banyan Bar*
 
 出門後我在外面等了一下公車，但週日真的沒什麼車子。想說不如走去機場可能比較有機會（後來發現從民宿走去機場真的超近！只是黃土路，沒鋪柏油，拖著行李箱其實也不好走）。
 
@@ -78,21 +72,17 @@ episodeseries: ["萬那杜旅記"]
 
 但我還是很推薦 Rossi’s 這間餐廳，風景優美就在海邊、服務好（居然先上了一杯免費的萊姆水）、食物好吃，而且海風徐徐很涼爽！（萬那杜 99% 的地方都沒有冷氣，包含機場、旅館、餐廳、超市🤣）
 
-{{< gallery cols="2" >}}
+{{< gallery cols="2" caption="市區一角與 Rossi 的餐點" >}}
 {{< figure src="images/medium-1*BAWajt78KnqAnaC1M9Xu8Q.jpg" alt="萬那杜市區街景一角" >}}
 {{< figure src="images/medium-1*IcQLON4WrjDLCgkuF210_A.jpg" alt="Rossi餐廳美味餐點" >}}
 {{< /gallery >}}
 
-*市區一角與 Rossi 的餐點*
-
 而且 Port Vila 真的是滿漂亮的，市區附近走路 10 分鐘就可以看到美到不行的海邊，海水清澈到我還看到小魚了😆
 
-{{< gallery cols="2" >}}
+{{< gallery cols="2" caption="市區就有很美的海景" >}}
 {{< figure src="images/medium-1*O1Ccz_ja6fUNB702WHRZ0w.jpg" alt="Port Vila 清澈海水" >}}
 {{< figure src="images/medium-1*zwegydr3Jd1lgQzXZDnUfQ.jpg" alt="太平洋海邊美景" >}}
 {{< /gallery >}}
-
-*市區就有很美的海景*
 
 ### 當地市集
 
@@ -115,10 +105,10 @@ Au Bon Marche 是當地的連鎖超市，我去逛的這間分店其實滿大的
 逛著逛著看到一條特別的走道，一開始還以為這一個走道是賣布的🤣 後來才發現是萬那杜從週六中午開始到週一中午不能賣酒，所以就直接用布蓋起來😆
 
 
-{{< gallery cols="3" >}}
-{{< figure src="images/medium-1*hr5Zl7fjvple8fLm3qhmOw.jpg" alt="Au Bon Marche 連鎖超市" caption="Au Bon Marche 連鎖超市" >}}
-{{< figure src="images/medium-1*KTKZFH2n4JoDdaPySPpDqA.jpg" alt="超市酒類區布幕遮蓋" caption="超市酒類區" >}}
-{{< figure src="images/medium-1*vX0owHmslNh8Meghoioplg.jpg" alt="零食採買" caption="零食採買" >}}
+{{< gallery cols="3" caption="圖 1：Au Bon Marche 連鎖超市；圖 2：超市酒類區；圖 3：零食採買" >}}
+{{< figure src="images/medium-1*hr5Zl7fjvple8fLm3qhmOw.jpg" alt="Au Bon Marche 連鎖超市" >}}
+{{< figure src="images/medium-1*KTKZFH2n4JoDdaPySPpDqA.jpg" alt="超市酒類區布幕遮蓋" >}}
+{{< figure src="images/medium-1*vX0owHmslNh8Meghoioplg.jpg" alt="零食採買" >}}
 {{< /gallery >}}
 
 逛完超市其實也才兩點多，但我真心無處可去😆 只好搭公車回機場換匯（至少這個公車司機沒有騙我錢😆），然後走路回民宿，也算是度過悠閒的一天～

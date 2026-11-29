@@ -28,24 +28,20 @@ episodeseries: ["一個女生的歐洲獨旅"]
 
 我甚至還帶了我在紐倫堡買的爆米花（沒錯我還沒吃完)。
 
-{{< gallery cols="2" >}}
+{{< gallery cols="2" caption="林德霍夫宮的山景" >}}
 {{< figure src="images/medium-1*_Nf9bG9WsRZnmWhx5x0-Ng.jpg" alt="林德霍夫宮後方阿爾卑斯山雪景" >}}
 {{< figure src="images/medium-1*c-JLOZwfQOcAgIM_V1Silw.jpg" alt="林德霍夫宮周圍山景" >}}
 {{< /gallery >}}
-
-*林德霍夫宮的山景*
 
 這個團只有包含遊覽車上的解說，如果要入內參觀兩個城堡，門票需要上車後另外用現金購買，兩個城堡一共是 33 歐。我上網查到的資訊是林德霍夫宮裡面其實滿小的，沒什麼好參觀的，外面的花園還比較漂亮，所以我就沒買這個門票，單買新天鵝堡的參觀門票是 19 歐。
 
 ### 林德霍夫宮 Schloss Linderhof
 
-{{< gallery cols="3" >}}
+{{< gallery cols="3" caption="林德霍夫宮" >}}
 {{< figure src="images/medium-1*SZwEaOh11Ke3Kib768magA.jpg" alt="路德維希二世國王的林德霍夫宮外觀" >}}
 {{< figure src="images/medium-1*BhJj-sE7lXIPl3aNgtjz8g.jpg" alt="林德霍夫宮精緻的巴洛克式建築" >}}
 {{< figure src="images/medium-1*DUCT3ogbvLT56TuYUlNnFw.jpg" alt="德國林德霍夫宮全景" >}}
 {{< /gallery >}}
-
-*林德霍夫宮*
 
 林德霍夫宮從外觀看的確是滿小的，如果你看過其他歐洲城堡，我覺得看起來裝飾也不是特別精緻，難怪國王立志要蓋一個超豪華新天鵝堡XDD
 
@@ -57,9 +53,7 @@ episodeseries: ["一個女生的歐洲獨旅"]
 
 ### 新天鵝堡 Schloss Neuschwanstein
 
-![瑪麗安橋上新天鵝堡最佳拍攝角度](images/medium-1*WB02YiElLutRyeP8coe6TA.jpg)
-
-*瑪麗安橋才能拍到的最佳角度*
+![瑪麗安橋上新天鵝堡最佳拍攝角度](images/medium-1*WB02YiElLutRyeP8coe6TA.jpg "瑪麗安橋才能拍到的最佳角度")
 
 接下來第二個行程就是新天鵝堡了！雖然是跟團，但我覺得時間還滿充裕的，我們大約下午 1:30 抵達，5:30 才離開。導覽小姐幫我們預約的導覽是下午 4:10，參觀完內部之後走下來集合時間剛好差不多。
 
@@ -75,12 +69,10 @@ episodeseries: ["一個女生的歐洲獨旅"]
 
 3\. 搭馬車，單程 8 歐: 網路上有部落客說她覺得馬很辛苦，建議大家不要去搭，我覺得這點就是見仁見智。但重點是馬走的路跟人走的路線是一樣的，要上瑪麗安橋還要再走 15–20 分鐘。我個人是覺得不如搭公車，一下車走 5 分鐘就可以到橋上了。
 
-{{< gallery cols="2" >}}
+{{< gallery cols="2" caption="瑪麗安橋" >}}
 {{< figure src="images/medium-1*7OqqYQ30RTxqiGCYlZw4yw.jpg" alt="懸在山谷上方的瑪麗安橋遠景" >}}
 {{< figure src="images/medium-1*JEigA0W7iUQ5sI0mJ2XZXg.jpg" alt="瑪麗安橋橋面與遊客" >}}
 {{< /gallery >}}
-
-*瑪麗安橋*
 
 瑪麗安橋的重要性在於，只有在這裡你才可以從最佳角度拍到新天鵝堡（就像在迪士尼 logo 上的一樣)，當天遊客雖多，但是稍微等一下還是可以找到不錯的拍照角度。
 

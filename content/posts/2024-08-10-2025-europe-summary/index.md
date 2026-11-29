@@ -34,9 +34,7 @@ episodeseries: ["一個女生的歐洲獨旅"]
 
 ### 花費
 
-![歐洲17天自助旅行費用分析圖表](images/medium-1*VSBL1Ga01lA0h_ugMTmCvA.png)
-
-*旅費分析*
+![歐洲17天自助旅行費用分析圖表](images/medium-1*VSBL1Ga01lA0h_ugMTmCvA.png "旅費分析")
 
 {{< exchange-note >}}
 本文澳幣換算台幣的金額以「1 澳幣≈21 台幣」粗略換算，方便讀者參考；實際匯率會隨時間變動，請以換匯當時的匯率為準。
@@ -46,9 +44,7 @@ episodeseries: ["一個女生的歐洲獨旅"]
 
 
 
-![歐洲獨旅紀念品伴手禮收藏](images/medium-1*737C75lS7B1NQxbjQqlVQw.jpg)
-
-*整趟旅行的紀念品，包含伴手禮*
+![歐洲獨旅紀念品伴手禮收藏](images/medium-1*737C75lS7B1NQxbjQqlVQw.jpg "整趟旅行的紀念品，包含伴手禮")
 
 個人紀念品的部分就是一罐 Rituals 的保養油、少女峰上獲得的馬克杯跟幾張不在照片裡的明信片。瑞士的巧克力是送公司同事跟朋友的伴手禮，德國的膠囊保養品則為一半自用一半送禮用。
 

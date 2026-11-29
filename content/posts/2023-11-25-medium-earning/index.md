@@ -13,7 +13,7 @@ images: ['images/medium-0*IcY5dAmbSyvZdlXl.jpg', 'images/medium-1*FHBszSnAcT6KbL
 categories: ["澳洲生活"]
 ---
 
-* * *
+
 
 ### 經營 Medium 一年，我到底賺了多少錢？
 
@@ -109,19 +109,13 @@ Medium 的文章收入計算其實非常複雜！雖然官方有公佈一些計�
 
 
 
-![Medium年度收入總計](images/medium-1*Bjr1jWxTvM02DgtNu0o-rQ.jpg)
-
-*Medium income*
+![Medium年度收入總計](images/medium-1*Bjr1jWxTvM02DgtNu0o-rQ.jpg "Medium income")
 
 我目前為止有 403 個粉絲，38 個人使用 email 訂閱我的 Medium，平均來說每個月閱讀次數大概是 5000。
 
-![Medium粉絲數量統計](images/medium-1*majJdF6On50KL0IyVSTNug.png)
+![Medium粉絲數量統計](images/medium-1*majJdF6On50KL0IyVSTNug.png "粉絲數量")
 
-*粉絲數量*
-
-![Medium文章閱讀次數統計](images/medium-1*vVQCjERdwFMAtipQzFYQGQ.png)
-
-*文章閱讀次數*
+![Medium文章閱讀次數統計](images/medium-1*vVQCjERdwFMAtipQzFYQGQ.png "文章閱讀次數")
 
 其實真的算是非常小咖啦！而且仔細一看就會發現付出跟收入完全不符合正比，感覺真的就是在用愛發電😆
 

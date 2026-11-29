@@ -10,9 +10,15 @@
 <nav class="series-nav" aria-label="系列導覽">
   <p class="series-nav-heading">{{ $seriesLabel }}系列</p>
     {{- if gt $seriesCount 5 -}}
-      {{- $recentPosts := collections.First 3 (collections.Sort $seriesPosts "Date" "desc") -}}
-  <ul class="series-nav-recent">
-      {{- range $recentPosts -}}
+      {{- /* Long series: show a 5-post window centred on the current post. */ -}}
+      {{- $currentIndex := 0 -}}
+      {{- range $i, $p := $seriesPosts -}}
+        {{- if eq $p.Permalink $page.Permalink }}{{ $currentIndex = $i }}{{ end -}}
+      {{- end -}}
+      {{- $start := math.Max 0 (math.Min (sub $currentIndex 2) (sub $seriesCount 5)) | int -}}
+      {{- $windowPosts := collections.First 5 (collections.After $start $seriesPosts) -}}
+  <ul class="series-nav-window">
+      {{- range $windowPosts -}}
     <li{{- if eq .Permalink $page.Permalink }} class="is-current"{{- end -}}>
       <a href="{{ .RelPermalink }}">{{ .Title }}</a>
     </li>
