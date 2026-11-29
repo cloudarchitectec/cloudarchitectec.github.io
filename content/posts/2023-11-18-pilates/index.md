@@ -12,6 +12,7 @@ cover:
     photo_url: "https://unsplash.com"
 images: ['images/medium-0*RRTjZyO7i2FCSmM-.jpg', 'images/medium-1*EGMeKQfy_75a5-xZry2xTg.jpg', 'images/medium-1*vZFyomAS_VX54Lo5MDqbdQ.jpg', 'images/medium-1*8mYZNpr0isaqw6x1F7fFwQ.jpg', 'images/medium-1*IqrCubsSNaHqBc2jHuizeA.jpg', 'images/medium-1*M8ckqxttpdCx7ChyxJtxiw.jpg', 'images/medium-1*iNULrvQmIESqqY4WQHfIkQ.jpg']
 categories: ["澳洲生活"]
+tags: ["布里斯本"]
 
 ---
 

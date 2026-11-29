@@ -24,6 +24,16 @@
   {{ end }}
 {{ end }}
 
+<nav class="cat-jump" aria-label="跳到分類">
+{{- range $ordered }}
+  {{- if eq . "EC" }}{{ continue }}{{ end }}
+  {{- $n := len (where $posts "Params.categories" "intersect" (slice .)) }}
+  {{- if $n }}
+  <a class="cat-jump-item" href="#cat-{{ . | anchorize }}">{{ partial "category_icon.html" . }}<span>{{ . }}</span></a>
+  {{- end }}
+{{- end }}
+</nav>
+
 <div class="cat-posts">
 {{ range $ordered }}
   {{ $category := . }}
@@ -31,7 +41,7 @@
   {{ $categoryPosts := where $posts "Params.categories" "intersect" (slice $category) }}
   {{ if $categoryPosts }}
 
-<h3><a href="/categories/{{ $category | urlize }}/"><strong>{{ $category }}</strong></a></h3>
+<h3 id="cat-{{ $category | anchorize }}"><a href="/categories/{{ $category | urlize }}/"><strong>{{ $category }}</strong></a></h3>
 <ul>
 {{ range $categoryPosts.ByDate.Reverse }}
 <li><a href="{{ .RelPermalink }}">{{ .Title | htmlEscape }}</a></li>

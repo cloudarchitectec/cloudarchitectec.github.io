@@ -11,7 +11,7 @@ cover:
   caption: "我的隨身包是去年在台中買的俏皮 (CiaoPi) 恐龍包，我覺得很促咪XD 火車上人多到爆炸，沒訂位的我只好跟這個小哥一樣坐在車廂地板上"
 images: ['images/medium-1*18VTKHbsJVlx6ln8l3IecQ.jpg', 'images/medium-1*o8RmRCLMePhw-EvMo7rKOw.jpg', 'images/medium-1*z-fGC0otV3QJBW9fv6w0UA.jpg', 'images/medium-1*5HSWq9Dj31bIP6-dA4crMQ.jpg', 'images/medium-1*orOwmMu2x-o-pkYHdsVL6A.jpg', 'images/medium-1*gAUkdJVLu2V_Y3o5dX84lQ.jpg', 'images/medium-1*S9Btvnyj2JnPPigFZuEu-w.jpg', 'images/medium-1*-UL8R1yBEdZJvPKTVDJN9g.jpg', 'images/medium-1*VjQ5kVpYe0dLEYRiDP0Ajw.jpg', 'images/medium-1*MrvTbDRBHr-sdVnP1joIdQ.jpg', 'images/medium-1*3ZVoT9IeWZlnOIFOX0SP5g.jpg', 'images/medium-1*TP_azikIT6LICW1xpSxE8A.jpg', 'images/medium-1*zLVmZNEfw6w7uhhsGUdxpg.jpg', 'images/medium-0*nmiB7RPq0Sjb6X79.png']
 categories: ["旅行紀錄"]
-tags: ["獨旅","旅遊", "歐洲",  "德國"]
+tags: ["獨旅", "歐洲", "德國"]
 episodeseries: ["一個女生的歐洲獨旅"]
 ---
 

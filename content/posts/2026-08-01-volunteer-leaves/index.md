@@ -12,7 +12,7 @@ cover:
     photo_url: "https://unsplash.com/photos/fire-between-woman-and-boy-XI7lwAWzhZQ"
 images: ["images/XI7lwAWzhZQ-unsplash.jpg", "images/switched-on.jpeg", "images/pastries.jpeg", "images/map.jpeg", "images/solar-panels.jpeg"]
 categories: ["澳洲職場"]
-tags: ["公益", "義工", "能源"]
+tags: ["公益"]
 ---
 
 現職澳洲能源公司的員工福利之一，是每年有兩天義工假（Volunteer Leaves），可以請假去做公益，薪水照領。

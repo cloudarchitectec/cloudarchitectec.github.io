@@ -172,13 +172,13 @@ def description_errors(description: str | None, post_date: str | None, draft: bo
         if len(description) > DESCRIPTION_MAX_CHARS:
             return [
                 f"description is {len(description)} characters "
-                f"(max {DESCRIPTION_MAX_CHARS}; aim for about 60–100)"
+                f"(max {DESCRIPTION_MAX_CHARS})"
             ]
         return []
     if not draft and (post_date or "")[:10] >= DESCRIPTION_REQUIRED_FROM:
         return [
             "required front matter missing: description "
-            f"(about 60–100 characters, max {DESCRIPTION_MAX_CHARS})"
+            f"(max {DESCRIPTION_MAX_CHARS} characters)"
         ]
     return []
 

@@ -31,7 +31,7 @@ images:
   - "images/cafe-3.JPG"
   - "images/hotdog.JPG"
 categories: ["旅行紀錄"]
-tags: ["烏茲別克", "中亞", "旅遊", "希瓦"]
+tags: ["烏茲別克", "中亞"]
 episodeseries: ["勇闖烏茲別克"]
 ---
 
@@ -105,7 +105,7 @@ episodeseries: ["勇闖烏茲別克"]
 
 經過昨天的修身養息，今天就開始了希瓦古城的重頭戲：我們買了 250,000UZS（約 625 台幣）的全包套票，可以在兩天內參觀約 15 個景點。
 
-{{< gallery cols="2" >}}
+{{< gallery cols="2" caption="套票可以在兩天內參觀約 15 個景點" >}}
 {{< figure src="images/visit-1.JPG" alt="希瓦古城的景點地圖" >}}
 {{< figure src="images/visit-2.JPG" alt="景點內以藍色花磚裝飾的空間" >}}
 {{< figure src="images/visit-3.JPG" alt="從下方仰望藍色宣禮塔" >}}

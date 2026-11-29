@@ -22,7 +22,7 @@ images:
   - "images/flowers.jpeg"
   - "images/kaykak.jpeg"
 categories: ["旅行紀錄"]
-tags: ["旅遊", "澳洲旅遊", "黃金海岸", "獨旅", "自駕"]
+tags: ["澳洲旅遊", "黃金海岸", "獨旅", "自駕"]
 ---
 
 這個人造的 super long weekend，我決定一個人開車去黃金海岸渡假。
@@ -119,7 +119,7 @@ Royal Pacific Hotel 是平價旅館，裝潢有一點年代感，但我當初一
 
 我改去 [The Fudge Shop Springbrook](https://maps.app.goo.gl/3GBJa8GZLMe33Gyx6) 看看。店內空間不大，但外圍空間滿寬敞，口味多到選擇障礙發作。我在各種 fudge 前糾結很久，最後只買了一包綜合試吃包。
 
-![Springbrook 旅途中看到的粉橘色花朵](images/flowers.jpeg)
+![Springbrook 旅途中看到的粉橘色花朵](images/flowers.jpeg "Springbrook 旅途中看到的花")
 
 事後非常慶幸自己只買試吃包，因為我又發現了一件年紀增長後的事實：fudge 真的太甜了。我以前明明很愛甜食，現在卻只想淺嚐即止XD
 
@@ -226,7 +226,7 @@ Royal Pacific Hotel 是平價旅館，裝潢有一點年代感，但我當初一
 
 ## Day 4：計劃趕不上變化
 
-![清晨的黃金海岸海灣與停泊的帆船](images/beach-2.jpeg#portrait)
+![清晨的黃金海岸海灣與停泊的帆船](images/beach-2.jpeg#portrait "最後一天的清晨海灣，日出被雲擋住了")
 
 前幾天意外看到日出後，最後一天我特地設鬧鐘，想來一場日出漫步。
 

@@ -13,7 +13,7 @@ cover:
     photo_url: "https://unsplash.com"
 images: ['images/medium-0*fYVrU-_MGwq3cCGa.jpg', 'images/medium-1*l4agWJo9uDFS4v_vxzPkbQ.jpg', 'images/medium-1*KUckbp9srZcQfyH0Sw-mcg.jpg', 'images/medium-1*RmSzmQImTeB5cfExNZd0cQ.jpg', 'images/medium-1*kuMTQe2hpKMN3xn8cLWUDg.png']
 categories: ["旅行紀錄"]
-tags: ["旅遊","自駕","滑雪","紐西蘭"]
+tags: ["自駕", "滑雪", "紐西蘭"]
 episodeseries: ["紐西蘭旅記"]
 ---
 
@@ -77,8 +77,7 @@ EC 在 2012 年時一個人去過紐西蘭南島，我記得當年拿台灣護�
 
 ### 行程
 
-![哈比村魔戒拍攝經典場景](images/medium-1*KUckbp9srZcQfyH0Sw-mcg.jpg) 哈比村
-
+![哈比村魔戒拍攝經典場景](images/medium-1*KUckbp9srZcQfyH0Sw-mcg.jpg "哈比村")
 08/31
 
   * 我們的飛機時間為 6.45am — 11.55am，抵達時已經中午了 (澳洲跟紐西蘭有 2 小時的時差XD)。租車後我們沒有在奧克蘭多做停留，立刻驅車前往漢密爾頓花園 (Hamilton Gardens)。當天只跑了一個行程就結束了XD

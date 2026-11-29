@@ -75,13 +75,13 @@ HOME_URL="https://cloudarchitectec.com/"
   && echo "✅ Obsolete homepage pagination URL redirects and canonicalises to the homepage" \
   || (echo "❌ Obsolete homepage pagination redirect or canonical URL missing or incorrect" && exit 1)
 
-TAG_PAGE_REDIRECT="${PUBLIC_DIR}/tags/科技業/page/2/index.html"
-TAG_ARCHIVE_URL="https://cloudarchitectec.com/tags/%E7%A7%91%E6%8A%80%E6%A5%AD/"
-[ -f "$TAG_PAGE_REDIRECT" ] \
-  && grep -q "http-equiv=refresh content=\"0; url=${TAG_ARCHIVE_URL}\"" "$TAG_PAGE_REDIRECT" \
-  && grep -q "rel=canonical href=${TAG_ARCHIVE_URL}" "$TAG_PAGE_REDIRECT" \
-  && echo "✅ Obsolete tag pagination URL redirects and canonicalises to the tag archive" \
-  || (echo "❌ Obsolete tag pagination redirect or canonical URL missing or incorrect" && exit 1)
+RETIRED_TAG_REDIRECT="${PUBLIC_DIR}/tags/旅遊/index.html"
+RETIRED_TAG_TARGET="https://cloudarchitectec.com/categories/%E6%97%85%E8%A1%8C%E7%B4%80%E9%8C%84/"
+[ -f "$RETIRED_TAG_REDIRECT" ] \
+  && grep -q "http-equiv=refresh content=\"0; url=${RETIRED_TAG_TARGET}\"" "$RETIRED_TAG_REDIRECT" \
+  && grep -q "rel=canonical href=${RETIRED_TAG_TARGET}" "$RETIRED_TAG_REDIRECT" \
+  && echo "✅ Retired tag page redirects and canonicalises to its replacement" \
+  || (echo "❌ Retired tag redirect or canonical URL missing or incorrect" && exit 1)
 
 PE_POST_RETIRED="${PUBLIC_DIR}/posts/2025-11-18-pe2-one-on-one-with-manager/index.html"
 [ ! -e "$PE_POST_RETIRED" ] \

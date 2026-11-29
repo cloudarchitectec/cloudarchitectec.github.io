@@ -10,7 +10,7 @@ cover:
   caption: "郵輪與雪梨大橋"
 images: ['images/medium-1*4xClj01A8eWbKuXDMuIDBA.jpg']
 categories: ["旅行紀錄"]
-tags: ["旅遊", "新喀里多尼亞"]
+tags: ["新喀里多尼亞", "郵輪"]
 episodeseries: ["Carnival Splendor 郵輪"]
 ---
 

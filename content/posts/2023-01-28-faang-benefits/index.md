@@ -12,7 +12,7 @@ cover:
     photo_url: "https://unsplash.com"
 images: ['images/medium-0*TyPKjt_dMWUNDkNU.jpg']
 categories: ["澳洲職場"]
-tags: ["科技業"]
+tags: ["科技業", "微軟"]
 
 ---
 

@@ -49,11 +49,28 @@
   color: var(--secondary);
 }
 
-/* ---- Footer: tags + centred share ---- */
+/* ---- Footer: tags and share on one row; share stays right-aligned ---- */
+.post-single .post-footer {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.post-single .post-footer .post-tags {
+  flex: 1 1 auto;
+  margin: 0;
+}
+
 .post-single .post-share {
   display: flex;
   justify-content: center;
   margin: 1.4rem 0 0;
+}
+
+.post-single .post-footer .post-share {
+  flex: 0 0 auto;
+  margin: 0 0 0 auto;
+  padding-top: 3px;
 }
 
 /* ---- Share buttons (hero + footer): smaller + accent-green, matching the
@@ -105,4 +122,15 @@
   .post-single .post-description {
     font-size: 15.5px;
   }
+}
+
+.post-single .post-eyebrow-category {
+  color: inherit;
+  text-decoration: none;
+}
+
+.post-single .post-eyebrow-category:hover {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }

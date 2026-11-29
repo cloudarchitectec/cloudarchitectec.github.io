@@ -12,7 +12,7 @@ cover:
     photo_url: "https://unsplash.com"
 images: ['images/medium-0*vud7bfAubM0_9bAN.jpg', 'images/medium-1*pagC-o_q85qAQ1-luqGizQ.png', 'images/medium-1*MbOfcJtKI4qtU-NFFVxk0w.png', 'images/medium-1*yPIHVj6MrSCkuJvigRtcFA.png']
 categories: ["澳洲職場"]
-tags: ["雲端架構師"]
+tags: ["雲端架構師", "Solution Architect"]
 
 ---
 

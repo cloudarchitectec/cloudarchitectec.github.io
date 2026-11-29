@@ -70,8 +70,7 @@ episodeseries: ["微軟雲端架構師職位解析"]
 
 ### 一般來說，AWS 的 web application 架構圖 (solution design) 會長這樣：
 
-![AWS三層式網頁應用程式架構圖](images/medium-0*S01TqTt4irw1xdCl.png) 圖 3: Three-Tier Web App on AWS (AWS simplified version)
-
+![AWS三層式網頁應用程式架構圖](images/medium-0*S01TqTt4irw1xdCl.png "圖 3: Three-Tier Web App on AWS (AWS simplified version)")
 這裡添加的新元素有：
 
   1. Route 53: AWS 的 DNS 服務，簡單來說就像是交警(traffic controller)，這個服務會負責幫忙指揮網路交通要往哪去。

@@ -12,7 +12,7 @@ cover:
     photo_url: "https://unsplash.com"
 images: ['images/medium-0*s0H-Uir4l9_Oukde.jpg']
 categories: ["澳洲職場"]
-tags: ["薪資"]
+tags: ["薪資", "DevOps 工程師"]
 
 ---
 

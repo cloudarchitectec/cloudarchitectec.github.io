@@ -9,7 +9,7 @@ cover:
   alt: "彩虹雪景"
 images: ["images/rainbow-over-snow.jpeg","images/snowy-mountains.jpeg","images/snowboard.jpeg"]
 categories: ["旅行紀錄"]
-tags: ["旅遊", "自駕", "滑雪", "紐西蘭"]
+tags: ["自駕", "滑雪", "紐西蘭"]
 episodeseries: ["2025 紐西蘭滑雪之旅"]
 ---
 

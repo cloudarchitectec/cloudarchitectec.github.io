@@ -20,7 +20,7 @@ images:
   - "images/building-1.JPG"
   - "images/building-2.JPG"
 categories: ["旅行紀錄"]
-tags: ["烏茲別克", "中亞", "旅遊", "布哈拉"]
+tags: ["烏茲別克", "中亞"]
 episodeseries: ["勇闖烏茲別克"]
 ---
 

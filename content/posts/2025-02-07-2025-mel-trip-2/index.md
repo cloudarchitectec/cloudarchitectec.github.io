@@ -10,14 +10,13 @@ cover:
   caption: "好美的拉花"
 images: ['images/medium-1*rctNiVKYK_NaY1TD67jocQ.jpg', 'images/medium-1*SPFTKyvJhd-FnKQwg66kCQ.jpg', 'images/medium-1*GY-fO6zKuhRvGK5CED2Hpw.jpg', 'images/medium-1*UCY9_hJWWmzWu8q_6TddKA.jpg', 'images/medium-1*w8rOPWZCbTDr_zygFZmaoQ.jpg', 'images/medium-1*FXalAHkrCLZVNdcUc8SayQ.jpg', 'images/medium-1*T1JRodpGaceALuPHQPm6aw.jpg', 'images/medium-1*MR9BNPjuKLLNCXU0r8mCoQ.jpg', 'images/medium-1*DcSz0m953gzRKE_fqpiVPw.jpg', 'images/medium-1*q9ifLVc6P2Fw--BX7g7LIg.jpg', 'images/medium-1*bXFBntatWX9wEfdQ9exDVw.jpg', 'images/medium-1*iR83-274K4ZP27L9BpUkcg.jpg']
 categories: ["旅行紀錄"]
-tags: ["墨爾本", "旅遊", "澳網"]
+tags: ["墨爾本", "澳網"]
 episodeseries: ["2025 墨爾本澳網行"]
 ---
 
 **1/21 Tue**
 
-![AWS墨爾本辦公室外觀](images/medium-1*SPFTKyvJhd-FnKQwg66kCQ.jpg) AWS 墨爾本辦公室
-
+![AWS墨爾本辦公室外觀](images/medium-1*SPFTKyvJhd-FnKQwg66kCQ.jpg "AWS 墨爾本辦公室")
 早上先跟我的 AWS SA 同事 Aish 去喝咖啡，她也是讀 coding bootcamp 然後轉職進 AWS，跟我的背景一樣。我其中最印象深刻的是她跟我說「EC, you are not an ordinary person! You are so brave to take on so many challenges and you really inspire me」。
 
 因為背景相似，我們當年在 AWS 就很常吐苦水。沒想到一轉眼過去，她在 AWS 都已經四年多了，我也換到轉職後的第三個工作。我覺得 Amazon 其實是一個很磨練心智的地方，希望她可以早日找回快樂的自己。

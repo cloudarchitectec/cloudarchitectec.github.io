@@ -12,7 +12,7 @@ cover:
     photo_url: "https://unsplash.com/photos/people-riding-boat-on-body-of-water-near-island-during-daytime-3jtm7BMsaPA"
 images: ["images/3jtm7BMsaPA-unsplash.jpg", "images/south-sea-island.jpg", "images/south-sea-beach.jpg", "images/submarine-view.jpg", "images/room-supplies.jpg", "images/snorkel-boat.jpg", "images/boat-helm.jpg", "images/chicken-pasta.jpg", "images/garlic-bread.jpg", "images/resort-pool.jpg", "images/beach-sunset.jpg", "images/sunset-horizon.jpg"]
 categories: ["旅行紀錄"]
-tags: ["旅遊", "斐濟"]
+tags: ["斐濟"]
 episodeseries: ["斐濟旅記"]
 ---
 
