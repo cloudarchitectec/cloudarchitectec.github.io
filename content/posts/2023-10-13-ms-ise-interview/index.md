@@ -40,7 +40,7 @@ Recruiter 也說我的身份其實有點特殊，因為我申請的時候其實�
 
 Introducing Commercial Software Engineering
 
-* * *
+
 
 ### 第一關面試: Drive for Results、Technical Excellence、Values
 

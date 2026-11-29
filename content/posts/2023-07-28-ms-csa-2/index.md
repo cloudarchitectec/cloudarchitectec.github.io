@@ -38,7 +38,7 @@ episodeseries: ["微軟雲端架構師職位解析"]
 
 這個系列完全是以我個人在澳洲微軟工作的親身經歷作為出發點，所以是我個人的主觀感受。雖然我敘述時會盡可能客觀呈現，讓各位讀者自行判斷。如果你在不同國家的微軟工作，甚至是你在不同的微軟團隊，你對於這個職位的感受可能會跟我略有出入或完全不同。
 
-* * *
+
 
 其實我發現寫這篇之前應該要來寫一篇解釋「到底什麼是雲」的文章，但我最近真心忙到昏天黑地哈哈哈！所以繼續列入待寫清單，這個清單目前已經越來越長囧
 
@@ -52,17 +52,13 @@ episodeseries: ["微軟雲端架構師職位解析"]
   2. **Logic Tier** ：這一層就是廣義的後端 (backend)，是用來運行企業商業邏輯的 application servers。
   3. **Data Tier** ：這一層就是廣義的資料庫 (databases)。
 
-![三層式網頁應用程式概念圖](images/medium-1*04yK12_QyvHHIdvlN2rmMw.png)
-
-*圖 1: Three-Tier Web App Concept*
+![三層式網頁應用程式概念圖](images/medium-1*04yK12_QyvHHIdvlN2rmMw.png "圖 1: Three-Tier Web App Concept")
 
 ### 接著讓我們把這個概念轉換成雲端架構，這裡以 AWS 為例。
 
 我先做個簡單的一對一圖示，請注意這裡的每一個服務，都有其他替代選項。我只是先挑一個常見的 AWS 雲服務作為案例，實際上企業會選擇哪一個 AWS 雲服務，需要靠雲端架構師了解客戶的需求，經由多次討論之後才會下決定。
 
-![AWS三層式架構簡化版](images/medium-1*a9im277bnzrf4AP90h5p_Q.png)
-
-*圖 2: Three-Tier Web App on AWS (Super Simplified Version)*
+![AWS三層式架構簡化版](images/medium-1*a9im277bnzrf4AP90h5p_Q.png "圖 2: Three-Tier Web App on AWS (Super Simplified Version)")
 
   * **Stage 1** ：我先簡單分為靜態內容跟動態內容。靜態內容，例如圖片或是簡單的 html/CSS， 通常會放在 S3，也就是 AWS 的 Object Storage Service。這樣做的主要原因是就費用來說 S3 會比 EC2 便宜很多，所以靜態內容放那邊就可以了。如果是動態內容的話，可以放在 EC2 server 上。
   * Stage 2： 最簡單直接的方式就是直接用 EC2 server (就 cloud migration 來說的術語叫做 lift and shift，就是把本來在實體機房的實體伺服器搬到 AWS 雲上變成 EC2 server)。其他的選擇有: 使用 container，此時可以選的 AWS 雲服務有 ECS 或是 EKS，選哪個就根據企業想要對於他們的 container instance 有多少控制而定。或是走 serverless 路線的話，這裡會用的 AWS 雲服務就是 Lambda functions。

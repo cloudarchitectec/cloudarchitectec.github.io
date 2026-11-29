@@ -14,7 +14,7 @@ tags: ["獨旅","旅遊", "歐洲",  "德國"]
 episodeseries: ["一個女生的歐洲獨旅"]
 ---
 
-* * *
+
 
 ### [一個女生的歐洲獨旅]： 2024.04.28 德國 法蘭克福 (Frankfurt) Day 1 — 最美跟最壞的風景都是人
 
@@ -34,8 +34,8 @@ episodeseries: ["一個女生的歐洲獨旅"]
 
 我在 booking.com 上訂了一個含簡易廚房的 studio apartment： [numa I Blau Apartments](https://www.booking.com/hotel/de/star-apart-hauptbahnhof.en-gb.html?aid=318615&label=cc1_English_Australia_EN_AU_165353993714-K6erAAUeRswzA8JmA3n8TAS700403889243%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg&sid=7cf2b62dbaaceb535d33ccf422821d70&dest_id=-1771148;dest_type=city;dist=0;group_adults=3;group_children=0;hapos=1;hpos=1;no_rooms=1;req_adults=3;req_children=0;room1=A%2CA%2CA;sb_price_type=total;srepoch=1717498986;srpvid=00bd4da3e23f00f7;type=total;ucfs=1&)，離車站非常近（走路約 3 分鐘)，於是我一路保持警覺速速前往旅館 check in。這個旅館的 check in 過程完全電子化，房間如果提早準備好，他們會傳 WhatsApp 訊息告知，超方便！
 
-{{< gallery cols="2" >}}
-{{< figure src="images/medium-1*z-fGC0otV3QJBW9fv6w0UA.jpg" alt="法蘭克福 studio apartment" caption="法蘭克福的旅館" >}}
+{{< gallery cols="2" caption="法蘭克福的旅館" >}}
+{{< figure src="images/medium-1*z-fGC0otV3QJBW9fv6w0UA.jpg" alt="法蘭克福 studio apartment" >}}
 {{< figure src="images/medium-1*5HSWq9Dj31bIP6-dA4crMQ.jpg" alt="德國經濟型住宿廚房" >}}
 {{< /gallery >}}
 
@@ -43,9 +43,7 @@ episodeseries: ["一個女生的歐洲獨旅"]
 
 主要是因為這樣一晚才 $110 澳，空間非常大，廚房用品齊全，甚至有廚房紙巾跟洗碗精。浴室也是超級大，有雙蓮蓬頭，水勢強勁洗起來非常爽！有三個大窗戶觀察路人很有趣XD (但看出去真的就會看到路上有各種奇怪的人LOL）
 
-![法蘭克福窗外台灣餐廳](images/medium-1*orOwmMu2x-o-pkYHdsVL6A.jpg)
-
-*其中一個窗戶看出去居然可以看到一家台灣餐廳！(當然你們也可以看到睡在餐廳門口的遊民冏)*
+![法蘭克福窗外台灣餐廳](images/medium-1*orOwmMu2x-o-pkYHdsVL6A.jpg "其中一個窗戶看出去居然可以看到一家台灣餐廳！(當然你們也可以看到睡在餐廳門口的遊民冏)")
 
 ### 法蘭克福老城區
 
@@ -53,8 +51,8 @@ episodeseries: ["一個女生的歐洲獨旅"]
 
 第一站來到羅馬人廣場 Romerberg 位於法蘭克福老城區中心。
 
-{{< gallery cols="2" >}}
-{{< figure src="images/medium-1*gAUkdJVLu2V_Y3o5dX84lQ.jpg" alt="法蘭克福 Romerberg 羅馬人廣場" caption="羅馬人廣場跟可愛的壁畫" >}}
+{{< gallery cols="2" caption="羅馬人廣場跟可愛的壁畫" >}}
+{{< figure src="images/medium-1*gAUkdJVLu2V_Y3o5dX84lQ.jpg" alt="法蘭克福 Romerberg 羅馬人廣場" >}}
 {{< figure src="images/medium-1*S9Btvnyj2JnPPigFZuEu-w.jpg" alt="德國老城區傳統建築壁畫" >}}
 {{< /gallery >}}
 
@@ -62,9 +60,7 @@ episodeseries: ["一個女生的歐洲獨旅"]
 
 但有趣的是有掛鎖的人就有拆鎖的人，我看到一個杯杯拿著工具在拆鎖，不知道他是政府派來的人？還是只是一個熱心公益的市民？我還有朋友猜說那個人是不是要把鎖拆掉之後再重新拿去賣XDD
 
-![法蘭克福鐵橋拆愛情鎖工人](images/medium-1*-UL8R1yBEdZJvPKTVDJN9g.jpg)
-
-*拆🔒的大哥*
+![法蘭克福鐵橋拆愛情鎖工人](images/medium-1*-UL8R1yBEdZJvPKTVDJN9g.jpg "拆🔒的大哥")
 
 法蘭克福是德國的第五大城，但就經濟來說，應該是他們的經濟重心，所有的大型金融機構都座落在此。
 
@@ -72,8 +68,8 @@ episodeseries: ["一個女生的歐洲獨旅"]
 
 ### 旅行中的軼事
 
-{{< gallery cols="2" >}}
-{{< figure src="images/medium-1*VjQ5kVpYe0dLEYRiDP0Ajw.jpg" alt="法蘭克福美茵河畔珍珠奶茶" caption="我在法蘭克福買了我在歐洲的第一杯珍奶XD" >}}
+{{< gallery cols="2" caption="我在法蘭克福買了我在歐洲的第一杯珍奶XD" >}}
+{{< figure src="images/medium-1*VjQ5kVpYe0dLEYRiDP0Ajw.jpg" alt="法蘭克福美茵河畔珍珠奶茶" >}}
 {{< figure src="images/medium-1*MrvTbDRBHr-sdVnP1joIdQ.jpg" alt="德國第一杯台式飲料" >}}
 {{< /gallery >}}
 
@@ -95,13 +91,9 @@ episodeseries: ["一個女生的歐洲獨旅"]
 
 我突然發現我好像是德國人喜歡的長相哈哈哈哈哈！因為我回憶了一下，全場客人只有我的桌上有被贈送麵包XDDD
 
-![Metropol Kebap 中東料理](images/medium-1*3ZVoT9IeWZlnOIFOX0SP5g.jpg)
+![Metropol Kebap 中東料理](images/medium-1*3ZVoT9IeWZlnOIFOX0SP5g.jpg "Metropol Kebap 中東料理")
 
-*Metropol Kebap 中東料理*
-
-{{< gallery cols="2" >}}
+{{< gallery cols="2" caption="右上就是老闆送的麵包" >}}
 {{< figure src="images/medium-1*TP_azikIT6LICW1xpSxE8A.jpg" alt="法蘭克福土耳其餐廳" >}}
 {{< figure src="images/medium-1*zLVmZNEfw6w7uhhsGUdxpg.jpg" alt="德國 Kebab 免費麵包" >}}
 {{< /gallery >}}
-
-*右上就是老闆送的麵包*

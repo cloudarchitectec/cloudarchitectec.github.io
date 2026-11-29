@@ -16,20 +16,20 @@ tags: ["旅遊", "郵輪"]
 episodeseries: ["Carnival Splendor 郵輪"]
 ---
 
-* * *
+
 
 ### [Carnival Splendor 澳洲南太平洋郵輪] 2023.05.16 — Day 2 Sea Day 1
 
 
-* * *
+
 
 ### 郵輪房間
 
 首先，應讀者 Huli 大大的要求，先來分享一下郵輪房間的內部照片。說真的，郵輪房間比我想像中大很多XD (本來還以為會是一個很狹小、逼仄的空間，但其實兩個人住非常舒適，收納空間也不少)。
 
-{{< gallery cols="2" >}}
-{{< figure src="images/medium-1*67HCCHz_fSzckeRLuUmWYg.jpg" alt="Carnival郵輪陽台房內部" caption="郵輪房間: 陽台房" >}}
-{{< figure src="images/medium-1*Syk9imF-O3YSSPzPSj5Lvg.jpg" alt="郵輪房間精緻衛浴設施" caption="郵輪房間衛浴" >}}
+{{< gallery cols="2" caption="圖 1：陽台房；圖 2：郵輪房間衛浴" >}}
+{{< figure src="images/medium-1*67HCCHz_fSzckeRLuUmWYg.jpg" alt="Carnival郵輪陽台房內部" >}}
+{{< figure src="images/medium-1*Syk9imF-O3YSSPzPSj5Lvg.jpg" alt="郵輪房間精緻衛浴設施" >}}
 {{< /gallery >}}
 
 ### 郵輪 App
@@ -42,17 +42,13 @@ Carnival 有一個手機 App 叫 Carnival Hub，非常好用。只要連接上�
 
 今天早上起床就一陣陰雨綿綿的 fu，讓人只想待在房間耍廢哈哈
 
-![郵輪房務毛巾造型動物](images/medium-1*_EPSTaZhWKOAQXT-bsDP8w.jpg)
-
-*郵輪傳統之一 每天房務員都會放上新的毛巾動物*
+![郵輪房務毛巾造型動物](images/medium-1*_EPSTaZhWKOAQXT-bsDP8w.jpg "郵輪傳統之一 每天房務員都會放上新的毛巾動物")
 
 ### 早餐
 
 今天早餐我們還是在 Gold Pearl 餐廳吃的，因為我看了菜單有我想嘗試的鬆餅。如果想在餐廳吃早餐 (不去 buffet 的話)，記得先在手機上用 Carnival Hub app 預約，桌子好了之後會收到 app 通知。不要像有些人沒有預約就直接去餐廳，絕大部分的時間都沒辦法 walk in。但不得不說郵輪的食物品質滿一般的，也不能說難吃，但也沒有到超級好吃的地步XD
 
-![郵輪Gold Pearl餐廳早餐](images/medium-1*_lwlQc-BAqX6CueoYussvg.jpg)
-
-*郵輪早餐*
+![郵輪Gold Pearl餐廳早餐](images/medium-1*_lwlQc-BAqX6CueoYussvg.jpg "郵輪早餐")
 
 ### Disco Dance Move
 
@@ -62,9 +58,7 @@ Carnival 有一個手機 App 叫 Carnival Hub，非常好用。只要連接上�
 
 健身房意外多人，而且器材也不少。在跑步機上跑步的時候可以看到外面的海景，是名副其實的海景健身房! 今天我跑了 30 分鐘的步，意思意思一下，不枉費我打包了整套健身房的服裝來XD
 
-![郵輪健身房海景跑步機](images/medium-1*EdpwnroHyE04LCgDEfxy6g.jpg)
-
-*健身房裡的跑步機*
+![郵輪健身房海景跑步機](images/medium-1*EdpwnroHyE04LCgDEfxy6g.jpg "健身房裡的跑步機")
 
 ### Lobby Bar Mojito $16（約 352 台幣）
 
@@ -86,9 +80,7 @@ Carnival 有一個手機 App 叫 Carnival Hub，非常好用。只要連接上�
 
 但好處是因為我這趟郵輪行並沒有購買一天約 $20 澳幣（約 440 台幣）的網路套餐(九天就大約是 $180 澳幣（約 3,960 台幣）)，所以整個人處於與世隔絕，心情非常平靜的狀態，我覺得也是不錯哈哈
 
-![Carnival郵輪劇場表演](images/medium-1*K1Kd6G4Gg6BdbzDDefKRbA.jpg)
-
-*表演*
+![Carnival郵輪劇場表演](images/medium-1*K1Kd6G4Gg6BdbzDDefKRbA.jpg "表演")
 
 ### 第二天小結
 

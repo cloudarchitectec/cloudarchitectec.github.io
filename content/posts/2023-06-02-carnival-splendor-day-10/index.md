@@ -14,13 +14,13 @@ tags: ["旅遊", "新喀里多尼亞"]
 episodeseries: ["Carnival Splendor 郵輪"]
 ---
 
-* * *
+
 
 ### [Carnival Splendor 澳洲南太平洋郵輪] 2023.05.24 — 返回雪梨 & 心得總結
 
 
 
-* * *
+
 
 郵輪遊記最終章~ 感謝讀者 [再思](https://medium.com/u/e54a0db63c4c) 的留言鼓勵，不然這篇可能會就此消失在我的待寫清單之中XDD
 

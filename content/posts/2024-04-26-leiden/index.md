@@ -12,7 +12,7 @@ tags: ["獨旅","旅遊", "歐洲", "荷蘭"]
 episodeseries: ["一個女生的歐洲獨旅"]
 ---
 
-* * *
+
 
 ### [一個女生的歐洲獨旅]： 2024.04.26 荷蘭 萊登 (Leiden) 荷蘭最古老的大學城
 
@@ -26,28 +26,22 @@ episodeseries: ["一個女生的歐洲獨旅"]
 
 一下火車，驚覺火車站變得超級大。但除此之外，萊登這個小鎮跟我的印象中相差無幾XD
 
-{{< gallery cols="2" >}}
+{{< gallery cols="2" caption="萊登火車站" >}}
 {{< figure src="images/medium-1*2FO_UWgti4F4nK47xxhICQ.jpg" alt="萊登大學城火車站現代化" >}}
 {{< figure src="images/medium-1*YwJ2207AgfuAjBouzmEa6w.jpg" alt="Leiden 火車站擴建後" >}}
 {{< /gallery >}}
 
-*萊登火車站*
-
-{{< gallery cols="2" >}}
+{{< gallery cols="2" caption="萊登一角" >}}
 {{< figure src="images/medium-1*3CgVmtfBI8lh0QMUfb2D4Q.jpg" alt="萊登大學古老建築" >}}
 {{< figure src="images/medium-1*0s3FAE_foWD-2171Szt2Gg.jpg" alt="荷蘭最古老大學城街景" >}}
 {{< /gallery >}}
 
-*萊登一角*
-
 本來想買個萊登大學 T 來紀念一下，結果逛了一下他們的大學紀念品店，只有幾件零星(而且很醜的大學 T），看起來根本就是個 thrift shop，簡直太讓人失望了QAQ
 
-{{< gallery cols="2" >}}
+{{< gallery cols="2" caption="右邊是路上小店賣的萊登帆布袋，超可愛！" >}}
 {{< figure src="images/medium-1*fU7GqJJRGuuMe69EjziGGg.jpg" alt="萊登大學紀念品店" >}}
 {{< figure src="images/medium-1*ijbRlm1jWZvcHqxCd1kS1A.jpg" alt="Leiden 可愛帆布袋紀念品" >}}
 {{< /gallery >}}
-
-*右邊是路上小店賣的萊登帆布袋，超可愛！*
 
 ### 荷蘭煎餅
 

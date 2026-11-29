@@ -20,27 +20,19 @@ episodeseries: ["Carnival Splendor 郵輪"]
 
 Mystery Island 感覺是一個非常商業化的小島，例如一上島就看到居民圍成一圈的歌唱表演，前面還擺了捐獻箱 (我倒也不是說他們必須免費唱歌給我們聽，但這個島嶼相較於其他島嶼來說觀光化/商業化很多，反倒讓人覺得失去了島嶼特殊的文化?)。島嶼的中間有另外一群村民，也是同樣的配置(歌唱表演加捐獻箱)XD
 
-![Mystery Island當地音樂表演](images/medium-1*49dzPf3ncGQ8Rd9ILVmNYQ.jpg)
-
-*島民音樂表演*
+![Mystery Island當地音樂表演](images/medium-1*49dzPf3ncGQ8Rd9ILVmNYQ.jpg "島民音樂表演")
 
 這個島可以走的地方還滿大的，所以我們就繞島走了一圈。沙灘上有些 cabana，還有兩座盪鞦韆，真的滿舒服的~
 
-![Mystery Island無敵海景鞦韆](images/medium-1*LV2Q5sXNZspZ2X7R_4ctoQ.jpg)
-
-*無敵海景鞦韆，超美的~*
+![Mystery Island無敵海景鞦韆](images/medium-1*LV2Q5sXNZspZ2X7R_4ctoQ.jpg "無敵海景鞦韆，超美的~")
 
 這個島有非常多各式 snorkeling tours，不跟團的人也可以直接在岸邊浮潛，看到非常多大大小小的魚，我覺得很棒。但這裡真的建議穿 reef shoes，沙灘上的沙子顆粒非常粗，而且有些地方是沙灘跟礁岩並存，沒有穿鞋就進去浮潛的我被割到好幾個地方QAQ。而且沙子粗到我走在島上完全寸步難行，如果沒有 reef shoes，建議穿運動鞋下船，在沙灘上再換夾腳拖。
 
-![Mystery Island沙灘礁岩地形](images/medium-1*vYkAtRnaY9u5PW_sevx7Iw.jpg)
-
-*沙灘與礁岩並存*
+![Mystery Island沙灘礁岩地形](images/medium-1*vYkAtRnaY9u5PW_sevx7Iw.jpg "沙灘與礁岩並存")
 
 而且今天的海流非常強勁，完全會把你從東邊推到西邊，我完全離岸邊越來越遠!
 
-![Mystery Island清澈海水](images/medium-1*vmYPiXmc6lgDAyQ1cYItkw.jpg)
-
-*海水非常清澈*
+![Mystery Island清澈海水](images/medium-1*vmYPiXmc6lgDAyQ1cYItkw.jpg "海水非常清澈")
 
 ### Cave & Sea Turtle Tour
 
@@ -54,9 +46,7 @@ Mystery Island 感覺是一個非常商業化的小島，例如一上島就看�
 
 每次導遊一指，前面桃紅色的姐姐就會附和說"喔喔喔~ 看到了!" (但是她男友跟坐在後面的我們什麼都沒看到?lol)
 
-![Mystery Island海龜尋找船遊](images/medium-1*9IcJ4KIjbFEvdsyxyVwFAg.jpg)
-
-*Mystery Island 海龜尋找船遊*
+![Mystery Island海龜尋找船遊](images/medium-1*9IcJ4KIjbFEvdsyxyVwFAg.jpg "Mystery Island 海龜尋找船遊")
 
 
 ### Mystery Island 小提醒
@@ -71,10 +61,10 @@ Mystery Island 感覺是一個非常商業化的小島，例如一上島就看�
 
 由於我們回到船上的時間有點晚，除了吃到了一點 buffet 的食物(午餐的 buffet 3:30 結束)，我們還加點了一個 seafood platter to share 跟我單點了一個海鮮巧達濃湯 $7（約 154 台幣）。湯是現點現煮，而且海鮮料超多，所以我覺得還滿划算的。seafood platter 這樣的份量 $20（約 440 台幣） 還算 okay，不過炸物吃多了還是有點膩
 
-{{< gallery cols="3" >}}
-{{< figure src="images/medium-1*g_gRl-BxQrTYKwXsnREJLw.jpg" alt="郵輪額外付費海鮮拼盤" caption="郵輪額外付費海鮮拼盤" >}}
-{{< figure src="images/medium-1*b2rWJ-wohW5j2M7jKemQfQ.jpg" alt="郵輪額外付費海鮮巧達濃湯" caption="郵輪額外付費海鮮巧達濃湯" >}}
-{{< figure src="images/medium-1*uqXU87fqe7SQiEMwTIyvvg.jpg" alt="郵輪24小時霜淇淋機" caption="郵輪上有 24 小時霜淇淋機!" >}}
+{{< gallery cols="3" caption="圖 1：郵輪額外付費海鮮拼盤；圖 2：郵輪額外付費海鮮巧達濃湯；圖 3：郵輪上有 24 小時霜淇淋機!" >}}
+{{< figure src="images/medium-1*g_gRl-BxQrTYKwXsnREJLw.jpg" alt="郵輪額外付費海鮮拼盤" >}}
+{{< figure src="images/medium-1*b2rWJ-wohW5j2M7jKemQfQ.jpg" alt="郵輪額外付費海鮮巧達濃湯" >}}
+{{< figure src="images/medium-1*uqXU87fqe7SQiEMwTIyvvg.jpg" alt="郵輪24小時霜淇淋機" >}}
 {{< /gallery >}}
 
 吃完後本來想去泡 spa pool，但看了兩個池都人滿為患，於是我決定回房間好好洗個澡，洗完之後在陽台上發個呆。其實我覺得陽台房訂的還是滿值得的，不需要出去外面多公共空間跟別人擠，自己輕鬆洗完澡後就可以有自己的空間 :)

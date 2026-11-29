@@ -35,18 +35,14 @@ tags: ["澳洲旅遊","布里斯本"]
 
 這天在出門前，我們兩個早上還先去上了皮拉提斯課 (自以為時間很多XDD)，好險最後還是順利在預定時間抵達了園區。
 
-![Tree Top Challenge Big Pineapple 園區](images/medium-1*pLxHtpgaA5SfaYkGJVFYFw.jpg)
-
-*Tree Top Challenge — Big Pineapple*
+![Tree Top Challenge Big Pineapple 園區](images/medium-1*pLxHtpgaA5SfaYkGJVFYFw.jpg "Tree Top Challenge — Big Pineapple")
 
 進去簡單報到之後，就會先開始著裝。一開始工作人員會把裝備都先在地板上擺好，之後只要按照教練一個口令一個動作著裝即可。
 
-{{< gallery cols="2" >}}
+{{< gallery cols="2" caption="安全說明 ＆ 上裝備" >}}
 {{< figure src="images/medium-1*qa6iLPR9tk6KyjjowcLy3g.jpg" alt="參加者聆聽安全說明" >}}
 {{< figure src="images/medium-1*6wNo-s9LEp1TuPPHR1mdNA.jpg" alt="地板上擺好的安全吊帶與頭盔" >}}
 {{< /gallery >}}
-
-*安全說明 ＆ 上裝備*
 
 在正式開始之前，朋友表示興奮期待，我表示瑟瑟發抖 （好險我本人其實不怕高，我只是孬 🤣🤣🤣）。
 
@@ -58,9 +54,7 @@ Tree top challenges 是一個體能挑戰，根據難易程度分成 easy (綠�
 {{< figure src="images/medium-1*opcxmbiuj2YihwtNi4ofHg.jpg" alt="樹林間的高空木板吊橋挑戰" >}}
 {{< figure src="images/medium-1*cHl3Y_kwngeophpBZSMf1A.jpg" alt="在高聳樹林中進行高空挑戰的參加者" >}}
 {{< /gallery >}}
-![從樹下仰望高空挑戰平台](images/medium-1*sxacT0wo49sjs-pRWzDS5w.jpg)
-
-*各式挑戰*
+![從樹下仰望高空挑戰平台](images/medium-1*sxacT0wo49sjs-pRWzDS5w.jpg "各式挑戰")
 
 這是一個全身的運動，需要用到核心、伸展度、臂力、腿。我玩到第二個 challenge 中間，手臂就沒力了，之後的好幾關都是靠硬撐跟運氣才沒有掉下去 (過程中無法退出，也沒辦法讓別人先走，所以也不太能休息，真的是滿想哭的，下面會詳細解釋為什麼）。
 
@@ -70,9 +64,7 @@ Tree top challenges 是一個體能挑戰，根據難易程度分成 easy (綠�
 
 - **缺點**：一旦你決定開始一個挑戰（把勾勾掛上去），沒有完成你是不能下來的。而且也不能讓你後面的人越過你先走，所以其實壓力滿大的！像排我後面的迪迪超強，他完全被我從頭擋到尾。不過澳洲人都很好，基本上也不會有人催你，大家就是默默等待。
 
-![高空挑戰使用的安全掛鉤](images/medium-1*wMUqc18Jg9oInRmWiDat8Q.jpg)
-
-*安全掛鉤*
+![高空挑戰使用的安全掛鉤](images/medium-1*wMUqc18Jg9oInRmWiDat8Q.jpg "安全掛鉤")
 
 我也看到有個國中生妹妹不管怎樣就是抓不到下一塊木板，所以她就是在前一塊上面坐著。而且那是那個挑戰的第一關，所以後面的人全部等她等了 30–40 分鐘，都不能玩（這也是為什麼朋友這次也沒挑戰到黑色挑戰的原因，因為真的玩不了）。
 
@@ -88,6 +80,4 @@ Tree top challenges 是一個體能挑戰，根據難易程度分成 easy (綠�
 
 講了這麼多，為什麼這個地方叫 Tree Top Challenge Big Pineapple 呢？就由圖片來揭曉吧🍍(Big Pineapple 是這附近的一個地標：<https://maps.app.goo.gl/FBdUgLQu4hmrXegYA>)
 
-![與 Big Pineapple 大鳳梨地標合照](images/medium-1*BohbF2xE8GUpDjtqGvXCRQ.jpg)
-
-*與大鳳梨合照*
+![與 Big Pineapple 大鳳梨地標合照](images/medium-1*BohbF2xE8GUpDjtqGvXCRQ.jpg "與大鳳梨合照")

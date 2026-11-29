@@ -36,13 +36,11 @@ episodeseries: ["一個女生的歐洲獨旅"]
 
 ### 特呂布湖 Trubsee
 
-{{< gallery cols="3" >}}
+{{< gallery cols="3" caption="特呂布湖 Trubsee 雪中健行" >}}
 {{< figure src="images/medium-1*RlIQZVBBsnETpGDGj-Wrdg.jpg" alt="特呂布湖被雪覆蓋的美景" >}}
 {{< figure src="images/medium-1*zwthaA0BqT7d5dRO5xRblQ.jpg" alt="瑞士中部雪地健行體驗" >}}
 {{< figure src="images/medium-1*B7TyAzOYax7Jz9hXEVuI7g.jpg" alt="Trubsee湖雪白湖面景色" >}}
 {{< /gallery >}}
-
-*特呂布湖 Trubsee 雪中健行*
 
 到了 Trubsee 湖時，其實天氣不算太好，但至少不像在少女峰時遇到眼睛都睜不開的大風雪，所以我還是很興奮地進行了半小時的雪地健行。
 
@@ -52,9 +50,7 @@ episodeseries: ["一個女生的歐洲獨旅"]
 
 健行完畢後我繞道纜車站的另一邊，才發現這裡有個雪地樂園，所有人都擠在這一側，難怪另一邊都沒人XD
 
-![雪地樂園全中文遊客說明指示](images/medium-1*o7OKyxcwmK_cbQHLR9C0lg.jpg)
-
-*除了英文之外，居然有全中文說明，感覺這邊應該是有很多華文遊客*
+![雪地樂園全中文遊客說明指示](images/medium-1*o7OKyxcwmK_cbQHLR9C0lg.jpg "除了英文之外，居然有全中文說明，感覺這邊應該是有很多華文遊客")
 
 我必須說這個雪地樂園實在太好玩了，我大大推薦！！！
 
@@ -75,12 +71,10 @@ episodeseries: ["一個女生的歐洲獨旅"]
 
 今天我終於體驗到天氣好時上雪山是怎麼樣的景緻，跟一片白茫茫的少女峰不同，晴天的鐵力士山美到發瘋，還以為自己在拍 discovery 頻道 ❤️
 
-{{< gallery cols="2" >}}
+{{< gallery cols="2" caption="晴天的雪山真的是太美了！！！" >}}
 {{< figure src="images/medium-1*7GImttSmYtKaQGCB0ftWqw.jpg" alt="鐵力士山頂360度阿爾卑斯全景" >}}
 {{< figure src="images/medium-1*b7T8OsNdUOlRf5afm-tB2Q.jpg" alt="藍天白雪山頂壯麗景色" >}}
 {{< /gallery >}}
-
-*晴天的雪山真的是太美了！！！*
 
 除了室外的設施之外，山上也有一些室內設施。
 
@@ -93,9 +87,7 @@ episodeseries: ["一個女生的歐洲獨旅"]
 
 最後在高山上走了腳底下完全鏤空的冰河吊橋，真的好酷！照片我只拍了這張，具體體驗只能請大家期待我根本不知道什麼時候會上的影片XD
 
-![鐵力士山透明冰河懸空吊橋](images/medium-1*iRPEbcMWkyfMF8jZosWVlA.jpg)
-
-*冰河吊橋一景*
+![鐵力士山透明冰河懸空吊橋](images/medium-1*iRPEbcMWkyfMF8jZosWVlA.jpg "冰河吊橋一景")
 
 ### 琉森市區
 
@@ -106,9 +98,7 @@ episodeseries: ["一個女生的歐洲獨旅"]
 
 回到琉森後，趁著還有一點時間跑完了市區的景點，明天就要準備返程了，真的有點捨不得。
 
-![琉森麵包店外巨大裝飾可頌](images/medium-1*Cgq3Lm_6FDOpeqHGLLDS5w.jpg)
-
-*市區某麵包店外有個巨大可頌，超可愛！*
+![琉森麵包店外巨大裝飾可頌](images/medium-1*Cgq3Lm_6FDOpeqHGLLDS5w.jpg "市區某麵包店外有個巨大可頌，超可愛！")
 
 歐洲獨旅最後的晚餐，我買了一個巧克力店的巧克力慕斯。店員還用紙盒裝，很有儀式感！不會太甜，而且很有層次，上層的巧克力很香！好吃😋
 

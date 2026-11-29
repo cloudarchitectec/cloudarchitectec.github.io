@@ -43,7 +43,7 @@ episodeseries: ["轉職工程師日記"]
 
 好的，以上落落長的前言終於結束了，那就讓我們開始進入正文吧XD
 
-* * *
+
 
 ### 2019.08.19
 
@@ -53,9 +53,7 @@ episodeseries: ["轉職工程師日記"]
 
 大家聊了一下，時間一到就進教室，蘇示意我她有特別想坐的位子，我才發現她居然帶了一個 20 幾吋的外接螢幕來學校！！！這真的不會太威嗎XDD (蘇是個頭嬌小，講話很秀氣的女生。)
 
-![訓練營學員自備外接螢幕](images/medium-1*T33PqOmEL0pTFAPtEBik6w.jpg)
-
-*Su 自己帶來的螢幕*
+![訓練營學員自備外接螢幕](images/medium-1*T33PqOmEL0pTFAPtEBik6w.jpg "Su 自己帶來的螢幕")
 
 進了教室老師先簡單介紹了一下課程，接下來所有工作人員跟學生就開始自我介紹。
 
@@ -75,9 +73,7 @@ episodeseries: ["轉職工程師日記"]
 
 中午學校提供了免費午餐，午餐時間當然要跟同學們繼續交流啊QAQ (聊到我又啞了一次)，下午開始玩一個要跟所有同學/老師/工作人員交談並尋找每個人跟你的三個共通點的破冰遊戲……我真心用盡我最後一絲力氣（內心不斷在想 give me a breakkkkkkk!!!!），最後收集了 22 個人，我也算是盡力了吧LOL
 
-![程式設計訓練營破冰遊戲](images/medium-1*FOxr1FMZLAjVNj05LHyPQA.jpg)
-
-*破冰遊戲簡直要累死 I 人*
+![程式設計訓練營破冰遊戲](images/medium-1*FOxr1FMZLAjVNj05LHyPQA.jpg "破冰遊戲簡直要累死 I 人")
 
 第一天上課我比較有好感的同學有: 好學小夥伴蘇 (是一個 bootcamp 都還沒開始，就積極展開各式活動的人! 而且她想參加的活動多到她還做了一個 excel sheet 哈哈哈)、第二次見面的好聊義大利里奇大哥、會講中文人超級好的澳洲姐姐雀爾喜姐姐、超好笑的中國大哥偉恩大哥、剛發吉他專輯的澳籍菲律賓裔小弟雷根小弟 (未來的 EC：這位小哥是我們 bootcamp 的 coding 神童！！！他後來去了 HelloFresh 跟 Atlassian)~ 來看看我心目中這份喜歡的人類名單會不會維持下去XDDD
 
@@ -93,9 +89,7 @@ episodeseries: ["轉職工程師日記"]
 
 下面是今天獲得的贈品，有一個冷水壺/咖啡杯/提袋/t-shirt/兩張貼紙/開瓶器鑰匙圈 (友人 Clair 表示: 看起來有種宅宅的感覺XD)
 
-![程式訓練營開學禮品包](images/medium-1*IdpP0Od1KWlotDuL2WDBEw.jpg)
-
-*上課第一天的大禮包*
+![程式訓練營開學禮品包](images/medium-1*IdpP0Od1KWlotDuL2WDBEw.jpg "上課第一天的大禮包")
 
 今天下午上課在講 self-branding，我真心覺得我來錯地方了，這麼需要 social、需要 self-marketing 的地方，不是我想要去的地方啊LOL 
 

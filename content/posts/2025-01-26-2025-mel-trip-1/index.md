@@ -14,28 +14,24 @@ episodeseries: ["2025 墨爾本澳網行"]
 
 旅程的起因是去年台灣朋友 Jen 去墨爾本看完澳網後，跑來昆州找我玩，她說就算平常不看網球的人，也很值得參與這場盛事！並說她今年還要再來看澳網，問我要不要一起，於是我就答應了XD (去之前對於網球的知識近乎於零)
 
-* * *
+
 
 **1/18 Sat**
 
 第一天大約中午抵達墨爾本，下午立刻跟俄羅斯朋友 I 約見面 (這是我之前內推進 AWS 的朋友)。這是我第一次見到他太太跟兒子！必須說他太太好有氣質又好聊，兒子 Matthew 是一個超可愛的天使寶寶 (超愛笑又超 chill）
 
-{{< gallery cols="3" >}}
+{{< gallery cols="3" caption="墨爾本的韓餐～ 我們完全點太多XD" >}}
 {{< figure src="images/medium-1*x9MDnMbbKv9t-ruvsLHrPw.jpg" alt="墨爾本韓式料理大餐" >}}
 {{< figure src="images/medium-1*MS5DfHl9duhnSSWRTK_lxQ.jpg" alt="韓式烤肉與配菜" >}}
 {{< figure src="images/medium-1*j9xbR4bOTLxGNJwTnPobBw.jpg" alt="韓式火鍋湯品" >}}
 {{< /gallery >}}
 
-*墨爾本的韓餐～ 我們完全點太多XD*
-
 晚上跟前 AWS 同事 J 一起吃飯，還跟他女友一起去打迷你高爾夫，是個好聊的正妹藥劑師！
 
-{{< gallery cols="2" >}}
+{{< gallery cols="2" caption="迷你高爾夫～不同場景很有趣" >}}
 {{< figure src="images/medium-1*H42HxX45zZZwOl1aSJW4WQ.jpg" alt="墨爾本迷你高爾夫場地" >}}
 {{< figure src="images/medium-1*O1VcNR9nLLCU6w0IfbBQkA.jpg" alt="迷你高爾夫不同主題場景" >}}
 {{< /gallery >}}
-
-*迷你高爾夫～不同場景很有趣*
 
 **1/19 Sun**
 
@@ -45,12 +41,10 @@ episodeseries: ["2025 墨爾本澳網行"]
 
 *咖啡爆炸好喝，餐點也好吃（是亞洲咖啡店)。當初只是想找個離旅館近的咖啡廳聚會，沒想到是個意外的驚喜~*
 
-{{< gallery cols="2" >}}
+{{< gallery cols="2" caption="Daybreak cafe 太有水準了吧！" >}}
 {{< figure src="images/medium-1*3QGgpLYqTa8njm4QTLcVuw.jpg" alt="Daybreak cafe 精緻咖啡" >}}
 {{< figure src="images/medium-1*hwomF-3ethAj2uw8sEcyIA.jpg" alt="Daybreak cafe 美味餐點" >}}
 {{< /gallery >}}
-
-*Daybreak cafe 太有水準了吧！*
 
 接著下午跟 Jen 一起去逛了 Fitzroy market & artist market，不得不說兩者都有點失望，感覺攤位性質很重複，藝術品不是手工首飾就是手繪，Fitzroy market 還有很多賣二手衣物的攤位，但也不是我們感興趣的風格lol
 
@@ -65,14 +59,12 @@ episodeseries: ["2025 墨爾本澳網行"]
 
 結論：可頌是好吃的，可以看到中央廚房很酷，但世界第一真的不至於（我隨隨便便可以舉出兩三家更好吃的）。然後內用的人工候位系統簡直笨到讓我生氣耶，做人/做事可不可以聰明一點 囧
 
-{{< gallery cols="2" >}}
+{{< gallery cols="2" caption="Lune" >}}
 {{< figure src="images/medium-1*xFLzR7JH8DLfwtkpImgiXQ.jpg" alt="Lune 可頌店中央廚房" >}}
 {{< figure src="images/medium-1*xfYUpPwBTT_2qPiDpEgyFw.jpg" alt="Lune 店內用餐環境" >}}
 {{< figure src="images/medium-1*fCilz9wLGtpQaqC-N7gocw.jpg" alt="Lune 招牌可頌" >}}
 {{< figure src="images/medium-1*s4u_tmZRJJzTdgVNQaOWjQ.jpg" alt="Lune 可頌切面" >}}
 {{< /gallery >}}
-
-*Lune*
 
 **1/20 Mon**
 

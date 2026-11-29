@@ -24,14 +24,12 @@ episodeseries: ["萬那杜旅記"]
 
 後來租車公司完全 11 點才到，傻眼！我中間等到太無聊/太餓，還點了一杯 smoothie 🤣
 
-{{< gallery cols="2" >}}
+{{< gallery cols="2" caption="車子滿新的，里程數也不高！很喜歡～" >}}
 {{< figure src="images/medium-1*ABEkYUAepFuPOepgiBJS8w.jpg" alt="萬那杜芒果 smoothie" >}}
 {{< figure src="images/medium-1*OmApi4wqhCV0tHSmgxQObA.jpg" alt="租車等待漫長時光" >}}
 {{< figure src="images/medium-1*qdUyO8e1wgJ9CYoieBNyGw.jpg" alt="萬那杜租車 SUV" >}}
 {{< figure src="images/medium-1*fisovh7p5Z7USeylQbU2kQ.jpg" alt="新車低里程數" >}}
 {{< /gallery >}}
-
-*車子滿新的，里程數也不高！很喜歡～*
 
 ### Eton Beach
 
@@ -47,9 +45,7 @@ episodeseries: ["萬那杜旅記"]
 
 ### Blue lagoon
 
-![萬那杜 Blue Lagoon 天然瀉湖](images/medium-1*vj4SrvfMMdVu4u1cTFkpRA.jpg)
-
-*超美的 Blue Lagoon*
+![萬那杜 Blue Lagoon 天然瀉湖](images/medium-1*vj4SrvfMMdVu4u1cTFkpRA.jpg "超美的 Blue Lagoon")
 
 
 
@@ -59,29 +55,23 @@ episodeseries: ["萬那杜旅記"]
 
 ### Aelen Chocolate Factory/83 Distillery
 
-{{< gallery cols="2" >}}
+{{< gallery cols="2" caption="83 Distillery" >}}
 {{< figure src="images/medium-1*AfHQJRSwGDTM9n_k0bNf7w.jpg" alt="83酒廠參觀外觀" >}}
 {{< figure src="images/medium-1*meuPajg-ogijqOy7m4apGA.jpg" alt="83酒廠內部設施" >}}
 {{< /gallery >}}
-
-*83 Distillery*
 
 本來要去巧克力工廠 Aelen chocolate factory（我去之前還看到他們的臉書廣告），但導航先帶我到了一個道路施工的地方，後來繞了一圈也沒找到，只好放棄。
 
 之後就開車去附近的釀酒廠 83 distillery，可惜他們這邊沒有供應餐點，我一個人開車也不能參加 tasting (品酒活動)，所以上了個廁所我就走了🤣 （不然我覺得那邊充滿了蔗糖香，超好聞）
 
-{{< gallery cols="2" >}}
+{{< gallery cols="2" caption="83 Distillery" >}}
 {{< figure src="images/medium-1*AfHQJRSwGDTM9n_k0bNf7w.jpg" alt="83 釀酒廠外觀建築" >}}
 {{< figure src="images/medium-1*meuPajg-ogijqOy7m4apGA.jpg" alt="萬那杜蔗糖釀酒廠" >}}
 {{< /gallery >}}
 
-*83 Distillery*
-
 ### Nambawan Café
 
-![萬那杜超大份牛排三明治](images/medium-1*ERE6wU_iom90f3PwGeGkWg.jpg)
-
-*超大份 steak sandwich*
+![萬那杜超大份牛排三明治](images/medium-1*ERE6wU_iom90f3PwGeGkWg.jpg "超大份 steak sandwich")
 
 最後我總共花了兩個小時，才開車回到市區的咖啡廳 Nambawan Café (Number One Cafe) 吃飯。Nambawan Café 其實就在我第二天去的咖啡廳 Rossi’s 隔壁，其實我一開始完全不懂為什麼會有很多人推薦他們，因為我覺得 Rossi’s 環境更加舒適、服務好、菜色選擇多。直到我點的 steak sandwich 上菜（我一開始還想說也煮太久了吧），超級豐盛的，這樣只要澳幣 $11.6（約 255.2 台幣）。飲料我喝了 iced tanna coffee，應該是用火山島 Tanna 產的咖啡豆，但我覺得喝起來就是很水的冰咖啡🤣
 

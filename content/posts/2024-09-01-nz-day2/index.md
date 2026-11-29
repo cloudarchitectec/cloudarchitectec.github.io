@@ -19,7 +19,7 @@ episodeseries: ["紐西蘭旅記"]
 
 哈比村基本上就是個拍照景點，絕大部分的房屋都只能在外面拍照，只有兩個小屋開放內部參觀。
 
-* * *
+
 
 {{< gallery cols="2" >}}
 {{< figure src="images/medium-1*HuGAibp1P2iQ4vmsG66ZIg.jpg" alt="哈比村早晨導覽團體驗" >}}
@@ -34,23 +34,19 @@ episodeseries: ["紐西蘭旅記"]
 
 哈比人小屋的佈置真的很棒，超多細節，而且小屋裡面的所有裝飾都可以觸碰！
 
-{{< gallery cols="2" >}}
+{{< gallery cols="2" caption="唯二可入內參觀的哈比人小屋" >}}
 {{< figure src="images/medium-1*nxvkHiFJ2iOHsd-rx2d9Eg.jpg" alt="哈比村小屋內部裝飾" >}}
 {{< figure src="images/medium-1*1JOZIO0dTZkrBAjtoFeuYg.jpg" alt="魔戒拍攝道具體驗" >}}
 {{< figure src="images/medium-1*LG5l6s_OenuP8k9-kpMjig.jpg" alt="哈比人居住空間設計" >}}
 {{< figure src="images/medium-1*_cJ3RXlNQCG-27-GU_TxBg.jpg" alt="Hobbiton 小屋內部陳設" >}}
 {{< /gallery >}}
 
-*唯二可入內參觀的哈比人小屋*
-
 裡面最特別的可能是其中一顆橡樹，所有的葉子都是從臺灣運送來的，並且手工擺放到樹上 (簡介中有特別標註)。
 
-{{< gallery cols="2" >}}
+{{< gallery cols="2" caption="特別的樹" >}}
 {{< figure src="images/medium-1*sLRysrSEEg6dwFZnRXSVew.jpg" alt="哈比村台灣運來橡樹葉" >}}
 {{< figure src="images/medium-1*KUckbp9srZcQfyH0Sw-mcg.jpg" alt="魔戒拍攝特殊橡樹" >}}
 {{< /gallery >}}
-
-*特別的樹*
 
 但我個人覺得，哈比村值不值得紐幣 $120 的門票(兩個小時的導覽)可能見仁見智：
 

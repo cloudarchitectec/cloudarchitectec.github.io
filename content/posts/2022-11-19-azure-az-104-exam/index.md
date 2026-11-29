@@ -42,6 +42,4 @@ Azure 考試結束後，考生可以針對「每一題」考試題目提出回�
   * 最簡單的雲端證照: AWS Cloud Practitioner, AWS Developer Associate, AWS System Admin Associate
 
 
-![個人雲端證照統計表：AWS 與 Azure 證照考試成績一覽](images/medium-1*A2uKRZuW4PDBBubQs5kTtQ.png)
-
-*個人雲端證照統計*
+![個人雲端證照統計表：AWS 與 Azure 證照考試成績一覽](images/medium-1*A2uKRZuW4PDBBubQs5kTtQ.png "個人雲端證照統計")

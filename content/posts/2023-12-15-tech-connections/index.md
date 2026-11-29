@@ -17,9 +17,7 @@ episodeseries: ["澳洲求職必勝法則"]
 
 Tech meet-ups 是澳洲科技業非常盛行的活動，由主辦團體根據不同主題請講者來與大家分享任何技術、文化以及新知。你可以通過 [Meetups](https://www.meetup.com/lp/how-to-group-start?utm_medium=SEM&utm_source=google&utm_campaign=mmrk_adwords_orgacq_au_branded_ny23&utm_term=group&utm_content=lp_grp_v2&gclid=Cj0KCQiA0oagBhDHARIsAI-Bbgdp11Txnrid62gvvvBf09LPS1i95SDv497XJ2pROE7oMqmxORXPLmQaAhPdEALw_wcB) 網站來尋找自己有興趣的 meetups 聚會，他們同時也有手機 app 可以下載 — [Android](https://play.google.com/store/apps/details?id=com.meetup&hl=en-AU&pli=1) 及 [iPhone](https://apps.apple.com/us/app/meetup-social-events-groups/id375990038)。如果想的話，你也可以號召志同道合的好友成立一個 meetup 團體喔～
 
-![Meetup 網站首頁](images/medium-1*cUxo55MxD-zjIxzSzIHw8Q.png)
-
-*Meet up website*
+![Meetup 網站首頁](images/medium-1*cUxo55MxD-zjIxzSzIHw8Q.png "Meet up website")
 
 Meetup 通常會提供食物 (大多是披薩) 以及酒水 (啤酒汽水等等) 給參加者，是一個非常好的 networking 機會 (或是你就想成去蹭一頓免費的晚餐也可以XD)。活動大部分都是免費的，只有少部分特殊活動需要事先付費。不管是你想要增進業界人脈、正在找工作或是剛到一個新的城市，我完全都會推薦大家多多去參與 meet ups。
 
@@ -37,9 +35,7 @@ Meetup 通常會提供食物 (大多是披薩) 以及酒水 (啤酒汽水等等)
 
 **2. Women Who Code Sydney**：<https://www.meetup.com/en-AU/Women-Who-Code-Sydney/>
 
-![Women Who Code Sydney meetup 群組頁面](images/medium-1*Tas7j8ZA1GVKhLmMkeUUKw.png)
-
-*Women Who Code*
+![Women Who Code Sydney meetup 群組頁面](images/medium-1*Tas7j8ZA1GVKhLmMkeUUKw.png "Women Who Code")
 
 介紹：Women Who Code 是雪梨最大、最活躍的工程師社群，致力於激勵女性在科技職業中取得卓越成就。我們期待這個世界能有更多女性在技術執行官、創辦人、風險投資家、董事會成員和軟體工程師等職位上發光發熱，我們團體成立的宗旨就是在於幫助更多女性達成這個目標。
 
@@ -65,13 +61,9 @@ Meetup 通常會提供食物 (大多是披薩) 以及酒水 (啤酒汽水等等)
 
 **1. ReactJS**：<https://www.meetup.com/en-AU/reactbris/>
 
-![ReactBris 標誌](images/medium-1*TYCUwHvFWpXFnzR1ett3rA.png) 
+![ReactBris 標誌](images/medium-1*TYCUwHvFWpXFnzR1ett3rA.png "ReactBris Logo")
 
-*ReactBris Logo*
-
-![ReactBris 群組介紹與近期活動](images/medium-1*9jJ12WPnePR-vuJ_IF3HTg.png)
-
-*ReactBris 介紹＆近期活動*
+![ReactBris 群組介紹與近期活動](images/medium-1*9jJ12WPnePR-vuJ_IF3HTg.png "ReactBris 介紹＆近期活動")
 
 介紹：這是一個對於 React、Redux、React Native 或其他前端開發生態系統中感興趣的開發人員的群組。這個群體是為 React 愛好者和專業人士成立的，讓大家聚在一起，分享知識，並一同享受開發的樂趣。
 
@@ -79,9 +71,7 @@ Meetup 通常會提供食物 (大多是披薩) 以及酒水 (啤酒汽水等等)
 
 **2. GDG Brisbane**：<https://www.meetup.com/en-AU/gdg-brisbane/>
 
-![GDG Brisbane meetup 群組頁面](images/medium-1*WnBcHvtXznF5SCPBr-wFrA.png)
-
-*GDG (Google Developer Group)*
+![GDG Brisbane meetup 群組頁面](images/medium-1*WnBcHvtXznF5SCPBr-wFrA.png "GDG (Google Developer Group)")
 
 介紹：GDG Brisbane 歡迎所有對學習 Android 以及 Google 相關開發技術有興趣的人，活動主題包括 Angular、Kotlin、Java、Flutter、Firebase、機器學習、虛擬實境、Google 助理、穿戴式裝置和物聯網。
 
@@ -93,9 +83,7 @@ Meetup 通常會提供食物 (大多是披薩) 以及酒水 (啤酒汽水等等)
 
 心得：前前東家 AWS (Amazon Web Services) 布里斯本辦的 meet up 團體。活動通常是在布里斯本 AWS 辦公室進行，主題大多都是跟 AWS 雲端技術相關。辦公室位於市中心 30 樓，風景很好。因為公司大、活動經費多，我上次去覺得食物好吃 (是廚師外燴，而不像一般活動都只是訂披薩而已)，布里斯本 AWS 辦公室還有特殊的 beer tap （中文我不會說，但請看以下示意圖）。這個是布里斯本辦公室特有的，有機會去的人一定要體驗看看XD 就當作免費去參觀 AWS 辦公室也值得XD
 
-![酒吧啤酒龍頭（beer tap）示意圖](images/medium-0*TozX87zgUY3ia-IV.jpg.jpg)
-
-*beer tap 示意圖，圖片來源：<https://englishlive.ef.com/zh-tw/blog/english-in-the-real-world/bar-pub/>*
+![酒吧啤酒龍頭（beer tap）示意圖](images/medium-0*TozX87zgUY3ia-IV.jpg.jpg "beer tap 示意圖，圖片來源：<https://englishlive.ef.com/zh-tw/blog/english-in-the-real-world/bar-pub/>")
 
 另外因為是 AWS 舉辦的活動，所以去那邊可以認識很多在 AWS 工作的人，不失為一個更加了解 AWS 的方式。
 

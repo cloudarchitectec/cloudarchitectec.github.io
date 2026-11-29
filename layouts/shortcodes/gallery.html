@@ -1,4 +1,26 @@
 {{- $cols := .Get "cols" | default (len (.Inner | findRE `<figure`)) -}}
-<div class="post-gallery post-gallery--{{ $cols }}">
+{{- /* Tile ratio: default 4:3. Without an explicit ratio, all-portrait sets use 3:4
+       and mixed portrait/landscape sets use 1:1, so portrait photos are not cropped
+       to a landscape strip. ratio="portrait" or "square" overrides the detection. */ -}}
+{{- $ratio := .Get "ratio" -}}
+{{- if not $ratio -}}
+  {{- $portraits := len (.Inner | findRE `post-figure--portrait`) -}}
+  {{- $landscapes := len (.Inner | findRE `post-figure--landscape`) -}}
+  {{- if and (gt $portraits 0) (eq $landscapes 0) }}{{ $ratio = "portrait" }}
+  {{- else if and (gt $portraits 0) (gt $landscapes 0) }}{{ $ratio = "square" }}{{ end -}}
+{{- end -}}
+{{- $class := printf "post-gallery post-gallery--%v" $cols -}}
+{{- if in (slice "portrait" "square") $ratio }}{{ $class = printf "%s post-gallery--%s" $class $ratio }}{{ end -}}
+{{- /* Optional caption: one line under the whole grid instead of per photo. */ -}}
+{{- with .Get "caption" -}}
+<figure class="post-gallery-figure">
+<div class="{{ $class }}">
+{{ $.Inner }}
+</div>
+<figcaption>{{ . | markdownify }}</figcaption>
+</figure>
+{{- else -}}
+<div class="{{ $class }}">
 {{ .Inner }}
 </div>
+{{- end -}}

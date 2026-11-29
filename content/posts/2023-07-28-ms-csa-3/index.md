@@ -35,7 +35,7 @@ episodeseries: ["微軟雲端架構師職位解析"]
 
 這個系列完全是以我個人在澳洲微軟工作的親身經歷作為出發點，所以是我個人的主觀感受。雖然我敘述時會盡可能客觀呈現，讓各位讀者自行判斷。如果你在不同國家的微軟工作，甚至是你在不同的微軟團隊，你對於這個職位的感受可能會跟我略有出入或完全不同。
 
-* * *
+
 
 以下我會以時間線作為小標題，讓大家一同來體驗雲端架構師平常是如何跟客戶開會並提供技術指導。
 
@@ -70,25 +70,21 @@ episodeseries: ["微軟雲端架構師職位解析"]
 
 第一種解決方案非常直接明瞭就叫 DSC 哈哈！但要跟 Azure Automation Account 一起合併使用才可以，這個解決方案在官方文件跟 YouTube 上都有一些相關影片，我自己也簡單在 Azure Portal 上做了一個 demo。
 
-![Azure Automation DSC 配置介面](images/medium-1*GKvx_eDUS7o26HFP7lt7tw.png)
+![Azure Automation DSC 配置介面](images/medium-1*GKvx_eDUS7o26HFP7lt7tw.png "DSC demo in Azure portal")
 
-*DSC demo in Azure portal*
 
-* * *
 
 **Solution 2: Azure Policy Guest Assignment >> Azure Automanage machine**
 
   * **官方文件** : [About Azure Automanage Machine Best Practices | Microsoft Learn](https://learn.microsoft.com/en-us/azure/automanage/overview-about)
 
-![Azure策略客體分配配置界面](images/medium-1*3tTJxBcJwoagEJGSKzpTVQ.png)
-
-*Azure documentation: newer version of DSC*
+![Azure策略客體分配配置界面](images/medium-1*3tTJxBcJwoagEJGSKzpTVQ.png "Azure documentation: newer version of DSC")
 
 但是在 DSC 的官方文件上，又寫說現在有更新版的 DSC，叫做 Azure Policy Guest Assignment，結果一點進去連結，又說 Azure Policy Guest Assignment 現在改名為 Azure Automanage machine 了。
 
 我研究了一下，大概知道這個是用 Azure Policy 來執行跟判斷 server configuration 的 compliance status，但我在 Azure Portal 上試了一下，還是不太確定要怎麼用。Azure 官方文件我看了兩三次，然後也試著在 YouTube 上搜尋，但相關資訊真的不多。
 
-* * *
+
 
 ### Solution 3: Azure Automanage
 
@@ -101,9 +97,7 @@ episodeseries: ["微軟雲端架構師職位解析"]
 
 Solution 3 我也是官方文件看了幾次，YouTube 影片看了幾個，然後成功在我自己的 Azure Portal 上做了一個 demo。
 
-![Azure自動管理服務介面演示](images/medium-1*eANgvW-Gq5RqZq_lB19xqA.png)
-
-*Automanage demo in Azure portal*
+![Azure自動管理服務介面演示](images/medium-1*eANgvW-Gq5RqZq_lB19xqA.png "Automanage demo in Azure portal")
 
 因為我實在搞不懂 solution 2 跟 solution 1 & 3 之間的關係跟差異，所以我就放棄 solution 2 了。想說至少我現在研究出來兩種解決方案，而且都還有 demo，先跟客戶開會聽聽他們實際上的要求再說。
 

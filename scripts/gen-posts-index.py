@@ -111,15 +111,17 @@ def collect_posts() -> list[dict]:
             section = f"{section} · 系列:{series}" if section else f"系列:{series}"
         posts.append(
             {
-                "date": cell(meta.get("date")) or folder[:10],
+                # Full timestamp only orders same-day posts; the table shows the day.
+                "sort_key": cell(meta.get("date")) or folder[:10],
+                "date": (cell(meta.get("date")) or folder)[:10],
                 "title": cell(meta.get("title")) or folder,
                 "section": section,
                 "tags": cell(meta.get("tags")),
-                "summary": extract_summary(body),
+                "summary": cell(meta.get("description")) or extract_summary(body),
                 "folder": f"content/posts/{folder}",
             }
         )
-    posts.sort(key=lambda p: p["date"], reverse=True)
+    posts.sort(key=lambda p: p["sort_key"], reverse=True)
     return posts
 
 

@@ -42,7 +42,7 @@ categories: ["澳洲生活"]
 
 這次我挑戰的是 DevOps Engineering，其實我根本沒有 DevOps 背景 (我的背景是 web development + cloud computing)，也不能真的算是一個 software engineer (之前認真寫 code 都是在 coding bootcamp 的學習時期，在 Amazon 我也只寫了 CloudFormation，在微軟八個月一行 code 都沒有寫)，沒想到還是幸運拿到了 DevOps Engineer 的工作，我之前也分享過我成為 DevOps 工程師半年的心得：
 
-[**轉職 DevOps 工程師的第六個月：從焦慮到找到穩定節奏**](/posts/2024-01-25-devops-for-6-months/):
+[**轉職 DevOps 工程師的第六個月：從焦慮到找到穩定節奏**](/posts/2024-01-25-DevOps-for-6-months/):
 
 分享我轉職成為 DevOps 工程師的心得。儘管薪水減少 25%，但我毫不後悔離開微軟，因為我更喜歡現在的工作。強調選對直屬主管的重要性，並分享在實際執行工作上的滿足感。再加上團隊氛圍良好，成員相互支持，對我來說這才是選工作時更重要的元素。
 

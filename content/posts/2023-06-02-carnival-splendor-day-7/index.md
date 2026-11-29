@@ -18,13 +18,11 @@ episodeseries: ["Carnival Splendor 郵輪"]
 
 ### [Carnival Splendor 澳洲南太平洋郵輪] 2023.05.21 — Day 7 Signal Island (New Caledonia)
 
-![郵輪房務創意毛巾猩猩](images/medium-1*yORzMq9nnIiyo08AWv_vcQ.jpg)
-
-*毛巾猩猩(?)*
+![郵輪房務創意毛巾猩猩](images/medium-1*yORzMq9nnIiyo08AWv_vcQ.jpg "毛巾猩猩(?)")
 
 房務員還把 Ashley 的眼鏡放在上面，超好笑!
 
-* * *
+
 
 ### 神奇的五分鐘 wifi
 
@@ -51,9 +49,7 @@ episodeseries: ["Carnival Splendor 郵輪"]
 
 去 Signal island 的船開得超快，完全就像搭了 30 分鐘的 speed boat，到了之後我們才發現島上滿滿的遊客 (一開始還以為能擁有我們自己的小空間)，而且好像很多當地遊客，因為我們發現很多人帶著帳篷跟露營設備去島上。而且海水超冷，所以一開始我還想說要不要乾脆放棄浮潛這個念頭，但在沙灘上曬了一下，覺得來都來了，不去浮潛也太浪費，於是我就出發了
 
-![Signal Island高速快艇](images/medium-1*_8qT-33mIRs1_H5FMc9BBA.jpg)
-
-*就是這艘小船開出噴射汽艇的氣魄!!!*
+![Signal Island高速快艇](images/medium-1*_8qT-33mIRs1_H5FMc9BBA.jpg "就是這艘小船開出噴射汽艇的氣魄!!!")
 
 ### 與野生海龜一起游泳
 
@@ -61,9 +57,7 @@ episodeseries: ["Carnival Splendor 郵輪"]
 
 Signal island 的沙灘野生超多礁岩，想要進去海裡浮潛，一開始得走過 10 分鐘的礁岩沙灘，我的腳掌完全痛爆，腳上又多了更多割傷，真心是痛到爆炸！強烈建議大家還是先在 Kmart 買好 water shoes/reef shoes 再來，我當初有去找但沒找到，現在非常後悔，因為我的腳隔了幾天都還在痛，強烈建議大家一定要帶!
 
-![Signal Island野生海龜奇遇](images/medium-1*eLSS1RBwMshMewdIJxK7cQ.jpg)
-
-*野生海龜!!!*
+![Signal Island野生海龜奇遇](images/medium-1*eLSS1RBwMshMewdIJxK7cQ.jpg "野生海龜!!!")
 
 但是這趟浮潛非常值得，因為我看到兩隻海龜，還與海龜一起游泳我覺得是非常特別的體驗! 而且經過這次我覺得我自己還算是會游泳? (因為同行的泰國情侶出發去浮潛前一直問我水會很深嗎? 他們對游泳真的不太有信心）我其實也沒有超會游啦，但至少我完全不怕水，在岸邊浮潛游泳完全沒問題(我會先衡量好自己有辦法游回到岸邊的距離)，但如果是直接在海裡游泳的話，我覺得可能還是要穿救生衣比較保險，畢竟我的體力真的太差了。
 
@@ -71,9 +65,9 @@ Signal island 的沙灘野生超多礁岩，想要進去海裡浮潛，一開始
 
 晚上去參加了 80 年代搖滾螢光趴，還發了螢光棒當道具很不錯!!!
 
-{{< gallery cols="2" >}}
-{{< figure src="images/medium-1*XU3yT7_raobC99qC2ioKiA.jpg" alt="郵輪80年代現場樂團表演" caption="有 live band 真的很嗨" >}}
-{{< figure src="images/medium-1*_eBC6rpbJ7VZ63sn1niKHQ.jpg" alt="郵輪80年代螢光棒派對" caption="而且還發螢光棒!" >}}
+{{< gallery cols="2" caption="圖 1：有 live band 真的很嗨；圖 2：而且還發螢光棒!" >}}
+{{< figure src="images/medium-1*XU3yT7_raobC99qC2ioKiA.jpg" alt="郵輪80年代現場樂團表演" >}}
+{{< figure src="images/medium-1*_eBC6rpbJ7VZ63sn1niKHQ.jpg" alt="郵輪80年代螢光棒派對" >}}
 {{< /gallery >}}
 
 很多人也裝扮得很認真，但超多首 80 年代的歌我跟 Ashley 都不知道，很難嗨起來lol

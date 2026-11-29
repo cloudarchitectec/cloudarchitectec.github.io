@@ -13,7 +13,7 @@ tags: ["獨旅","旅遊", "歐洲", "德國"]
 episodeseries: ["一個女生的歐洲獨旅"]
 ---
 
-* * *
+
 
 ### [一個女生的歐洲獨旅]： 2024.05.01 德國 紐倫堡 (Nuremberg) Day 2 — 近代史中的紐倫堡
 
@@ -29,13 +29,11 @@ episodeseries: ["一個女生的歐洲獨旅"]
 
 ### 納粹黨代會檔案中心 Documentation Centre Nazi Party
 
-{{< gallery cols="3" >}}
+{{< gallery cols="3" caption="納粹黨代會檔案中心" >}}
 {{< figure src="images/medium-1*QGfJFYu4Hbwur2B_tMj3bg.jpg" alt="納粹黨代會檔案中心外觀" >}}
 {{< figure src="images/medium-1*5BwNAzXcJwF_55O5qdEerw.jpg" alt="Documentation Center 臨時展" >}}
 {{< figure src="images/medium-1*sQ8FJYZ9LP1VhShWTFLQ1w.jpg" alt="紐倫堡納粹歷史博物館" >}}
 {{< /gallery >}}
-
-*納粹黨代會檔案中心*
 
 部落客莉莉嗯在[【紐倫堡景點】納粹黨集會場檔案中心門票、交通，走進納粹遺址博物館](https://lillian.tw/dokumentationszentrum-reichsparteitagsgelande/#google_vignette)
 
@@ -49,13 +47,11 @@ episodeseries: ["一個女生的歐洲獨旅"]
 
 ### 紐倫堡動物園
 
-{{< gallery cols="3" >}}
+{{< gallery cols="3" caption="爆米花真心超大包，逛完之後還剩 3/4 包" >}}
 {{< figure src="images/medium-1*fqP8XjYg2aU9_O7tE1nkJQ.jpg" alt="紐倫堡動物園超大爆米花" >}}
 {{< figure src="images/medium-1*qI8Vy-ZkW_ZbWZcifsU7vw.jpg" alt="歐洲最大動物園之一" >}}
 {{< figure src="images/medium-1*F3e3DvuWIkwssmkdbVS88g.jpg" alt="德國劳動節動物園體驗" >}}
 {{< /gallery >}}
-
-*爆米花真心超大包，逛完之後還剩 3/4 包*
 
 接著為了轉換心情，也為了充分利用我的紐倫堡卡，我來到了紐倫堡動物園，這裡號稱是歐洲最大也最美的動物園之一，非常值得一來（持紐倫堡卡入場免費）。
 
@@ -67,13 +63,11 @@ episodeseries: ["一個女生的歐洲獨旅"]
 
 ### 紐倫堡審判紀念館 Memoriam Nuremberg Trials
 
-{{< gallery cols="3" >}}
+{{< gallery cols="3" caption="紐倫堡審判紀念館" >}}
 {{< figure src="images/medium-1*b70QRz9RLpM2GgXAJ1n2wg.jpg" alt="紐倫堡審判紀念館歷史意義" >}}
 {{< figure src="images/medium-1*zPzWc96iH3Dbm5azkoQ7kw.jpg" alt="Memoriam Nuremberg Trials" >}}
 {{< figure src="images/medium-1*XKd20tYk57ftqXcq0TclKw.jpg" alt="二戰戰犯法庭審判" >}}
 {{< /gallery >}}
-
-*紐倫堡審判紀念館*
 
 執行著名紐倫堡大審判的法院，詳細記載英法俄如何裁決懲處二戰時的主要官員，也有大幅記載如何懲處執行「大屠殺」的納粹重要官員。這是歷史上第一次除了國家需要為戰爭罪負責之外，個人也要經由軍事審判為 committing war crimes 負責，非常具有歷史意義！
 
@@ -81,13 +75,11 @@ episodeseries: ["一個女生的歐洲獨旅"]
 
 ### Restaurant Burgwächter 晚餐
 
-{{< gallery cols="3" >}}
+{{< gallery cols="3" caption="Restaurant Burgwächter 晩餐" >}}
 {{< figure src="images/medium-1*a8dJuCh_LyMY4pI8PYQS5g.jpg" alt="Restaurant Burgwächter 烤豬肩" >}}
 {{< figure src="images/medium-1*KzfA11Dgl06gFFG6pK1HtA.jpg" alt="巴伐利亞傳統紅啤酒" >}}
 {{< figure src="images/medium-1*gClUJ1A6vZXNjoWIJHkTNg.jpg" alt="德國脆皮豬肉料理" >}}
 {{< /gallery >}}
-
-*Restaurant Burgwächter 晩餐*
 
 最後晚餐回到城堡附近 Restaurant Burgwächter，吃德國巴伐利亞的餐點烤豬肩（因為我太討厭馬鈴薯團團了，所以就要求換成德國麵包），紐倫堡的特色是 red beer。
 
@@ -97,9 +89,7 @@ episodeseries: ["一個女生的歐洲獨旅"]
 
 我這幾天在德國餐廳吃飯的感想就是，這些道地德式料理都沒有特別好吃，價位還不低(我真心覺得雪梨 The rocks 的德國豬腳餐廳 [Munich Brauhaus Sydney](https://search.app.goo.gl/JT3DEHH) 還比較好吃XDD)。除了體驗道地德國食物之外，我會建議大家不如吃 kebab 餐廳/餐車/小店，或是火車站裡面的麵包店跟餐廳，都更便宜且美味 (而且其實土耳其食物 doner 已經成為德國人生活的一部分了)。
 
-{{< gallery cols="2" >}}
+{{< gallery cols="2" caption="德國的麵包店跟土耳其食物真的很好吃" >}}
 {{< figure src="images/medium-1*Y_XMlPB_I1-OVpHJNmcF2w.jpg" alt="德國麵包店精緻烘焙" >}}
 {{< figure src="images/medium-1*2swivAEj1AFKr1XHNIjrIQ.jpg" alt="德式土耳其 Doner 料理" >}}
 {{< /gallery >}}
-
-*德國的麵包店跟土耳其食物真的很好吃*
