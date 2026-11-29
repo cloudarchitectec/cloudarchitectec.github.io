@@ -1,7 +1,7 @@
 ---
 
 title: "[兩個女生的紐西蘭自駕滑雪行]：2024.09.05–09.06 滑完雪就是要泡湯！療癒的 Rotorua 行程"
-description: "滑完雪就是要泡湯！從陶波的火山口地熱公園玩到 Rotorua，泡完溫泉，還在 Skyline 一口氣玩了五次溜溜車。"
+description: "從陶波的火山口地熱公園玩到 Rotorua：地熱溫泉、Skyline 溜溜車和紅木森林健行。"
 date: 2024-09-01
 slug: "2024-09-01-nz-day5"
 cover:

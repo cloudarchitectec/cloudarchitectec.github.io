@@ -1,6 +1,6 @@
 ---
 title: "如何評估現職是否適合你 — 工作小任務(work tasks) 評分表"
-description: "想換工作，卻不確定現職適不適合你？分享一個從 podcast 學到的工作小任務評分表，我也用它分析了 Solution Architect 這個職位，結果總分居然是 0 分XD"
+description: "想換工作，卻不確定現職適不適合你？用工作小任務評分表分析職位，我也拿 Solution Architect 實際算了一次。"
 date: 2023-04-01
 slug: "2023-04-01-work-tasks"
 cover:

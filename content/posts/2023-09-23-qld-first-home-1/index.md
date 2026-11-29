@@ -3,7 +3,7 @@
 title: "澳洲首次置業指南-昆士蘭篇I：2023 首次置業擔保計劃全解析｜Home Guarantee Scheme"
 date: 2023-09-23
 lastmod: 2026-07-22
-description: "想在澳洲買第一間房，頭期款不夠怎麼辦？拆解置業擔保計劃（Home Guarantee Scheme）的申請資格和流程。本文寫於 2023 年，計劃之後已大幅改制。"
+description: "澳洲置業擔保計劃（Home Guarantee Scheme）全解析：三種擔保、申請資格、自備款和申請流程。"
 slug: "2023-09-23-qld-first-home-1"
 cover:
   image: "images/rgJ1J8SDEAY-unsplash.jpg"

@@ -1,7 +1,7 @@
 ---
 
 title: "[Carnival Splendor 澳洲南太平洋郵輪] 2023.05.22 — Day 8 Sea Day 3"
-description: "Carnival Splendor 郵輪第三個海上日，跟著工作人員學折小狗、大象和恐龍毛巾。還看了一場冰雕秀，雕到最後才發現不是烏龜是海豚XD"
+description: "Carnival Splendor 郵輪第三個海上日，跟著工作人員學折小狗、大象和恐龍毛巾XD"
 date: 2023-06-02
 slug: "2023-06-02-carnival-splendor-day-8"
 cover:

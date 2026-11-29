@@ -1,7 +1,7 @@
 ---
 
 title: "[Carnival Splendor 澳洲南太平洋郵輪] 2023.05.17 — Day 3 Sea Day 2"
-description: "Carnival Splendor 郵輪第二個海上日，跟著船上主廚手做義大利麵餃，做完還能當場吃到！晚上迎來第一個正裝之夜，連服務生都站上桌子跳舞。"
+description: "Carnival Splendor 郵輪第二個海上日，跟著船上主廚手做義大利麵餃，做完還能當場吃到！"
 date: 2023-05-30
 slug: "2023-05-30-carnival-splendor-day-3"
 cover:

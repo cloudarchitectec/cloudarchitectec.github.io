@@ -1,6 +1,6 @@
 ---
 title: "澳洲亞馬遜 AWS Professional Services Cloud Architect 工作內容分享"
-description: "AWS Professional Services 其實就是 AWS 的 IT 顧問團隊。分享我在澳洲擔任 Cloud Architect 的工作日常，這個職位最看重的居然不是寫程式？"
+description: "分享我在澳洲 AWS Professional Services 擔任 Cloud Architect 的工作日常，這個職位最看重的居然不是寫程式？"
 date: 2022-12-23
 slug: "2022-12-23-aws-ps-ca"
 cover:

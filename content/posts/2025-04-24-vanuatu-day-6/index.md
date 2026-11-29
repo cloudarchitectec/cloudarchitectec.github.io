@@ -1,7 +1,7 @@
 ---
 
 title: "[太平洋小島上的大冒險]：2025.04.24 Vanuatu Day 6 自駕萬那杜就是開心"
-description: "萬那杜第六天開始租車自駕，想去哪就去哪，終於重新掌控行程！一路逛了 Eton Beach 和 Blue Lagoon，沿途風景很漂亮。"
+description: "萬那杜第六天開始租車自駕，一路逛了 Eton Beach、Blue Lagoon 和巧克力工廠。"
 date: 2025-04-24
 slug: "2025-04-24-vanuatu-day-6"
 cover:

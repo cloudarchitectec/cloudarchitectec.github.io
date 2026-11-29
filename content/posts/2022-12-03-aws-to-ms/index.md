@@ -1,6 +1,6 @@
 ---
 title: "從 AWS (Amazon Web Services) 到微軟 Azure：為什麼我決定跳槽到另一朵雲？"
-description: "在 AWS 度過 760 個 Day 1 之後，我決定跳槽到微軟 Azure！AWS 明明是雲端龍頭，為什麼我還是選擇了另一朵雲？"
+description: "在 AWS 度過 760 個 Day 1 之後，我決定跳槽到微軟 Azure，為什麼選擇另一朵雲？"
 date: 2022-12-03
 slug: "2022-12-03-aws-to-ms"
 cover:

@@ -1,7 +1,7 @@
 ---
 
 title: "[微軟雲端架構師 (Solution Architect) 職位解析] 3：Technical Guidance/Customer Meetings"
-description: "微軟雲端架構師職位解析第三篇，客戶 CTO 只丟來一句「可以聊聊 DSC 嗎？」我從零開始研究、做 demo，開會時才發現客戶要問的根本不是我負責的領域XD"
+description: "微軟雲端架構師職位解析第三篇，客戶 CTO 只丟來一句「可以聊聊 DSC 嗎？」我從零開始研究、做 demo，開會時才發現根本不是我負責的領域XD"
 seoTitle: "微軟雲端架構師職位解析 3：Technical Guidance/Customer Meetings"
 date: 2023-07-28
 slug: "2023-07-28-ms-csa-3"

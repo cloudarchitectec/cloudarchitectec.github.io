@@ -1,6 +1,6 @@
 ---
 title: "MBTI人格理論(16型職業性格評估) －INTJ-A 分享"
-description: "我做了 MBTI 人格測驗，結果是 INTJ-A「建築師」，全球只有 2% 的人是這個類型！分享測驗結果裡最準、最好笑的幾點，原來這也是我想轉行 IT 的原因之一。"
+description: "我做了 MBTI 人格測驗，結果是 INTJ-A「建築師」，分享測驗結果裡最準、最好笑的幾點XD"
 date: 2023-02-17
 slug: "2023-02-17-mbti-intj"
 cover:

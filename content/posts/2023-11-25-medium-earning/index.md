@@ -1,6 +1,6 @@
 ---
 title: "經營 Medium 一年，我到底賺了多少錢？"
-description: "在 Medium 寫作一年，我發表了 91 篇文章，到底賺了多少錢？分享怎麼成為 Medium 收費作者、文章收入怎麼計算，以及為什麼我說自己是在用愛發電XD"
+description: "經營 Medium 一年：怎麼成為 Medium 收費作者、文章收入怎麼計算，以及我到底賺了多少錢。"
 date: 2023-11-25
 slug: "2023-11-25-medium-earning"
 cover:

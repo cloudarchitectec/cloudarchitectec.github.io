@@ -1,7 +1,7 @@
 ---
 
 title: "[太平洋小島上的大冒險]：2025.04.22 Vanuatu Day 4 接送烏龍、浮潛驚魂，什麼時候才能沒有驚喜？"
-description: "萬那杜第四天，搬到 Banana Bay Beach Resort 住兩天。下午趁短暫放晴下水浮潛，差點被大浪捲出外海，真的好險！"
+description: "萬那杜第四天入住 Banana Bay Beach Resort，下水浮潛時差點被大浪捲出外海，真的好險！"
 date: 2025-04-22
 slug: "2025-04-22-vanuatu-day-4"
 cover:

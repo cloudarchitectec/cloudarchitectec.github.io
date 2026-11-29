@@ -1,7 +1,7 @@
 ---
 
 title: "[太平洋小島上的大冒險]：2025.04.21 Vanuatu Day 3 地震驚魂、小島浮潛與部落文化初體驗"
-description: "萬那杜第三天，凌晨四點被規模 5.6 的地震驚醒。接著參加 Pele Island 一日遊，浮潛完還走訪了沒有電力系統、由酋長調解紛爭的村莊。"
+description: "萬那杜第三天參加 Pele Island 一日遊，浮潛完還走訪了由酋長調解紛爭的村莊。"
 date: 2025-04-21
 slug: "2025-04-21-vanuatu-day-3"
 cover:

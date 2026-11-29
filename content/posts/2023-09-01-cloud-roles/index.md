@@ -1,6 +1,6 @@
 ---
 title: "Software Engineer、Cloud Engineer、DevOps Engineer 熱門職位技能樹大公開：都是工程師，我們寫的程式居然不一樣？"
-description: "Software Engineer、Cloud Engineer 和 DevOps Engineer 差在哪？我用實際的程式碼範例比較三個職位的技能樹，原來都是工程師，寫的程式卻不一樣！"
+description: "Software Engineer、Cloud Engineer 和 DevOps Engineer 差在哪？用實際的程式碼範例比較三個職位的技能樹。"
 seoTitle: "Software、Cloud、DevOps Engineer 技能樹大公開：寫的程式居然不一樣？"
 date: 2023-09-01
 slug: "2023-09-01-cloud-roles"

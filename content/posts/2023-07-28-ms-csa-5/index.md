@@ -1,7 +1,7 @@
 ---
 
 title: "[微軟雲端架構師 (Solution Architect) 職位解析] 5：Sales Pipeline Management"
-description: "微軟雲端架構師職位解析最終篇，原來雲端架構師的薪水有一部分是業績獎金！分享我最討厭的工作內容：追求百分之百準確的銷售預測，以及我的工作時間都花在哪裡。"
+description: "微軟雲端架構師職位解析最終篇：銷售管線管理、成本估算，以及雲端架構師的工作時間分配。"
 seoTitle: "微軟雲端架構師職位解析 5：Sales Pipeline Management"
 date: 2023-07-28
 slug: "2023-07-28-ms-csa-5"

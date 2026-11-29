@@ -1,6 +1,6 @@
 ---
 title: "微軟 Azure 雲端證照: AZ-305 Azure Solutions Architect Expert 證照考試心得"
-description: "微軟 Azure AZ-305 考試心得，我以剛好過關的分數拿到專家級證照！分享在家考試要注意的事，以及我推薦的免費練習題。"
+description: "微軟 Azure AZ-305 考試心得：考場怎麼選、在家考試當天要注意的事，以及我的準備心得。"
 seoTitle: "AZ-305 Azure Solutions Architect Expert 證照考試心得"
 date: 2023-01-14
 slug: "2023-01-14-az-305"

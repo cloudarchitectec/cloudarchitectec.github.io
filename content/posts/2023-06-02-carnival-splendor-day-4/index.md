@@ -1,7 +1,7 @@
 ---
 
 title: "[Carnival Splendor 澳洲南太平洋郵輪] 2023.05.18 — Day 4 Noumea (New Caledonia)"
-description: "Carnival Splendor 郵輪停靠第一個小島：新喀里多尼亞的 Noumea。下船後才訂的觀光巴士比船上便宜一大截，還發現這裡的馬桶居然都沒有蓋子！"
+description: "Carnival Splendor 郵輪停靠第一個小島：新喀里多尼亞的 Noumea，還發現這裡的馬桶居然都沒有蓋子！"
 seoTitle: "Carnival Splendor 南太平洋郵輪 Day 4：Noumea (New Caledonia)"
 date: 2023-06-02
 slug: "2023-06-02-carnival-splendor-day-4"

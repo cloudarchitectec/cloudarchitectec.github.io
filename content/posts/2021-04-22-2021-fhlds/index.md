@@ -1,6 +1,6 @@
 ---
 title: "澳洲首次置業指南：2021 坎培拉購房流程經驗分享｜First Home Loan Deposit Scheme 實際應用"
-description: "單身、無後援的我，2021 年在坎培拉買下人生第一間房！分享澳洲首次置業的完整購房流程，以及我怎麼靠首次購屋頭期款補助計畫，在封城中 90 天內搞定買房。"
+description: "2021 年在坎培拉買下人生第一間房：分享澳洲首次置業的完整購房流程。"
 seoTitle: "2021 坎培拉購房流程經驗分享：First Home Loan Deposit Scheme 實際應用"
 date: 2021-04-22
 slug: "2021-04-22-2021-fhlds"

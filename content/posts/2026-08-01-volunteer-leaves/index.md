@@ -1,6 +1,6 @@
 ---
 title: "帶薪做公益？澳洲的義工假 Volunteer Leaves 一日體驗"
-description: "澳洲公司居然有帶薪的義工假！我用一天義工假參加 SolarBuddy 的活動，親手組裝太陽能燈，才發現「打開電燈」這件小事，對很多人來說一點都不理所當然。"
+description: "澳洲公司有帶薪的義工假！我用一天義工假參加 SolarBuddy 的活動，親手組裝太陽能燈。"
 date: 2026-08-01
 slug: "2026-08-01-volunteer-leaves"
 cover:

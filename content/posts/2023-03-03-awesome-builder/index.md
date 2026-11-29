@@ -1,6 +1,6 @@
 ---
 title: "澳洲亞馬遜 AWS Professional Services 員工的必經關卡 — Awesome Builder"
-description: "Awesome Builder 是 AWS Professional Services 新人的必經關卡，考官會假扮成客戶提問！分享三個階段分別要考什麼，以及我差點沒過的第二關。"
+description: "AWS Professional Services 的 Awesome Builder 考核：三個階段分別考什麼，考官又怎麼假扮成客戶提問。"
 date: 2023-03-03
 slug: "2023-03-03-awesome-builder"
 cover:

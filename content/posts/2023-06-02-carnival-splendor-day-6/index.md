@@ -1,7 +1,7 @@
 ---
 
 title: "[Carnival Splendor 澳洲南太平洋郵輪] 2023.05.20 — Day 6 Mystery Island (Vanuatu)"
-description: "Carnival Splendor 郵輪停靠萬那杜的 Mystery Island，在岸邊浮潛就能看到好多魚。號稱保證看到海龜的行程，結果呢？"
+description: "Carnival Splendor 郵輪停靠萬那杜的 Mystery Island，參加號稱保證看到海龜的行程，結果呢？"
 seoTitle: "Carnival Splendor 南太平洋郵輪 Day 6：Mystery Island (Vanuatu)"
 date: 2023-06-02
 slug: "2023-06-02-carnival-splendor-day-6"

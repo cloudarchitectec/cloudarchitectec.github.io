@@ -1,6 +1,6 @@
 ---
 title: "澳洲微軟菜鳥 Azure Cloud Solution Architect 的一天"
-description: "加入微軟第八週，客戶丟來一個我從沒用過的 Azure 服務問題！分享菜鳥雲端架構師怎麼四處求救、拼湊出解法，還有一句超實用的英文救命句。"
+description: "加入微軟第八週，客戶丟來一個我從沒用過的 Azure 服務問題，記錄菜鳥雲端架構師怎麼四處求救、拼湊出解法。"
 date: 2022-12-16
 slug: "2022-12-16-day-of-ms-csa"
 cover:

@@ -1,6 +1,6 @@
 ---
 title: "雪梨景點：當代藝術博物館 (Museum of Contemporary Art)"
-description: "雪梨岩石區的當代藝術博物館 MCA 免費參觀，一小時內就能逛完。頂樓還有咖啡廳，可以遠眺雪梨歌劇院和港灣大橋！"
+description: "雪梨岩石區的當代藝術博物館 MCA 免費參觀，一小時內就能逛完，頂樓咖啡廳還能遠眺雪梨歌劇院和港灣大橋。"
 date: 2026-05-17
 slug: "2026-05-17-sydney-mca"
 cover:

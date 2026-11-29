@@ -1,6 +1,6 @@
 ---
 title: "[我要升官加薪] 上集：天上掉下來的 Principal Engineer 職缺，我該爭取嗎？"
-description: "團隊突然開出 Principal Engineer 內部職缺，我到底該不該爭取？分享我怎麼跟主管一對一，把職責和薪資都問清楚，最後還迎來一個大轉折。"
+description: "團隊突然開出 Principal Engineer 內部職缺，我到底該不該爭取？我約了主管一對一，把職責和薪資都問清楚。"
 date: 2025-11-14
 slug: "2025-11-14-pe-1-pe-or-not"
 cover:

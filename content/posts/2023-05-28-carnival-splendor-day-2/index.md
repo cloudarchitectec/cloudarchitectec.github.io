@@ -1,7 +1,7 @@
 ---
 
 title: "[Carnival Splendor 澳洲南太平洋郵輪] 2023.05.16 — Day 2 Sea Day 1"
-description: "Carnival Splendor 郵輪第一個海上日，參加迪斯科舞蹈課、在海景健身房跑步。才第二天就開始覺得有點無聊，郵輪到底適合什麼樣的人？"
+description: "Carnival Splendor 郵輪第一個海上日，參加了迪斯科舞蹈課、在海景健身房跑步，但才第二天我就覺得有點無聊了XD"
 date: 2023-05-28
 slug: "2023-05-28-carnival-splendor-day-2"
 cover:

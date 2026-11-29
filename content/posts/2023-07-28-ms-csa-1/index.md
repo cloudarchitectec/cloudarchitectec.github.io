@@ -1,7 +1,7 @@
 ---
 
 title: "[微軟雲端架構師 (Solution Architect) 職位解析] 1：Org Chart"
-description: "微軟雲端架構師（Solution Architect）到底在做什麼？系列第一篇先從微軟的組織架構講起，看完你就知道一個客戶背後有多少技術和銷售職位XD"
+description: "微軟雲端架構師職位解析第一篇：微軟的組織架構，以及雲端架構師平常要跟哪些團隊合作。"
 date: 2023-07-28
 slug: "2023-07-28-ms-csa-1"
 cover:

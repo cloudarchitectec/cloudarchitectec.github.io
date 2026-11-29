@@ -1,6 +1,6 @@
 ---
 title: "[我要升官加薪] 下集：沒有升官加薪，但我很好"
-description: "申請 Principal Engineer 的結局揭曉：沒有升官加薪，但我很好！分享兩輪行為面試的題目，以及落選之後，我反而更清楚自己想要什麼。"
+description: "申請 Principal Engineer 的下集：兩輪面試全是行為問題，第二輪還約在墨爾本辦公室XD"
 date: 2025-11-29
 slug: "2025-11-29-pe-2-the-end"
 cover:

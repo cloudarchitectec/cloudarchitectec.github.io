@@ -1,6 +1,6 @@
 ---
 title: "轉職 DevOps 工程師的第六個月：從焦慮到找到穩定節奏"
-description: "從微軟雲端架構師轉職 DevOps 工程師滿六個月，薪水變少了，我卻完全不後悔！分享這份工作讓我喜歡的原因，還有我們團隊像小學生一樣的午餐習慣XD"
+description: "轉職 DevOps 工程師滿六個月，通過試用期了！分享我為什麼這麼喜歡這份工作。"
 date: 2024-01-25
 slug: "2024-01-25-DevOps-for-6-months"
 cover:

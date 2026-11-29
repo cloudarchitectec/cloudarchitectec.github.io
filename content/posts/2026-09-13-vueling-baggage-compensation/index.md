@@ -1,6 +1,6 @@
 ---
 title: "Vueling 航空行李遺失理賠紀錄：鬼打牆的網站機器人"
-description: "Vueling 航空行李遺失理賠全紀錄，光是讓網站機器人給我申請連結就卡了好久！也整理哪些東西賠得到、哪些會被拒賠。"
+description: "Vueling 航空行李遺失理賠紀錄：申請流程、理賠結果，以及哪些東西賠得到、哪些會被拒賠。"
 date: 2026-09-13
 slug: "2026-09-13-vueling-baggage-compensation"
 cover:

@@ -1,7 +1,7 @@
 ---
 
 title: "[太平洋小島上的大冒險]：2025.04.25 Vanuatu Day 7 導航騙我、奶奶救我：宅宅迷路日到火焰之夜"
-description: "萬那杜第七天入住 Hideaway Island Resort，有熱水、浮潛美翻，是我這幾天的亮點！晚上再搭船去看海灘火焰秀，精彩到我覺得應該收費。"
+description: "萬那杜第七天入住 Hideaway Island Resort，浮潛美翻！晚上再搭船去看海灘火焰秀。"
 date: 2025-04-25
 slug: "2025-04-25-vanuatu-day-7"
 cover:

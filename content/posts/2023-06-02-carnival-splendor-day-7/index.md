@@ -1,7 +1,7 @@
 ---
 
 title: "[Carnival Splendor 澳洲南太平洋郵輪] 2023.05.21 — Day 7 Signal Island (New Caledonia)"
-description: "Carnival Splendor 郵輪來到 Signal Island，忍著礁岩割腳下水浮潛，終於和兩隻野生海龜一起游泳！同一天也聽到有遊客溺水身亡的消息，下水真的要注意安全。"
+description: "Carnival Splendor 郵輪來到 Signal Island，忍著礁岩割腳下水浮潛，終於和兩隻野生海龜一起游泳！"
 seoTitle: "Carnival Splendor 郵輪 Day 7：Signal Island (New Caledonia)"
 date: 2023-06-02
 slug: "2023-06-02-carnival-splendor-day-7"

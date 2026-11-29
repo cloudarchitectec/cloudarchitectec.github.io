@@ -1,6 +1,6 @@
 ---
 title: "2021 上半年坎培拉 AWS生活四個月分享"
-description: "結束 AWS 畢業生計畫，搬到坎培拉加入政府客戶團隊的四個月！第一次正式提交 pull request 給客戶，我寫的小資安挑戰還被選進 AWS 在美國的研討會。"
+description: "結束 AWS Tech U 畢業生計畫，搬到坎培拉，並加入政府客戶團隊的第四個月！"
 date: 2021-07-24
 slug: "2021-07-24-aws-cbr-life"
 cover:

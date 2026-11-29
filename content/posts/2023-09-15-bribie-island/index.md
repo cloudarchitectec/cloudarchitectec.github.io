@@ -1,6 +1,6 @@
 ---
 title: "澳洲布里斯本：開車可抵達的可愛小島 Bribie Island 一日遊"
-description: "布里斯本近郊、開車過跨海大橋就能抵達的 Bribie Island，是我覺得布里斯本遠北區最值得一訪的景點！島上居然還有一家開在旋轉壽司店裡的珍奶店。"
+description: "布里斯本近郊 Bribie Island 一日遊，開車過跨海大橋就能抵達，島上還有一家開在旋轉壽司店裡的珍奶店。"
 date: 2023-09-15
 slug: "2023-09-15-bribie-island"
 cover:

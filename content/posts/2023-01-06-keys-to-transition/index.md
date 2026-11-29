@@ -1,6 +1,6 @@
 ---
 title: "不是理工人也能寫程式：我從英文系轉職澳洲 Amazon 雲端架構師的 4 個關鍵思考"
-description: "不是理工人也能寫程式！我從英文系轉職澳洲 Amazon 雲端架構師，分享當年選擇 IT 的四個關鍵考量。原來 IT 不只是當工程師，職業光譜比我想像中廣很多。"
+description: "不是理工人也能寫程式！我從英文系轉職澳洲 Amazon 雲端架構師，分享當年選擇 IT 的四個關鍵考量。"
 date: 2023-01-06
 slug: "2023-01-06-keys-to-transition"
 aliases: ["/posts/2023-01-06-keys-to-transistion/"]
