@@ -49,11 +49,28 @@
   color: var(--secondary);
 }
 
-/* ---- Footer: tags + centred share ---- */
+/* ---- Footer: tags and share on one row; share stays right-aligned ---- */
+.post-single .post-footer {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.post-single .post-footer .post-tags {
+  flex: 1 1 auto;
+  margin: 0;
+}
+
 .post-single .post-share {
   display: flex;
   justify-content: center;
   margin: 1.4rem 0 0;
+}
+
+.post-single .post-footer .post-share {
+  flex: 0 0 auto;
+  margin: 0 0 0 auto;
+  padding-top: 3px;
 }
 
 /* ---- Share buttons (hero + footer): smaller + accent-green, matching the

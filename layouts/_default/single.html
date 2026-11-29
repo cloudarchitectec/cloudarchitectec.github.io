@@ -5,7 +5,7 @@
     {{- if not .Date.IsZero }}
     <p class="post-eyebrow">
       <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format (default ":date_long" site.Params.DateFormat) }}</time>
-      {{- with index (.GetTerms "categories") 0 }} · <a class="post-eyebrow-category" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}
+      {{- with index (.GetTerms "categories") 0 }}{{ if not (in (site.Data.categories.meta | default slice) .LinkTitle) }} · <a class="post-eyebrow-category" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}{{ end }}
     </p>
     {{- end }}
     <h1 class="post-title entry-hint-parent">
