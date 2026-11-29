@@ -13,7 +13,7 @@ cover:
     photo_url: "https://unsplash.com"
 images: ['images/medium-0*QlOjvTbX6Konfd3t.jpg']
 categories: ["澳洲職場"]
-tags: ["裁員"]
+tags: ["裁員", "微軟"]
 episodeseries: ["倖存者日記"]
 ---
 

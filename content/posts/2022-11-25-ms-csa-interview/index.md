@@ -13,7 +13,7 @@ cover:
     photo_url: "https://unsplash.com/photos/a-man-and-a-woman-shaking-hands-in-front-of-a-laptop-qFSQFSmfZkA"
 images: ["images/qFSQFSmfZkA-unsplash.jpg"]
 categories: ["澳洲職場"]
-tags: ["英文面試"]
+tags: ["英文面試", "微軟", "雲端架構師", "Solution Architect", "AWS"]
 
 ---
 

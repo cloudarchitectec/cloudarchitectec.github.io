@@ -12,7 +12,7 @@ cover:
     photo_url: "https://unsplash.com"
 images: ['images/medium-0*UBDJ0UzDuIfVDgwG.jpg', 'images/medium-1*7YCIVXTf2qOdTWXg6ANxFA.png', 'images/medium-1*hxXeBPONyQDXJ3ZZlSRdzQ.png', 'images/medium-1*TC-OX06deeWGxNnbwZLpEQ.png', 'images/medium-1*AAEYAGknPRY4VVdN1kV0Jg.png', 'images/medium-1*6KGdpzZwegqjjnCelIeHlg.png']
 categories: ["澳洲職場"]
-tags: ["轉職工程師", "英文面試"]
+tags: ["轉職工程師", "英文面試", "科技業"]
 episodeseries: ["澳洲求職必勝法則"]
 ---
 

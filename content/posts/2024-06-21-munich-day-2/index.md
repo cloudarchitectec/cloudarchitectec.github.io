@@ -11,7 +11,7 @@ cover:
   caption: "從新天鵝堡遠眺舊天鵝堡"
 images: ['images/overlook.jpg', 'images/medium-1*_Nf9bG9WsRZnmWhx5x0-Ng.jpg', 'images/medium-1*c-JLOZwfQOcAgIM_V1Silw.jpg', 'images/medium-1*SZwEaOh11Ke3Kib768magA.jpg', 'images/medium-1*BhJj-sE7lXIPl3aNgtjz8g.jpg', 'images/medium-1*DUCT3ogbvLT56TuYUlNnFw.jpg', 'images/medium-1*WB02YiElLutRyeP8coe6TA.jpg', 'images/medium-1*7OqqYQ30RTxqiGCYlZw4yw.jpg', 'images/medium-1*JEigA0W7iUQ5sI0mJ2XZXg.jpg', 'images/medium-0*uDgkbRN29kumZlPU.png']
 categories: ["旅行紀錄"]
-tags: ["旅遊", "德國"]
+tags: ["旅遊", "德國", "獨旅", "歐洲"]
 episodeseries: ["一個女生的歐洲獨旅"]
 ---
 
@@ -23,7 +23,7 @@ episodeseries: ["一個女生的歐洲獨旅"]
 
 ### 跟團心得
 
-導覽小姐一路上講解超級認真，幾乎從頭到尾沒停過，還會順道分享一些德國小知識（例如大家都說德國的高速公路沒有速限，但事實上只有約 70% 高速公路沒有速限)。我覺得她真的是很敬業！但服務態度我覺得 80 分吧，有時候還滿樂於回答的，但有時候態度也不是太好lol)
+導覽小姐一路上講解超級認真，幾乎從頭到尾沒停過，還會順道分享一些德國小知識（例如大家都說德國的高速公路沒有速限，但事實上只有約 70% 高速公路沒有速限)。我覺得她真的是很敬業！但服務態度我覺得 80 分吧，有時候還滿樂於回答的，但有時候態度也不是太好lol
 
 強烈建議大家參加的時候一定要把厚重的衣服都帶上（反正都坐遊覽車了，東西放車上就好，也不會很重)。因為我們到林德霍夫宮之後就開始超爆冷的，已經可以看到山頂上的積雪了。然後零食也是盡量帶好帶滿，整路上食物準備最充足就是我XDD
 

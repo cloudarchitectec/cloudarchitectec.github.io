@@ -8,7 +8,7 @@ cover:
   alt: "Microsoft AZ-104 Azure Administrator Associate 證照徽章"
 images: ["images/medium-1*wsOHIUJhyLsNwTMM3VnvsA.png", "images/medium-1*A2uKRZuW4PDBBubQs5kTtQ.png"]
 categories: ["澳洲職場"]
-tags: ["雲端證照", "Azure"]
+tags: ["雲端證照", "Azure", "微軟"]
 
 ---
 

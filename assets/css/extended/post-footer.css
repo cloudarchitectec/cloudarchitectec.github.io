@@ -29,3 +29,13 @@
 .post-nudge a:hover {
   text-decoration: underline;
 }
+
+.post-single .post-tags .post-tags-category {
+  flex-basis: 100%;
+}
+
+.post-single .post-tags .post-tags-category a {
+  display: inline-block;
+  border-color: var(--accent);
+  color: var(--accent);
+}

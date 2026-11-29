@@ -31,7 +31,7 @@ images:
   - "images/cafe-3.JPG"
   - "images/hotdog.JPG"
 categories: ["旅行紀錄"]
-tags: ["烏茲別克", "中亞", "旅遊", "希瓦"]
+tags: ["烏茲別克", "中亞", "旅遊"]
 episodeseries: ["勇闖烏茲別克"]
 ---
 

@@ -12,7 +12,7 @@ cover:
     photo_url: "https://unsplash.com"
 images: ['images/medium-0*tVR4-5Kf3RLO75-J.jpg']
 categories: ["澳洲職場"]
-tags: ["英文面試", "微軟"]
+tags: ["英文面試", "微軟", "澳洲面試心得"]
 
 ---
 

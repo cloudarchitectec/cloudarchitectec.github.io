@@ -12,6 +12,7 @@ cover:
     photo_url: "https://unsplash.com"
 images: ['images/medium-0*mIiAi16mYu9BVV99.jpg']
 categories: ["澳洲生活"]
+tags: ["年度回顧"]
 ---
 
 不知不覺 2023 年也過一半了，我覺得必須要來好好審視一下今年的目標。翻了下我過去的文章 [2022 年回顧](/posts/2022-12-31-2022-life/)，發現我在 2022 年底時對自己期許如下:

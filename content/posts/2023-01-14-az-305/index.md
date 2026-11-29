@@ -10,7 +10,7 @@ cover:
   caption: "Microsoft Certified Azure Solution Architect Expert"
 images: ['images/medium-1*KvQiCG--vyYalkrYgxe2Gg.png']
 categories: ["澳洲職場"]
-tags: ["雲端證照"]
+tags: ["雲端證照", "Azure", "微軟"]
 
 ---
 

@@ -13,7 +13,7 @@ cover:
     photo_url: "https://unsplash.com"
 images: ['images/medium-0*L92NknyMUKwSh39M.jpg']
 categories: ["澳洲職場"]
-tags: ["雲端證照"]
+tags: ["雲端證照", "Azure", "微軟"]
 
 ---
 

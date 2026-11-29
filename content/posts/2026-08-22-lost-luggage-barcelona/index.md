@@ -12,7 +12,7 @@ cover:
     photo_url: "https://unsplash.com/photos/a-very-tall-building-with-statues-on-its-sides-uoBCga1fNwU"
 images: ["images/uoBCga1fNwU-unsplash.jpg"]
 categories: ["旅行紀錄"]
-tags: ["旅遊", "西班牙"]
+tags: ["旅遊", "西班牙", "獨旅", "歐洲"]
 ---
 
 這幾天收到讀者來信，說想看西班牙行李遺失的故事，還分享了他自己的旅行經驗（也是相當精彩😆）。
