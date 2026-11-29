@@ -1,7 +1,7 @@
 ---
 
 title: "[一個女生的歐洲獨旅]： 2024.05.06 瑞士茵特拉肯 (Interlaken) Day 2: 少女峰 (Jungfraujoch) 我來了"
-description: "瑞士茵特拉肯第二天，明知山上的即時影像一片白茫茫，我還是買票上了少女峰！分享歐洲火車通行證折扣的小陷阱，還有山上那杯可以把馬克杯帶走的 Top of Europe coffee。"
+description: "瑞士茵特拉肯第二天，明知山上的即時影像一片白茫茫，我還是買票上了少女峰！山上那杯咖啡，喝完居然可以把馬克杯帶走。"
 seoTitle: "一個女生的歐洲獨旅：茵特拉肯 Day 2 — 少女峰 (Jungfraujoch) 我來了"
 date: 2024-07-13
 slug: "2024-07-13-interlaken-day-2"

@@ -1,6 +1,7 @@
 ---
 
 title: "[太平洋小島上的大冒險]：2025.04.27 Vanuatu Day 9 挑戰完成！一個女生成功闖蕩萬那杜！"
+description: "萬那杜獨旅最後一天，在 Port Vila 市區閒晃，跑去按摩店吹冷氣，沒想到是真的泰式按摩，整個人被折來折去XD"
 date: 2025-04-27
 slug: "2025-04-27-vanuatu-day-9"
 cover:

@@ -1,7 +1,7 @@
 ---
 
 title: "[Carnival Splendor 澳洲南太平洋郵輪] 2023.05.19 — Day 5 Lifou (New Caledonia)"
-description: "Carnival Splendor 郵輪來到新喀里多尼亞的 Lifou 小島，上岸才訂的游泳行程比船上便宜好多，海水超清澈！晚上的白色之夜，則是戴著耳機各跳各的無聲派對。"
+description: "Carnival Splendor 郵輪來到新喀里多尼亞的 Lifou 小島，沙子細、海水超清澈！晚上的白色之夜，則是戴著耳機各跳各的無聲派對。"
 seoTitle: "Carnival Splendor 南太平洋郵輪 Day 5：Lifou (New Caledonia)"
 date: 2023-06-02
 slug: "2023-06-02-carnival-splendor-day-5"

@@ -1,7 +1,7 @@
 ---
 
 title: "[Carnival Splendor 澳洲南太平洋郵輪] 2023.05.15 — Day 1 雪梨登船"
-description: "Carnival Splendor 南太平洋郵輪第一天，從雪梨 Circular Quay 登船，陽台房出發前剛好正對雪梨歌劇院！晚餐的桌號居然是我的生日，好巧！"
+description: "Carnival Splendor 南太平洋郵輪第一天，從雪梨環形碼頭登船，陽台房出發前剛好正對雪梨歌劇院！晚餐的桌號居然是我的生日，好巧！"
 date: 2023-05-15
 slug: "2023-05-15-carnival-splendor-day-1"
 cover:

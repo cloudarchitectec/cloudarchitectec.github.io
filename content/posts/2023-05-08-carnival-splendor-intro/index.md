@@ -1,7 +1,7 @@
 ---
 
 title: "[Carnival Splendor 澳洲南太平洋郵輪] — 事前準備及須知 (2023.05出發)"
-description: "人生第一次的郵輪體驗：Carnival Splendor 南太平洋航線！出發前的須知：Covid 快篩、為什麼一定要買郵輪專用保險、哪些飲料能帶上船，還有下船日的機票怎麼訂。"
+description: "人生第一次的郵輪體驗：Carnival Splendor 南太平洋航線！出發前整理了須知，從 Covid 快篩、郵輪專用保險，到哪些飲料能帶上船。"
 date: 2023-05-08
 slug: "2023-05-08-carnival-splendor-intro"
 cover:

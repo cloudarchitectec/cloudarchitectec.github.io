@@ -1,7 +1,7 @@
 ---
 
 title: "[Carnival Splendor 澳洲南太平洋郵輪] 2023.05.23 — Day 9 Sea Day 4"
-description: "Carnival Splendor 郵輪最後一個海上日，聽郵輪活動總監分享趣聞，像是有人吵架把整箱行李丟下海！還第一次玩賓果，看了我目前在船上看過最精彩的 Epic Rock show。"
+description: "Carnival Splendor 郵輪最後一個海上日，聽郵輪活動總監分享各種郵輪趣聞，還第一次玩賓果！晚上的 Epic Rock 秀，是我在船上看過最精彩的一場。"
 date: 2023-06-02
 slug: "2023-06-02-carnival-splendor-day-9"
 cover:
