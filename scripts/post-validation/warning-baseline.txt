@@ -234,7 +234,7 @@
 2024-08-04-lucern: inline image will be upscaled: medium-1*RlIQZVBBsnETpGDGj-Wrdg.jpg — 600x450 renders at ~680px wide (use a larger source)
 2024-08-04-lucern: inline image will be upscaled: medium-1*b7T8OsNdUOlRf5afm-tB2Q.jpg — 600x450 renders at ~680px wide (use a larger source)
 2024-08-04-lucern: inline image will be upscaled: medium-1*zwthaA0BqT7d5dRO5xRblQ.jpg — 600x450 renders at ~680px wide (use a larger source)
-2024-08-10-2025-europe-summary: cover may look soft on desktop: medium-1*pMJSHzZJX9thwjQS9n7lkQ.jpg — 768x1024 (recommended long edge >= 1200px)
+2024-08-10-europe-summary: cover may look soft on desktop: medium-1*pMJSHzZJX9thwjQS9n7lkQ.jpg — 768x1024 (recommended long edge >= 1200px)
 2024-08-31-nz-day1: cover may look soft on desktop: medium-1*jH3W92ZL5t2FLLuvs2h8fQ.jpg — 768x1024 (recommended long edge >= 1200px)
 2024-08-31-nz-day1: inline image will be upscaled: medium-1*1Mthr8xBlu5XuQCQShzFDQ.jpg — 600x450 renders at ~680px wide (use a larger source)
 2024-08-31-nz-day1: inline image will be upscaled: medium-1*7NuAgSznwjBass-sBz8XIg.jpg — 600x450 renders at ~680px wide (use a larger source)

@@ -1,7 +1,7 @@
 ---
 
 title: "[Carnival Splendor 澳洲南太平洋郵輪] 2023.05.22 — Day 8 Sea Day 3"
-description: "Carnival Splendor 郵輪第八天的海上日：參加折毛巾教學、在甲板藍色圓球休息區看書、觀賞冰雕秀，晚上再逛 Piano Bar、Alchemy Bar 與郵輪夜店。"
+description: "Carnival Splendor 郵輪第三個海上日，跟著工作人員學折小狗、大象和恐龍毛巾，還看了一場冰雕秀，雕到最後才發現不是烏龜是海豚XD 晚上 Alchemy Bar 的調酒總算好喝了！"
 date: 2023-06-02
 slug: "2023-06-02-carnival-splendor-day-8"
 cover:
@@ -16,12 +16,6 @@ categories: ["旅行紀錄"]
 tags: ["旅遊", "郵輪"]
 episodeseries: ["Carnival Splendor 郵輪"]
 ---
-
----
-
-### [Carnival Splendor 澳洲南太平洋郵輪] 2023.05.22 — Day 8 Sea Day 3
-
-
 
 
 今天我們完全大睡特睡到 10 點。稍微整理了一下，我出門去參加 10:30 的折毛巾教學。

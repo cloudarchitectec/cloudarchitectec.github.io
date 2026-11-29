@@ -1,6 +1,6 @@
 ---
 title: "澳洲布里斯本：開車可抵達的可愛小島 Bribie Island 一日遊"
-description: "布里斯本近郊、開車就能抵達的小島 Bribie Island 一日遊，距離市區約 85 公里。分享陪 Learner Driver 朋友上高速公路的經驗，以及島上的 Gather & Feast 咖啡店。"
+description: "布里斯本近郊、開車過跨海大橋就能抵達的 Bribie Island，是我覺得布里斯本遠北區最值得一訪的景點！陪 L 牌朋友第一次上高速公路，還找到島上唯一一家開在旋轉壽司店裡的珍奶店。"
 date: 2023-09-15
 slug: "2023-09-15-bribie-island"
 cover:

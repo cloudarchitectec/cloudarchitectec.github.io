@@ -1,7 +1,7 @@
 ---
 
 title: "[Carnival Splendor 澳洲南太平洋郵輪] 2023.05.18 — Day 4 Noumea (New Caledonia)"
-description: "Carnival Splendor 郵輪第四天停靠新喀里多尼亞 Noumea。下船後自己訂 hop on hop off 巴士比船上便宜許多，逛市區、吃午餐，也聊聊行程過半的感想與 deck party。"
+description: "Carnival Splendor 郵輪停靠第一個小島：新喀里多尼亞的 Noumea。下船後才訂的觀光巴士比船上便宜一大截！還有一個讓我百思不得其解的發現：這裡的馬桶都沒有蓋子。"
 seoTitle: "Carnival Splendor 南太平洋郵輪 Day 4：Noumea (New Caledonia)"
 date: 2023-06-02
 slug: "2023-06-02-carnival-splendor-day-4"
@@ -14,13 +14,6 @@ categories: ["旅行紀錄"]
 tags: ["旅遊", "新喀里多尼亞", "郵輪"]
 episodeseries: ["Carnival Splendor 郵輪"]
 ---
-
----
-
-### [Carnival Splendor 澳洲南太平洋郵輪] 2023.05.18 — Day 4 Noumea (New Caledonia)
-
-
-
 
 
 ### 第一個小島

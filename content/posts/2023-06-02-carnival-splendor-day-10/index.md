@@ -1,7 +1,7 @@
 ---
 
 title: "[Carnival Splendor 澳洲南太平洋郵輪] 2023.05.24 — 返回雪梨 & 心得總結"
-description: "Carnival Splendor 郵輪遊記最終章：返回雪梨，總結九天南太平洋郵輪的總花費、船上活動個人排名、必帶與不必帶的物品清單，以及整趟旅程心得。"
+description: "Carnival Splendor 九天南太平洋郵輪心得總結：算一算總花費、幫船上活動排名，再列出必帶的涉水鞋、暈船藥和泡麵。人生第一次搭郵輪，為什麼我覺得很可能也是最後一次？"
 date: 2023-06-02
 slug: "2023-06-02-carnival-splendor-day-10"
 cover:
@@ -13,13 +13,6 @@ categories: ["旅行紀錄"]
 tags: ["旅遊", "新喀里多尼亞"]
 episodeseries: ["Carnival Splendor 郵輪"]
 ---
-
-
-
-### [Carnival Splendor 澳洲南太平洋郵輪] 2023.05.24 — 返回雪梨 & 心得總結
-
-
-
 
 
 郵輪遊記最終章~ 感謝讀者 [再思](https://medium.com/u/e54a0db63c4c) 的留言鼓勵，不然這篇可能會就此消失在我的待寫清單之中XDD
