@@ -50,10 +50,10 @@ scripts/py tools/blog-publisher/pre-publish-post.py your-post.md \
 The draft may start with YAML front matter. Supported fields are `title`,
 `description`, `slug`, `categories`, `tags`, and `episodeseries`; the body
 remains regular Markdown. `description` is required for posts dated
-2026-11-28 or later: write it as a short teaser (about 60–100 Chinese
-characters, hard maximum 120) that leads with the search keywords and gives
-readers a reason to click, rather than a recap of everything in the post. The CLI
-stops before creating the post folder if it is missing or too long.
+2026-11-28 or later: keep it to one point about what the reader will get,
+lead with the search keywords, and stay within the hard maximum of 120
+characters. The CLI stops before creating the post folder if it is missing or
+too long.
 
 Tags follow `data/tags.yaml`: the CLI replaces retired synonyms with the
 approved tag and warns about any tag not yet in the registry, listing similar
