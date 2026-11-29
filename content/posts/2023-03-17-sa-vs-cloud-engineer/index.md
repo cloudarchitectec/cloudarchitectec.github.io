@@ -1,5 +1,6 @@
 ---
 title: "那些沒人告訴你的雲端職位真相：Solution Architect 與 Cloud Engineer 職場日常大揭密！"
+description: "Solution Architect、Cloud Engineer 和軟體工程師的日常到底差在哪？我用自己的經驗，做了一張三個職位的比較表。"
 date: 2023-03-17
 slug: "2023-03-17-sa-vs-cloud-engineer"
 cover:

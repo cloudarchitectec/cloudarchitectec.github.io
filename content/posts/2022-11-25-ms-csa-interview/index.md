@@ -1,6 +1,6 @@
 ---
 title: "微軟雲端架構師 Microsoft Azure Cloud Solution Architect 面試心得 (同場加映 AWS 面試心得)"
-description: "微軟 Azure 雲端架構師面試心得：從 phone screen、Hiring Manager、技術面試到 panel interview 的完整流程，同場加映 AWS 畢業生計畫面試經驗。"
+description: "我是怎麼拿到微軟雲端架構師 offer 的？分享三關面試的完整流程，每一關都像在跟前輩聊天。同場加映 AWS 一天五關的面試經驗。"
 seoTitle: "微軟 Azure Cloud Solution Architect 面試心得（同場加映 AWS 面試）"
 date: 2022-11-25
 slug: "2022-11-25-ms-csa-interview"

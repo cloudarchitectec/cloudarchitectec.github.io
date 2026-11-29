@@ -114,9 +114,9 @@
 | 2023-06-17 | 澳洲面試心得：跨國能源公司 DevOps 工程師 I：技術面試 | 澳洲職場 · 系列:DevOps 面試紀錄 | DevOps 工程師, 澳洲面試心得 | 直接先講結論！ | content/posts/2023-06-17-devops-interview-1 |
 | 2023-06-17 | 澳洲面試心得：跨國能源公司 DevOps 工程師 II：行為面試 | 澳洲職場 · 系列:DevOps 面試紀錄 | DevOps 工程師, 澳洲面試心得 | 澳洲跨國能源公司 DevOps 工程師第二輪面試心得：與 GM of Engineering & Architecture 和 Head of Portfolio 的傳統行為面試，包含意料之外的面試題與我的反問。 | content/posts/2023-06-17-devops-interview-2 |
 | 2023-06-17 | 澳洲面試心得：跨國能源公司 DevOps 工程師 III：不好意思，我想要再加試一場！ | 澳洲職場 · 系列:DevOps 面試紀錄 | DevOps 工程師, 澳洲面試心得 | 今天要來跟大家分享到底在第二次面試後發生什麼事，身邊的朋友聽完都覺得「EC 真的是太狂了XDD」。 | content/posts/2023-06-17-devops-interview-3 |
-| 2023-06-15 | 轉職可以一轉再轉嗎？薪水是轉職最重要的考量？ | 澳洲職場 | 轉職工程師, 薪資, 職涯 | 從英文系轉職 IT 後，我又想再轉一次。比較留在微軟與能源公司 DevOps 工程師 offer，探討薪資與職涯發展哪個更重要，以及轉職能否一轉再轉。 | content/posts/2023-06-15-career-transition-again |
-| 2023-06-09 | 澳洲面試心得：全澳最大旅行社公司 Flight Centre - DevOps Security Engineer | 澳洲職場 | DevOps 工程師, 澳洲面試心得 | 光說不練非君子XD | content/posts/2023-06-09-flight-centre-interview |
-| 2023-06-03 | 微軟員工績效評估 (Microsoft Employee Performance Review) | 澳洲職場 | 微軟 | 微軟如何做員工績效評估？介紹內部工具 Connect 的時程、需要填寫的內容與經理評論流程，並分享我自己寫 Connect 的經驗。 | content/posts/2023-06-03-ms-performance-review |
+| 2023-06-15 | 轉職可以一轉再轉嗎？薪水是轉職最重要的考量？ | 澳洲職場 | 轉職工程師, 薪資, 職涯 | 從英文系轉職 IT 後，我又想再轉一次！一邊是留在高薪的微軟，一邊是能源公司的 DevOps 工程師 offer，薪水真的是轉職最重要的考量嗎？ | content/posts/2023-06-15-career-transition-again |
+| 2023-06-09 | 澳洲面試心得：全澳最大旅行社公司 Flight Centre - DevOps Security Engineer | 澳洲職場 | DevOps 工程師, 澳洲面試心得 | 想從微軟雲端架構師轉職 DevOps 工程師的我，拿到澳洲最大旅行社 Flight Centre 的面試！分享我的履歷、技能自評，以及這次面試讓我學到的事。 | content/posts/2023-06-09-flight-centre-interview |
+| 2023-06-03 | 微軟員工績效評估 (Microsoft Employee Performance Review) | 澳洲職場 | 微軟 | 微軟員工的績效評估是怎麼進行的？介紹內部工具 Connect 要寫哪些內容，也分享我第一次寫 Connect 的經驗，最後還發現了一件讓我笑出來的事XD | content/posts/2023-06-03-ms-performance-review |
 | 2023-06-02 | [Carnival Splendor 澳洲南太平洋郵輪] 2023.05.24 — 返回雪梨 & 心得總結 | 旅行紀錄 · 系列:Carnival Splendor 郵輪 | 旅遊, 新喀里多尼亞 | Carnival Splendor 九天南太平洋郵輪心得總結，幫船上活動排名，也列出必帶物品清單。人生第一次搭郵輪，為什麼我覺得很可能也是最後一次？ | content/posts/2023-06-02-carnival-splendor-day-10 |
 | 2023-06-02 | [Carnival Splendor 澳洲南太平洋郵輪] 2023.05.18 — Day 4 Noumea (New Caledonia) | 旅行紀錄 · 系列:Carnival Splendor 郵輪 | 旅遊, 新喀里多尼亞, 郵輪 | Carnival Splendor 郵輪停靠第一個小島：新喀里多尼亞的 Noumea。下船後才訂的觀光巴士比船上便宜一大截，還發現這裡的馬桶居然都沒有蓋子！ | content/posts/2023-06-02-carnival-splendor-day-4 |
 | 2023-06-02 | [Carnival Splendor 澳洲南太平洋郵輪] 2023.05.19 — Day 5 Lifou (New Caledonia) | 旅行紀錄 · 系列:Carnival Splendor 郵輪 | 旅遊, 新喀里多尼亞, 郵輪 | Carnival Splendor 郵輪來到新喀里多尼亞的 Lifou 小島，沙子細、海水超清澈！晚上的白色之夜，則是戴著耳機各跳各的無聲派對。 | content/posts/2023-06-02-carnival-splendor-day-5 |
@@ -127,33 +127,33 @@
 | 2023-05-30 | [Carnival Splendor 澳洲南太平洋郵輪] 2023.05.17 — Day 3 Sea Day 2 | 旅行紀錄 · 系列:Carnival Splendor 郵輪 | 旅遊, 郵輪 | Carnival Splendor 郵輪第二個海上日，跟著船上主廚手做義大利麵餃，做完還能當場吃到！晚上迎來第一個正裝之夜，連服務生都站上桌子跳舞。 | content/posts/2023-05-30-carnival-splendor-day-3 |
 | 2023-05-28 | [Carnival Splendor 澳洲南太平洋郵輪] 2023.05.16 — Day 2 Sea Day 1 | 旅行紀錄 · 系列:Carnival Splendor 郵輪 | 旅遊, 郵輪 | Carnival Splendor 郵輪第一個海上日，參加迪斯科舞蹈課、在海景健身房跑步。才第二天就開始覺得有點無聊，郵輪到底適合什麼樣的人？ | content/posts/2023-05-28-carnival-splendor-day-2 |
 | 2023-05-15 | [Carnival Splendor 澳洲南太平洋郵輪] 2023.05.15 — Day 1 雪梨登船 | 旅行紀錄 · 系列:Carnival Splendor 郵輪 | 旅遊, 萬那杜, 新喀里多尼亞, 郵輪 | Carnival Splendor 南太平洋郵輪第一天，從雪梨環形碼頭登船，陽台房出發前剛好正對雪梨歌劇院！晚餐的桌號居然是我的生日，好巧！ | content/posts/2023-05-15-carnival-splendor-day-1 |
-| 2023-05-11 | 澳洲求職必勝法則：Phone Screening 電話初篩策略應答分析與實戰分享 | 澳洲職場 · 系列:澳洲求職必勝法則 | 英文面試 | 澳洲求職的電話初篩（phone screening）是什麼？說明它與 phone interview 的差別、澳洲求職流程，以及實際被問到的 phone screening 問題與應答策略。 | content/posts/2023-05-11-phone-screening |
+| 2023-05-11 | 澳洲求職必勝法則：Phone Screening 電話初篩策略應答分析與實戰分享 | 澳洲職場 · 系列:澳洲求職必勝法則 | 英文面試 | 澳洲求職的電話初篩是什麼？跟電話面試有什麼不同？分享我實際被人資問到的題目，像是被問現在的薪水時，我會怎麼回答。 | content/posts/2023-05-11-phone-screening |
 | 2023-05-08 | [Carnival Splendor 澳洲南太平洋郵輪] — 事前準備及須知 (2023.05出發) | 旅行紀錄 · 系列:Carnival Splendor 郵輪 | 旅遊, 郵輪 | 人生第一次的郵輪體驗：Carnival Splendor 南太平洋航線！出發前整理了須知，從 Covid 快篩、郵輪專用保險，到哪些飲料能帶上船。 | content/posts/2023-05-08-carnival-splendor-intro |
 | 2023-05-07 | 2023 年中澳洲生活回顧 | 澳洲生活 |  | 2023 年過了一半，回頭檢視去年底許下的 rest and vest 目標：在新工作站穩腳跟、開車探索布里斯本，也聊聊 FAANG 科技業的 rest and vest 文化。 | content/posts/2023-05-07-2023-life |
-| 2023-04-15 | 澳洲求職必勝法則：英文面試結尾別說沒問題！這樣反問面試官才加分 | 澳洲職場 · 系列:澳洲求職必勝法則 | 英文面試 | 之前在 澳洲求職必勝法則：前微軟雲端架構師的英文面試攻略(/posts/2023-01-21-eng-interview… | content/posts/2023-04-15-interview-ending-questions |
-| 2023-04-06 | 倖存者日記：2023 Q2 澳洲微軟裁員後續，裁員風暴仍在持續 | 澳洲職場 · 系列:倖存者日記 | 裁員 | 倖存者日記續集：2023 年澳洲微軟裁員風暴仍在持續。記錄又一位同事被裁、經理突然消失的經過、ANZ 組織更新，以及迎來新經理後的心情。 | content/posts/2023-04-06-2023-layoff |
-| 2023-04-01 | 如何評估現職是否適合你 — 工作小任務(work tasks) 評分表 | 澳洲職場 | 職涯 | 想換工作卻不確定現職適不適合你？介紹工作小任務（work tasks）評分表：記錄每天的工作任務並逐項評分，並以 Solution Architect 為例實際分析。 | content/posts/2023-04-01-work-tasks |
-| 2023-03-24 | Amazon：你不知道的亞馬遜辦公室 — IT 設備販賣機 | 澳洲職場 | 科技業, AWS | 之前我在 AWS 工作的時候，最喜歡的就是拜訪各地的辦公室。澳洲來說，我去過坎培拉、雪梨、墨爾本、伯斯，海外的話則是去過… | content/posts/2023-03-24-it-vending-machine |
-| 2023-03-17 | 那些沒人告訴你的雲端職位真相：Solution Architect 與 Cloud Engineer 職場日常大揭密！ | 澳洲職場 | 雲端架構師 | 雖然標題只寫了 Solution Architect 與 Cloud Engineer，但我認為 Software En… | content/posts/2023-03-17-sa-vs-cloud-engineer |
-| 2023-03-03 | 澳洲亞馬遜 AWS Professional Services 員工的必經關卡 — Awesome Builder | 澳洲職場 | AWS, 雲端架構師 | Awesome Builder 是 AWS Professional Services 新進員工的必經關卡。介紹三個階段如何由考官扮演客戶，考驗簡報、釐清需求、提出架構圖與動手實作的能力。 | content/posts/2023-03-03-awesome-builder |
-| 2023-02-24 | 澳洲微軟新進員工第一週的心得+坎培拉微軟辦公室分享 | 澳洲職場 | 微軟 | 加入澳洲微軟第一週的心得，以及坎培拉微軟辦公室實地探訪：迷你辦公室、沒有零食的廚房、只有一個螢幕的座位，與 Amazon 辦公室的對比。 | content/posts/2023-02-24-ms-week1 |
+| 2023-04-15 | 澳洲求職必勝法則：英文面試結尾別說沒問題！這樣反問面試官才加分 | 澳洲職場 · 系列:澳洲求職必勝法則 | 英文面試 | 英文面試結尾被問「你有什麼問題嗎？」千萬別說沒有！分享我常用的五大類反問問題，中英對照，還附上每個問題背後想了解的資訊。 | content/posts/2023-04-15-interview-ending-questions |
+| 2023-04-06 | 倖存者日記：2023 Q2 澳洲微軟裁員後續，裁員風暴仍在持續 | 澳洲職場 · 系列:倖存者日記 | 裁員 | 2023 年澳洲微軟裁員風暴仍在持續，這次連我的經理都被裁了。記錄同事們一個個收到「Business Update」會議通知的經過，以及沒有經理的那兩週。 | content/posts/2023-04-06-2023-layoff |
+| 2023-04-01 | 如何評估現職是否適合你 — 工作小任務(work tasks) 評分表 | 澳洲職場 | 職涯 | 想換工作，卻不確定現職適不適合你？分享一個從 podcast 學到的工作小任務評分表，我也用它分析了 Solution Architect 這個職位，結果總分居然是 0 分XD | content/posts/2023-04-01-work-tasks |
+| 2023-03-24 | Amazon：你不知道的亞馬遜辦公室 — IT 設備販賣機 | 澳洲職場 | 科技業, AWS | 你知道 Amazon 辦公室有 IT 設備販賣機嗎？刷員工證就能免費拿充電頭和傳輸線！跟弟弟分享後，還上演了一場台灣思維與澳洲思維的衝擊對話XD | content/posts/2023-03-24-it-vending-machine |
+| 2023-03-17 | 那些沒人告訴你的雲端職位真相：Solution Architect 與 Cloud Engineer 職場日常大揭密！ | 澳洲職場 | 雲端架構師 | Solution Architect、Cloud Engineer 和軟體工程師的日常到底差在哪？我用自己的經驗，做了一張三個職位的比較表。 | content/posts/2023-03-17-sa-vs-cloud-engineer |
+| 2023-03-03 | 澳洲亞馬遜 AWS Professional Services 員工的必經關卡 — Awesome Builder | 澳洲職場 | AWS, 雲端架構師 | Awesome Builder 是 AWS Professional Services 新人的必經關卡，考官會假扮成客戶提問！分享三個階段分別要考什麼，以及我差點沒過的第二關。 | content/posts/2023-03-03-awesome-builder |
+| 2023-02-24 | 澳洲微軟新進員工第一週的心得+坎培拉微軟辦公室分享 | 澳洲職場 | 微軟 | 加入澳洲微軟第一週，我跑去坎培拉辦公室一探究竟，才發現 Amazon 的雙螢幕和大桌子有多奢侈，真是由奢入儉難XD 也分享和新同事一對一聊天時遇到的文化衝擊。 | content/posts/2023-02-24-ms-week1 |
 | 2023-02-17 | MBTI人格理論(16型職業性格評估) －INTJ-A 分享 | 澳洲生活 |  | 不知道大家聽過或做過「MBTI 人格理論 (16 型職業性格評估)」嗎? 感覺在兩三年前非常紅，我之前做了這個免費的線上… | content/posts/2023-02-17-mbti-intj |
-| 2023-02-11 | 倖存者日記：2023 Q1 科技大廠裁員潮 — 澳洲微軟員工觀察日記 | 澳洲職場 · 系列:倖存者日記 | 裁員 | 2023 年初 Google、微軟、Amazon 相繼宣布裁員。以澳洲微軟員工的角度，記錄公司內部的不安氣氛、身邊同事被裁的經過，以及對下一步的觀察。 | content/posts/2023-02-11-2023-q1-layoff |
-| 2023-02-04 | 雲端證照真的會帶領你走向夢想中的工作嗎? AWS 與 Azure 證照的解析 | 澳洲職場 | 雲端證照 | 大家好我是 EC，擁有 6 張 AWS 證照以及 5 張 Azure 證照，今天想要來分享我對兩種證照體系的比較，最後則… | content/posts/2023-02-04-cloud-certs |
-| 2023-01-28 | 澳洲 FAANG — 微軟員工福利大公開 | 澳洲職場 | 科技業 | 身為澳洲微軟員工有哪些福利？先比較 Google、AWS 與微軟的辦公室環境，再逐項介紹微軟在澳洲提供的員工福利。 | content/posts/2023-01-28-faang-benefits |
-| 2023-01-21 | 澳洲求職必勝法則：前微軟雲端架構師的英文面試攻略 | 澳洲職場 · 系列:澳洲求職必勝法則 | 英文面試 | 今天想要簡單分享一下，在澳洲超過十年的我，收到面試通知時，會如何準備英文職場面試。 | content/posts/2023-01-21-eng-interview |
-| 2023-01-14 | 微軟 Azure 雲端證照: AZ-305 Azure Solutions Architect Expert 證照考試心得 | 澳洲職場 | 雲端證照 | 通過 AZ-305 考試、取得 Azure Solutions Architect Expert 專家級證照的心得，包含考試中心與在家考試的選擇、考試當天的狀況，以及準備過程與反思。 | content/posts/2023-01-14-az-305 |
-| 2023-01-06 | 不是理工人也能寫程式：我從英文系轉職澳洲 Amazon 雲端架構師的 4 個關鍵思考 | 澳洲職場 | 轉職工程師 | 近幾年來，轉職 IT 工程師蔚為一股風潮，你也曾經考慮過這條路嗎? 你為什麼對於網頁工程或軟體工程感興趣呢? 是因為相關… | content/posts/2023-01-06-keys-to-transition |
+| 2023-02-11 | 倖存者日記：2023 Q1 科技大廠裁員潮 — 澳洲微軟員工觀察日記 | 澳洲職場 · 系列:倖存者日記 | 裁員 | 2023 年初科技大廠掀起裁員潮，身為澳洲微軟員工的我，親眼看到身邊同事被裁。記錄這段期間公司內部人心惶惶的氣氛，以及我的心情。 | content/posts/2023-02-11-2023-q1-layoff |
+| 2023-02-04 | 雲端證照真的會帶領你走向夢想中的工作嗎? AWS 與 Azure 證照的解析 | 澳洲職場 | 雲端證照 | 擁有 11 張 AWS 和 Azure 雲端證照的我，比較兩家證照的學習路線和考試方式。雲端證照真的能帶你走向夢想中的工作嗎？我的答案可能跟你想的不一樣。 | content/posts/2023-02-04-cloud-certs |
+| 2023-01-28 | 澳洲 FAANG — 微軟員工福利大公開 | 澳洲職場 | 科技業 | 身為澳洲微軟員工有哪些福利？從手機補助、運動健身補助到私人醫療保險補助，一次分享我在微軟享有的員工福利。 | content/posts/2023-01-28-faang-benefits |
+| 2023-01-21 | 澳洲求職必勝法則：前微軟雲端架構師的英文面試攻略 | 澳洲職場 · 系列:澳洲求職必勝法則 | 英文面試 | 在澳洲十多年的我，收到面試通知後會怎麼準備英文面試？從收集資訊到準備「三大問」，分享讓我從 Amazon 跳槽到微軟的面試策略。 | content/posts/2023-01-21-eng-interview |
+| 2023-01-14 | 微軟 Azure 雲端證照: AZ-305 Azure Solutions Architect Expert 證照考試心得 | 澳洲職場 | 雲端證照 | 微軟 Azure AZ-305 考試心得，我以剛好過關的分數拿到專家級證照！分享在家考試要注意的事，以及我推薦的免費練習題。 | content/posts/2023-01-14-az-305 |
+| 2023-01-06 | 不是理工人也能寫程式：我從英文系轉職澳洲 Amazon 雲端架構師的 4 個關鍵思考 | 澳洲職場 | 轉職工程師 | 不是理工人也能寫程式！我從英文系轉職澳洲 Amazon 雲端架構師，分享當年選擇 IT 的四個關鍵考量。原來 IT 不只是當工程師，職業光譜比我想像中廣很多。 | content/posts/2023-01-06-keys-to-transition |
 | 2022-12-31 | 2022 年澳洲生活回顧 | 澳洲生活 | 年度回顧 | 今天是 2022 年的最後一天，看到朋友的分享，覺得我應該也要來回顧一下我的 2022! | content/posts/2022-12-31-2022-life |
-| 2022-12-23 | 澳洲亞馬遜 AWS Professional Services Cloud Architect 工作內容分享 | 澳洲職場 | AWS | AWS Professional Services（ProServ）就是 AWS 的 IT 顧問團隊。分享我在澳洲 AWS ProServ 擔任 Cloud Architect 的工作內容、工作日常與所需技能。 | content/posts/2022-12-23-aws-ps-ca |
-| 2022-12-16 | 澳洲微軟菜鳥 Azure Cloud Solution Architect 的一天 | 澳洲職場 | 微軟 | Azure Cloud Solution Architect (CSA) 是我在微軟的工作職稱，這是我加入微軟的第八週。… | content/posts/2022-12-16-day-of-ms-csa |
-| 2022-12-10 | 轉職風險與規劃全解析：如何判斷你該換工作了？來自成功海外轉職者的建議 (台灣文組轉澳洲工程師) | 澳洲職場 | 轉職工程師 | 2019 年我下定決心要從文組轉職 IT！經過半年的 coding bootcamp、三個月的求職申請，我在 2020… | content/posts/2022-12-10-career-transition-analysis |
-| 2022-12-03 | 從 AWS (Amazon Web Services) 到微軟 Azure：為什麼我決定跳槽到另一朵雲？ | 澳洲職場 | AWS | 在 AWS 度過 760 個 Day 1 之後，我決定跳槽到微軟 Azure 擔任 Cloud Solution Architect。分享離開雲端龍頭、轉換到另一朵雲的理由與考量。 | content/posts/2022-12-03-aws-to-ms |
-| 2022-12-03 | 文組轉職澳洲 IT 工程師，我靠 Coding Bootcamp 進了 Amazon 當工程師！ | 澳洲職場 | 轉職工程師, 科技業 | 當年我在台灣讀的是英文系，畢業後的第一份工作是在翻譯公司當筆譯兼翻譯專案的專案經理 (Project Manager)，… | content/posts/2022-12-03-bootcamp-to-aws |
-| 2022-11-25 | 科技大廠 FAANG 的薪資結構解析: 澳洲亞馬遜新鮮人年薪價值 230 萬台幣!? | 澳洲職場 | 科技業, 薪資 | 解析科技大廠 FAANG 的薪資結構，以澳洲 Amazon/AWS 新鮮人為例，說明 base salary、superannuation、簽約金與 RSU 股票的組成，以及年薪換算約 230 萬台幣的由來。 | content/posts/2022-11-25-faang-salary |
-| 2022-11-25 | 微軟雲端架構師 Microsoft Azure Cloud Solution Architect 面試心得 (同場加映 AWS 面試心得) | 澳洲職場 | 英文面試 | 微軟 Azure 雲端架構師面試心得：從 phone screen、Hiring Manager、技術面試到 panel interview 的完整流程，同場加映 AWS 畢業生計畫面試經驗。 | content/posts/2022-11-25-ms-csa-interview |
-| 2022-11-19 | 微軟 Azure 雲端證照: AZ-104 Azure Administrator Associate 考試心得 | 澳洲職場 | 雲端證照, Azure | Azure AZ-104 Azure Administrator Associate 考試心得：為什麼我覺得它比 AWS Associate 證照更難、多變的題型與不能回頭檢查的題目，以及個人雲端證照分析。 | content/posts/2022-11-19-azure-az-104-exam |
-| 2022-11-19 | 微軟 Azure 雲端證照: AZ-104 Azure Administrator Associate 40 小時準備攻略 | 澳洲職場 | 雲端證照 | 我曾在 AWS 雲 (Amazon Web Services) 工作過兩年，但對 Azure 的實務經驗幾乎為零。今年三… | content/posts/2022-11-19-azure-az-104-study |
+| 2022-12-23 | 澳洲亞馬遜 AWS Professional Services Cloud Architect 工作內容分享 | 澳洲職場 | AWS | AWS Professional Services 其實就是 AWS 的 IT 顧問團隊。分享我在澳洲擔任 Cloud Architect 的工作日常，這個職位最看重的居然不是寫程式？ | content/posts/2022-12-23-aws-ps-ca |
+| 2022-12-16 | 澳洲微軟菜鳥 Azure Cloud Solution Architect 的一天 | 澳洲職場 | 微軟 | 加入微軟第八週，客戶丟來一個我從沒用過的 Azure 服務問題！分享菜鳥雲端架構師怎麼四處求救、拼湊出解法，還有一句超實用的英文救命句。 | content/posts/2022-12-16-day-of-ms-csa |
+| 2022-12-10 | 轉職風險與規劃全解析：如何判斷你該換工作了？來自成功海外轉職者的建議 (台灣文組轉澳洲工程師) | 澳洲職場 | 轉職工程師 | 想轉職，但不知道該不該換工作？從文組轉職澳洲工程師的我，分享判斷該不該轉職的內外部因素。也提醒大家小心倖存者偏差，轉職並不是每個人都會成功。 | content/posts/2022-12-10-career-transition-analysis |
+| 2022-12-03 | 從 AWS (Amazon Web Services) 到微軟 Azure：為什麼我決定跳槽到另一朵雲？ | 澳洲職場 | AWS | 在 AWS 度過 760 個 Day 1 之後，我決定跳槽到微軟 Azure！AWS 明明是雲端龍頭，為什麼我還是選擇了另一朵雲？ | content/posts/2022-12-03-aws-to-ms |
+| 2022-12-03 | 文組轉職澳洲 IT 工程師，我靠 Coding Bootcamp 進了 Amazon 當工程師！ | 澳洲職場 | 轉職工程師, 科技業 | 英文系畢業、31 歲才在澳洲決定轉職，我靠六個月的程式訓練營（coding bootcamp）進了 Amazon 當工程師！也分享我投了 200 份履歷的求職過程。 | content/posts/2022-12-03-bootcamp-to-aws |
+| 2022-11-25 | 科技大廠 FAANG 的薪資結構解析: 澳洲亞馬遜新鮮人年薪價值 230 萬台幣!? | 澳洲職場 | 科技業, 薪資 | 科技大廠 FAANG 的年薪是怎麼算的？以澳洲 Amazon 新鮮人為例，拆解底薪、澳洲養老金、簽約金和股票，看完就懂為什麼他們的薪水是一般人的兩倍。 | content/posts/2022-11-25-faang-salary |
+| 2022-11-25 | 微軟雲端架構師 Microsoft Azure Cloud Solution Architect 面試心得 (同場加映 AWS 面試心得) | 澳洲職場 | 英文面試 | 我是怎麼拿到微軟雲端架構師 offer 的？分享三關面試的完整流程，每一關都像在跟前輩聊天。同場加映 AWS 一天五關的面試經驗。 | content/posts/2022-11-25-ms-csa-interview |
+| 2022-11-19 | 微軟 Azure 雲端證照: AZ-104 Azure Administrator Associate 考試心得 | 澳洲職場 | 雲端證照, Azure | 微軟 Azure AZ-104 考試心得，考完我只覺得也太難了吧XD 分享我覺得它比 AWS Associate 證照更難的原因，以及我考過八張雲端證照的難易度排名。 | content/posts/2022-11-19-azure-az-104-exam |
+| 2022-11-19 | 微軟 Azure 雲端證照: AZ-104 Azure Administrator Associate 40 小時準備攻略 | 澳洲職場 | 雲端證照 | 我花三週、40 小時考過微軟 Azure AZ-104！分享我用過的學習資源和真心評價，其中一個免費的 YouTube 影片，我大力推薦。 | content/posts/2022-11-19-azure-az-104-study |
 | 2022-01-02 | 2021 年澳洲生活回顧 | 澳洲生活 | 年度回顧 | 3 月搬來坎培拉，4 月時參加了五公里的 Canberra 馬拉松節。 | content/posts/2022-01-02-2021-life |
 | 2021-07-24 | 2021 上半年坎培拉 AWS生活四個月分享 | 澳洲生活 | 年度回顧, 坎培拉, AWS | 結束 AWS Tech U 畢業生計畫後，搬到坎培拉加入 Federal Team 的四個月生活分享，包含第一次參與國防部 Kubernetes 實驗項目、提交 pull request 的心得。 | content/posts/2021-07-24-aws-cbr-life |
 | 2021-04-22 | 澳洲首次置業指南：2021 坎培拉購房流程經驗分享｜First Home Loan Deposit Scheme 實際應用 | 投資理財 | 澳洲首次置業指南, 澳洲房地產, 坎培拉 | 身為一位澳洲公民（citizen）、單身、無後援（也就是沒跟家裡拿過一毛錢），我在買房這件事上完全是從零開始摸索。身邊的… | content/posts/2021-04-22-2021-fhlds |

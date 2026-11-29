@@ -1,5 +1,6 @@
 ---
 title: "澳洲面試心得：全澳最大旅行社公司 Flight Centre - DevOps Security Engineer"
+description: "想從微軟雲端架構師轉職 DevOps 工程師的我，拿到澳洲最大旅行社 Flight Centre 的面試！分享我的履歷、技能自評，以及這次面試讓我學到的事。"
 date: 2023-06-09
 slug: "2023-06-09-flight-centre-interview"
 cover:
