@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 650" width="400" height="650" role="img" aria-label="座位表：之前的位子與昨天的位子" font-family='"PingFang TC","Noto Sans TC",sans-serif'>
+<title>座位表：之前的位子與昨天的位子</title>
+<rect width="400" height="650" fill="#ffffff"/>
+<line x1="16" y1="325" x2="384" y2="325" stroke="#d6d6d6" stroke-width="1"/>
+<text x="200" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">之前的位子</text>
+<rect x="140" y="40" width="120" height="30" rx="6" fill="#f2f2f2" stroke="#9a9a9a"/>
+<text x="200" y="60" text-anchor="middle" font-size="13" fill="#1a1a1a">老師（講台）</text>
+<text x="144.0" y="98" text-anchor="middle" font-size="12" fill="#6b6b6b">桌子一</text>
+<text x="310.0" y="98" text-anchor="middle" font-size="12" fill="#6b6b6b">桌子二</text>
+<text x="34" y="131" text-anchor="middle" font-size="12" fill="#6b6b6b">第一排</text>
+<rect x="66" y="108" width="156" height="36" rx="8" fill="#ffffff" stroke="#9a9a9a"/>
+<text x="144" y="131" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1a1a1a">天使小哥</text>
+<rect x="232" y="108" width="156" height="36" rx="8" fill="#ffffff" stroke="#9a9a9a"/>
+<line x1="310.0" y1="116" x2="310.0" y2="136" stroke="#d6d6d6" stroke-dasharray="3 3"/>
+<text x="273" y="131" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1a1a1a">傑拉</text>
+<text x="347" y="131" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1a1a1a">湯姆</text>
+<text x="34" y="181" text-anchor="middle" font-size="12" fill="#6b6b6b">第二排</text>
+<rect x="66" y="158" width="156" height="36" rx="8" fill="#ffffff" stroke="#9a9a9a"/>
+<text x="144" y="181" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1a1a1a">艾利略小哥</text>
+<rect x="232" y="158" width="156" height="36" rx="8" fill="#ffffff" stroke="#9a9a9a"/>
+<text x="310" y="181" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1a1a1a">里奇大哥</text>
+<text x="34" y="231" text-anchor="middle" font-size="12" fill="#6b6b6b">第三排</text>
+<rect x="66" y="208" width="156" height="36" rx="8" fill="#ffffff" stroke="#9a9a9a"/>
+<text x="144" y="231" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1a1a1a">馬克</text>
+<rect x="232" y="208" width="156" height="36" rx="8" fill="#ffffff" stroke="#9a9a9a"/>
+<line x1="310.0" y1="216" x2="310.0" y2="236" stroke="#d6d6d6" stroke-dasharray="3 3"/>
+<text x="273" y="231" text-anchor="middle" font-size="14" font-weight="700" fill="#1c6e63">我</text>
+<text x="347" y="231" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1a1a1a">普拉德大哥</text>
+<text x="34" y="281" text-anchor="middle" font-size="12" fill="#6b6b6b">第四排</text>
+<rect x="66" y="258" width="156" height="36" rx="8" fill="#ffffff" stroke="#9a9a9a"/>
+<text x="144" y="281" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1a1a1a">偉恩大哥</text>
+<rect x="232" y="258" width="156" height="36" rx="8" fill="#ffffff" stroke="#9a9a9a"/>
+<text x="310" y="281" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1a1a1a">艾力克斯小弟</text>
+<text x="200" y="356" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">昨天的位子</text>
+<rect x="140" y="370" width="120" height="30" rx="6" fill="#f2f2f2" stroke="#9a9a9a"/>
+<text x="200" y="390" text-anchor="middle" font-size="13" fill="#1a1a1a">老師（講台）</text>
+<text x="144.0" y="428" text-anchor="middle" font-size="12" fill="#6b6b6b">桌子一</text>
+<text x="310.0" y="428" text-anchor="middle" font-size="12" fill="#6b6b6b">桌子二</text>
+<text x="34" y="461" text-anchor="middle" font-size="12" fill="#6b6b6b">第一排</text>
+<rect x="66" y="438" width="156" height="36" rx="8" fill="#ffffff" stroke="#9a9a9a"/>
+<text x="144" y="461" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1a1a1a">天使小哥</text>
+<rect x="232" y="438" width="156" height="36" rx="8" fill="#ffffff" stroke="#9a9a9a"/>
+<line x1="310.0" y1="446" x2="310.0" y2="466" stroke="#d6d6d6" stroke-dasharray="3 3"/>
+<text x="273" y="461" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1a1a1a">傑拉</text>
+<text x="347" y="461" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1a1a1a">湯姆</text>
+<text x="34" y="511" text-anchor="middle" font-size="12" fill="#6b6b6b">第二排</text>
+<rect x="66" y="488" width="156" height="36" rx="8" fill="#ffffff" stroke="#9a9a9a"/>
+<text x="144" y="511" text-anchor="middle" font-size="14" font-weight="700" fill="#1c6e63">我</text>
+<rect x="232" y="488" width="156" height="36" rx="8" fill="#ffffff" stroke="#9a9a9a"/>
+<text x="310" y="511" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1a1a1a">里奇大哥</text>
+<text x="34" y="561" text-anchor="middle" font-size="12" fill="#6b6b6b">第三排</text>
+<rect x="66" y="538" width="156" height="36" rx="8" fill="#ffffff" stroke="#9a9a9a"/>
+<text x="144" y="561" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1a1a1a">馬克</text>
+<rect x="232" y="538" width="156" height="36" rx="8" fill="#ffffff" stroke="#9a9a9a"/>
+<line x1="310.0" y1="546" x2="310.0" y2="566" stroke="#d6d6d6" stroke-dasharray="3 3"/>
+<text x="273" y="561" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1a1a1a">艾利略小哥</text>
+<text x="347" y="561" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1a1a1a">普拉德大哥</text>
+<text x="34" y="611" text-anchor="middle" font-size="12" fill="#6b6b6b">第四排</text>
+<rect x="66" y="588" width="156" height="36" rx="8" fill="#ffffff" stroke="#9a9a9a"/>
+<text x="144" y="611" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1a1a1a">偉恩大哥</text>
+<rect x="232" y="588" width="156" height="36" rx="8" fill="#ffffff" stroke="#9a9a9a"/>
+<text x="310" y="611" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1a1a1a">艾力克斯小弟</text>
+</svg>

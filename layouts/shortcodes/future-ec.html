@@ -1,0 +1,6 @@
+<aside class="future-ec" role="note" aria-label="未來的 EC">
+  <p class="future-ec__label">未來的 EC</p>
+  <div class="future-ec__body">
+    {{ .Inner | .Page.RenderString (dict "display" "block") }}
+  </div>
+</aside>

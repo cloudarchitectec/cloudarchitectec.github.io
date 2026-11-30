@@ -4,7 +4,7 @@
 >
 > Purpose: locate a post by title / section / tags / summary from this one file instead of scanning `content/posts/`. Open the folder in the last column to read or edit the post.
 
-**177 published posts** (newest first).
+**173 published posts** (newest first).
 
 | Date | Title | Section | Tags | Summary | Folder |
 | --- | --- | --- | --- | --- | --- |
@@ -158,30 +158,26 @@
 | 2021-07-24 | 2021 上半年坎培拉 AWS生活四個月分享 | 澳洲生活 | 年度回顧, 坎培拉, AWS | 結束 AWS Tech U 畢業生計畫，搬到坎培拉，並加入政府客戶團隊的第四個月！ | content/posts/2021-07-24-aws-cbr-life |
 | 2021-04-22 | 澳洲首次置業指南：2021 坎培拉購房流程經驗分享｜First Home Loan Deposit Scheme 實際應用 | 投資理財 | 澳洲首次置業指南, 澳洲房地產, 坎培拉 | 2021 年在坎培拉買下人生第一間房：分享澳洲首次置業的完整購房流程。 | content/posts/2021-04-22-2021-fhlds |
 | 2021-01-02 | 2020 年澳洲生活回顧 | 澳洲生活 | 年度回顧 | 2020 年讀完程式訓練營，在疫情中找工作屢屢碰壁，沒想到隨手一投的 AWS 居然錄取了！ | content/posts/2021-01-02-2020-life |
-| 2019-10-17 | [轉職工程師日記]： 2019.10.17 漸入佳境 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 2019-10-15 & 16 | content/posts/2019-10-17-unexpected-win |
-| 2019-10-14 | [轉職工程師日記]： 2019.10.14 第二學期開學!!! | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 2019-10-14 | content/posts/2019-10-14-back-to-school-term-2 |
-| 2019-10-05 | [轉職工程師日記]： 2019.10.01 & 03 團體作業的真諦就是：緊抱大樹好乘涼啊 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 2019-10-01 | content/posts/2019-10-05-2nd-last-day |
-| 2019-10-05 | [轉職工程師日記]： 2019.10.05 結束第一學期! | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 2019-10-04 | content/posts/2019-10-05-here-comes-the-term-break |
-| 2019-10-02 | [轉職工程師日記]： 2019.10.02 不吐不快 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 2019-09-30 | content/posts/2019-10-02-let-it-out |
-| 2019-09-27 | [轉職工程師日記]： 2019.09.27 對課程感到失去信心 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 2019-09-27 | content/posts/2019-09-27-everythings-falling-apart |
-| 2019-09-26 | [轉職工程師日記]： 2019.09.25-26 公布第一次作業成績，然後我惹老師生氣了... | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 2019-09-25 戴爾小哥 | content/posts/2019-09-26-going-no-where |
-| 2019-09-24 | [轉職工程師日記]： 2019.09.23-24 個人網站成果發表 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 轉職工程師日記：交完個人網站作業後的成果發表週。同學見面都在問網站做得如何，還有解不出來的 morning challenge、17 頁 Ruby 複習卷與安裝新軟體的緊張。 | content/posts/2019-09-24-2nd-presentation-at-acs |
-| 2019-09-20 | [轉職工程師日記]： 2019.09.19-20 第二個作業：個人網站完成 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 2019-09-19 | content/posts/2019-09-20-my-portfolio-website |
-| 2019-09-16 | [轉職工程師日記]： 2019.09.16-17 心態轉換成功 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 2019-09-16 | content/posts/2019-09-16-catch-up-with-teacher |
-| 2019-09-13 | [轉職工程師日記]： 2019.09.13 居然已經一個月了！ | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 2019-09-12 | content/posts/2019-09-13-one-month |
-| 2019-09-11 | [轉職工程師日記]： 2019.09.11 一週內的第二次 Meetup | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 2019-09-11 | content/posts/2019-09-11-second-meetup |
-| 2019-09-10 | [轉職工程師日記]： 2019.09.09-10 終於迎來了短暫放鬆 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 2019-09-09 | content/posts/2019-09-10-chill |
-| 2019-09-06 | [轉職工程師日記]： 2019.09.06 差點沒通過壓力測試 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 2019-09-05 & 2019-09-06 | content/posts/2019-09-06-pressure-cooker-test |
-| 2019-09-04 | [轉職工程師日記]： 2019.09.04 開始個人作業 I | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 天啊~ 我真心是太忙太忙了! 連寫日記紓壓的時間都沒有，只好速速寫幾件趣事。 | content/posts/2019-09-04-first-personal-project |
-| 2019-09-01 | [轉職工程師日記]： 2019.09.01 無處可逃 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 最近兩天上的課程都偏軟實力，而不是寫程式的硬實力，上週五我們學了怎麼用 git 和 GitHub，今天我們學了專案管理。 | content/posts/2019-09-01-there-is-no-way-to-escape |
-| 2019-08-30 | [轉職工程師日記]： 2019.08.30 下課後跟同學們一起喝一杯～ | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 轉職工程師日記：bootcamp 第二週週五，參加老師的課後複習班，發現基本功沒打好就寫不出練習題，見證同學 30 秒解題，下課後再和同學們一起喝一杯。 | content/posts/2019-08-30-after-class-drinks |
-| 2019-08-29 | [轉職工程師日記]： 2019.08.29 找到適合自己的位置 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 轉職工程師日記：bootcamp 第二週的同學觀察。聊聊我對經營同學人脈的看法、同學因健康因素轉到 part-time 課程，以及如何在團體中找到適合自己的位置。 | content/posts/2019-08-29-how-to-position-yourself |
-| 2019-08-28 | [轉職工程師日記]： 2019.08.28 跟不上高手的腳步... | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 沒有跟上進度的後果就是我今天的 Kahoot 輸得一塌糊塗XDDD 真心是好多題的答案我都不知道哈哈，最後的總排名是 1… | content/posts/2019-08-28-falling-behind |
-| 2019-08-27 | [轉職工程師日記]： 2019.08.27 Bang Bang Bang | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 轉職工程師日記：bootcamp 第二週，從勵志星期一的「Fail forward」標語、贏下課前 Kahoot! 問答小遊戲，到和澳洲同學用中文對話，也開始感受到課程壓力。 | content/posts/2019-08-27-bang-bang-bang |
-| 2019-08-23 | [轉職工程師日記]： 2019.08.23 成功活過第一週了 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 今天也是平凡無奇的上課日XD | content/posts/2019-08-23-survived-the-1st-week |
-| 2019-08-22 | [轉職工程師日記]： 2019.08.22 澳洲人，真的好愛聊天 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 今天是平凡無奇的上課日XD 所以連一張照片也沒有哈哈 (通篇都是瑣事LOL) | content/posts/2019-08-22-embracing-the-aussie-values |
-| 2019-08-21 | [轉職工程師日記]： 2019.08.21 好像有感覺了？ | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 今天真心是上課超級好玩的一天!!!!!!!!!!!!!!!! | content/posts/2019-08-21-im-feeling-it |
-| 2019-08-20 | [轉職工程師日記]： 2019.08.20 好戲登場 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 轉職工程師日記：coding bootcamp 正式開課第一天。Windows 組安裝軟體手忙腳亂，接著學電腦硬體架構與 command line，午休社交更是讓 I 人壓力山大。 | content/posts/2019-08-20-the-real-game-begins |
-| 2019-08-19 | [轉職工程師日記]： 2019.08.19 程式訓練營開學典禮 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 這個系列我想要跟大家分享自己從零基礎轉職為工程師的旅程，這個系列以日記的形式，忠實記錄了我踏上轉職之路的心路歷程～ | content/posts/2019-08-19-coding-bootcamp-orientation |
+| 2020-03-10 | [轉職工程師日記]： 2020.03.10-13 實習最後一週，正式結業 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 實習最後一週，參加 Engineer review、meetup 和公司的 team time，最後約了一群同學去 bar 慶祝。 | content/posts/2020-03-10-this-is-the-end |
+| 2020-02-24 | [轉職工程師日記]： 2020.02.24-03.07 實習持續中，第一次當 mentor | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 永遠做不完的 TypeScript challenge 讓我躲進廁所偷哭，週末第一次當 mentor，反而得到滿滿的成就感。 | content/posts/2020-02-24-internship-week-two-and-three |
+| 2020-02-17 | [轉職工程師日記]： 2020.02.17-21 實習第一週，三小時寫一個小功能 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 實習第一天一走出電梯就遇到麥凱爾，只好立刻開始 small talk。用 TypeScript 跟 Angular 寫一個簡單功能，就花了我們三個小時。 | content/posts/2020-02-17-internship-first-week |
+| 2020-01-27 | [轉職工程師日記]： 2020.01.27-02.05 完成期末專題，大哭一場後拿到實習 offer | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 期末專題最後一週，我們組吵吵鬧鬧，我還在學校哭了出來，最後終於衝過終點線，也收到了實習機會。 | content/posts/2020-01-27-final-project-finish-line |
+| 2020-01-22 | [轉職工程師日記]： 2020.01.22-24 期末專題第二週，第一次面試就卡關 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 期末專題的圖片上傳功能終於有進展，學校卻突然安排我去面試，IT 大頭問的 coding 問題我幾乎都答不出來。 | content/posts/2020-01-22-interviews |
+| 2020-01-15 | [轉職工程師日記]： 2020.01.15-21 期末專題第一週，Hackathon 與 wireframe | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 一整天的 hackathon 主題是提升工程師的心理健康，接著畫 wireframe、交第一階段文件，然後我跟羅比小弟開始一起寫 code。 | content/posts/2020-01-15-final-project-kickoff |
+| 2020-01-06 | [轉職工程師日記]： 2020.01.06-14 課程最後一週，期末專題開跑 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 聖誕假期後回到學校，最後一週課程結束，期末專題的評分標準也終於公布，我們這組的討論先吵了 20 分鐘XD | content/posts/2020-01-06-last-week-of-lecture |
+| 2019-12-16 | [轉職工程師日記]： 2019.12.16-19 聖誕假期前，期末專題分組揭曉 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 超長的 lecture 上到下午四點，複習的還是一個月前的內容。期末專題分組揭曉，老師幾乎把所有好朋友都拆散了。 | content/posts/2019-12-16-long-classes |
+| 2019-12-09 | [轉職工程師日記]： 2019.12.09-13 第三學期開學，對老師不滿到想退費 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 老師去參加 workshop，由剛畢業的新助教代課，我氣到想退費！結果跟學校反映後，談話內容一點隱私都沒有。 | content/posts/2019-12-09-i-want-my-money-back |
+| 2019-11-25 | [轉職工程師日記]： 2019.11.25-12.03 第二學期期末與小組複習 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 第二學期最後一週，老師兩天沒來、期末考難到爆炸，放假前還有教學意見調查表跟啤酒😆 | content/posts/2019-11-25-end-of-term-2 |
+| 2019-11-18 | [轉職工程師日記]： 2019.11.18-22 慢慢前進，我真的受夠練習簿了 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 學 JavaScript 學得像蝸牛一樣慢，還要寫一堆 essay questions 的練習簿，交完四千多字的答案只求老天保佑不要 fail。 | content/posts/2019-11-18-slowly-moving-forward |
+| 2019-11-12 | [轉職工程師日記]： 2019.11.12-15 開始學 JavaScript，助教突然要離職了？ | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 開始學 JavaScript，里奇大哥把 row 唸成 Rome 引發一段爆笑對話，週五助教卻突然宣布他要離職了。 | content/posts/2019-11-12-here-comes-javascript |
+| 2019-11-05 | [轉職工程師日記]： 2019.11.05-11 個人作業 3 Marketplace 發表，對自己的作業發表很滿意 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | Marketplace 專案最後衝刺，好心的里奇大哥終於回學校救我的 CSS，上台發表時我對自己的節奏控制非常滿意！ | content/posts/2019-11-05-marketplace-project-presentation |
+| 2019-10-28 | [轉職工程師日記]： 2019.10.28-11.04 個人作業 3 Marketplace 第一週，自己設計資料庫 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 為期兩週的 Marketplace 專案開跑，要自己設計資料庫結構，很多同學都懵懵懂懂，我則一頭栽進 user profile 功能。 | content/posts/2019-10-28-marketplace-project-week-one |
+| 2019-10-21 | [轉職工程師日記]： 2019.10.21-25 座位大戰與 Symantec 參訪 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 艾利略小哥一直換位子，座位大戰讓我很崩潰XD 這週還在公園複習 Rails、考計算機基礎測驗，週五全班去 Symantec 參訪。 | content/posts/2019-10-21-rails-and-symantec |
+| 2019-10-14 | [轉職工程師日記]： 2019.10.14-18 第二學期開學，意外成為 Kahoot! 冠軍 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 第二學期開學，我莫名其妙拿到 Kahoot! 冠軍，還被助教點名上台講解自己的解法，被同學封為「女巫」XD | content/posts/2019-10-14-back-to-school-term-2 |
+| 2019-09-26 | [轉職工程師日記]： 2019.09.25-10.05 第一學期末，成績公布信心崩盤 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 第一次作業成績公布，幾乎每個人都不開心。我不小心惹老師生氣，對課程失去信心，最後在 Beer Time 酒後吐真言。 | content/posts/2019-09-26-going-no-where |
+| 2019-09-16 | [轉職工程師日記]： 2019.09.16-24 個人作業 2 Portfolio 網站意外獲得大好評 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 個人網站作業越改越心驚膽戰，週末狂改到交件，還意外獲得里奇大哥的大大好評。 | content/posts/2019-09-16-catch-up-with-teacher |
+| 2019-09-04 | [轉職工程師日記]： 2019.09.04-13 開學滿一個月，個人作業 1 Terminal App | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 交完第一個個人作業後，壓力測試差點沒過，還加入了小弟弟們的桌遊團。一轉眼居然已經開學一個月了！ | content/posts/2019-09-04-first-personal-project |
+| 2019-08-27 | [轉職工程師日記]： 2019.08.27-09.01 第二週，跟不上高手的腳步 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 第一個大作業的說明加評分標準就有五千多字，全班聽到快發瘋，我也開始跟不上高手的腳步了。 | content/posts/2019-08-27-bang-bang-bang |
+| 2019-08-19 | [轉職工程師日記]：2019.08.19–23 開學典禮與第一週，I 人的生存挑戰 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 程式訓練營開學第一週！從手忙腳亂安裝軟體、Kahoot 挑戰到被迫午休社交，身為 I 人的我努力活過了第一個週五。 | content/posts/2019-08-19-coding-bootcamp-orientation |
 | 2018-01-02 | 澳洲雲端架構師 EC 文章列表 | EC |  | EC 的文章總整理：依主題整理澳洲職場、工程師轉職、雲端證照、履歷與面試技巧、澳洲生活、旅行紀錄與 FIRE 理財等文章，方便你快速找到需要的內容。 | content/posts/2018-01-02-ec-post-list |
 | 2018-01-01 | 大家好，我是 EC | EC | 轉職工程師, 澳洲移民 | 從台灣英文系到成功移民澳洲、轉職成為 Amazon 與微軟的雲端架構師 - EC 的完整職涯故事分享 | content/posts/2018-01-01-iam-ec |

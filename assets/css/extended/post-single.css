@@ -46,7 +46,7 @@
 /* ---- Body: gentle editorial touches (base type stays from theme) ---- */
 .post-single .post-content blockquote {
   border-inline-start: 3px solid var(--accent);
-  color: var(--secondary);
+  color: var(--primary);
 }
 
 /* ---- Footer: tags and share on one row; share stays right-aligned ---- */
