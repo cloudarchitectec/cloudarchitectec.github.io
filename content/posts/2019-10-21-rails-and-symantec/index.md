@@ -5,13 +5,13 @@ date: 2019-10-21
 slug: "2019-10-21-rails-and-symantec"
 description: "艾利略小哥一直換位子，座位大戰讓我很崩潰XD 這週還在公園複習 Rails、考計算機基礎測驗，週五全班去 Symantec 參訪。"
 cover:
-  image: "images/JpF58ANavoc-unsplash.jpg"
-  alt: "電腦螢幕上執行中的程式"
+  image: "images/Ghz5aPB430c-unsplash.jpg"
+  alt: "明亮房間裡一排排的彩色椅子"
   credit:
-    photographer: "Rahul Mishra"
-    photographer_url: "https://unsplash.com/@rahuulmiishra"
-    photo_url: "https://unsplash.com/photos/a-computer-screen-with-a-program-running-on-it-JpF58ANavoc"
-images: ['images/JpF58ANavoc-unsplash.jpg']
+    photographer: "Azzedine Rouichi"
+    photographer_url: "https://unsplash.com/@rouichi"
+    photo_url: "https://unsplash.com/photos/colorful-plastic-chairs-on-marble-floor-Ghz5aPB430c"
+images: ['images/Ghz5aPB430c-unsplash.jpg']
 categories: ["轉職工程師日記"]
 tags: ["程式訓練營", "Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
@@ -35,7 +35,7 @@ episodeseries: ["轉職工程師日記"]
 
 我們在第三學期要做一個小組專題，為了分組我們要填四次關於班上同學的問券（從最有價值到有害的團隊成員，把同學分成五類）。我的分類標準是 Coding Skills 跟溝通能力的綜合考量。結果昨天里奇大哥主動提起了這個話題，我才知道他的分類標準是
 
-‘personality’ XD
+「personality」XD
 
 他完全不考慮大家的 Coding 實力，而是以他覺得能不能跟這個人處得來作為標準！
 

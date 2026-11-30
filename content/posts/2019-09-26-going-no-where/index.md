@@ -6,13 +6,13 @@ slug: "2019-09-26-going-no-where"
 aliases: ["/posts/2019-09-27-everythings-falling-apart/", "/posts/2019-10-02-let-it-out/", "/posts/2019-10-05-2nd-last-day/", "/posts/2019-10-05-here-comes-the-term-break/"]
 description: "第一次作業成績公布，幾乎每個人都不開心。我不小心惹老師生氣，對課程失去信心，最後在 Beer Time 酒後吐真言。"
 cover:
-  image: "images/RTivRcYz1Bw-unsplash.jpg"
-  alt: "空曠的道路"
+  image: "images/Kr8Tc8Rugdk-unsplash.jpg"
+  alt: "垃圾桶旁的黃色紙團"
   credit:
-    photographer: "davide ragusa"
-    photographer_url: "https://unsplash.com/@davideragusa"
-    photo_url: "https://unsplash.com/photos/empty-road-RTivRcYz1Bw"
-images: ['images/RTivRcYz1Bw-unsplash.jpg']
+    photographer: "Steve A Johnson"
+    photographer_url: "https://unsplash.com/@steve_j"
+    photo_url: "https://unsplash.com/photos/yellow-crumpled-papers-Kr8Tc8Rugdk"
+images: ['images/Kr8Tc8Rugdk-unsplash.jpg']
 categories: ["轉職工程師日記"]
 tags: ["程式訓練營", "Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]

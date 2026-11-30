@@ -5,13 +5,13 @@ date: 2020-02-24
 slug: "2020-02-24-internship-week-two-and-three"
 description: "永遠做不完的 TypeScript challenge 讓我躲進廁所偷哭，週末第一次當 mentor，反而得到滿滿的成就感。"
 cover:
-  image: "images/TLLb3EU6tiU-unsplash.jpg"
-  alt: "桌上並排的幾台筆電"
+  image: "images/26MJGnCM0Wc-unsplash.jpg"
+  alt: "兩人在白板上畫圖討論"
   credit:
-    photographer: "Taylor Flowe"
-    photographer_url: "https://unsplash.com/@taypaigey"
-    photo_url: "https://unsplash.com/photos/laptops-on-a-table-TLLb3EU6tiU"
-images: ['images/TLLb3EU6tiU-unsplash.jpg', 'images/89245870_135401031158136_6879449233414422528_n.jpg']
+    photographer: "Kaleidico"
+    photographer_url: "https://unsplash.com/@kaleidico"
+    photo_url: "https://unsplash.com/photos/two-people-drawing-on-whiteboard-26MJGnCM0Wc"
+images: ['images/26MJGnCM0Wc-unsplash.jpg', 'images/89245870_135401031158136_6879449233414422528_n.jpg']
 categories: ["轉職工程師日記"]
 tags: ["程式訓練營", "Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
@@ -63,13 +63,13 @@ episodeseries: ["轉職工程師日記"]
 
 D 先生還跟我們說，現在你們跟 Angular 比較熟了，你們可以從 Angular 的角度來想想要怎麼把這個任務解構成更小的部分～
 
-然後我立馬就偷傳訊息給里奇大哥說 'Angular only makes things much more complicated and makes your life so much harder' 哈哈哈哈哈
+然後我立馬就偷傳訊息給里奇大哥說：「Angular only makes things much more complicated and makes your life so much harder」哈哈哈哈哈
 
 ---
 
 ## 2020.02.26 Wed｜Internship – Second Week
 
-![會議室大螢幕上玩瑪利歐派對](images/89245870_135401031158136_6879449233414422528_n.jpg)
+![會議室大螢幕上玩瑪利歐派對](images/89245870_135401031158136_6879449233414422528_n.jpg "下午 team time 大家一起玩馬力歐派對")
 
 今天早上又要把之前做到 87% 的 TypeScript challenge 推掉重做！我只想叫他們不要再折磨我了LOL 這種跟演算法的時間複雜度有關的挑戰我真的是做不出來啊哭哭
 
@@ -272,9 +272,9 @@ S 先生是 2017 年的校友，他說他當年讀的時候情景一片大好，
 
 我們這個教室學員跟 mentor 的比例大概是 16:9，其實還滿不錯的！初學者的工作坊分了兩個教室，不知道另一個教室的人數如何。因為麥凱爾、S 先生、傑克等人後來也都決定留在這間教室，所以我也懶得換，想說如果真的不行我還可以跟他們求救😆
 
-而且我也盡力在每一排之間不停走動（不像有些人就一直在幫助同一個學員XD），然後我也不光是站在旁邊等人舉手，而是隔段時間就直接一排一排問大家有沒有問題，因為我完全懂要主動問問題有時候其實沒那麼容易，像我在旁邊走來走去時大家通常都不太有反應，但如果我主動問他們 ‘Is everything OK here?
+而且我也盡力在每一排之間不停走動（不像有些人就一直在幫助同一個學員XD），然後我也不光是站在旁邊等人舉手，而是隔段時間就直接一排一排問大家有沒有問題，因為我完全懂要主動問問題有時候其實沒那麼容易，像我在旁邊走來走去時大家通常都不太有反應，但如果我主動問他們「Is everything OK here?
 
-/ How's everything going?’，每次幾乎就會有人說：「厄……其實我這裡不太懂」
+/ How's everything going?」，每次幾乎就會有人說：「厄……其實我這裡不太懂」
 
 在場有一個滿頭白髮的奶奶，她跟我說她上次也來過，我覺得她的程式概念遠比很多其他年紀比她更小的學員好很多，真心是很佩服她!!!!!
 

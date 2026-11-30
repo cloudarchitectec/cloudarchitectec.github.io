@@ -5,13 +5,13 @@ date: 2019-11-12
 slug: "2019-11-12-here-comes-javascript"
 description: "開始學 JavaScript，里奇大哥把 row 唸成 Rome 引發一段爆笑對話，週五助教卻突然宣布他要離職了。"
 cover:
-  image: "images/cvBBO4PzWPg-unsplash.jpg"
-  alt: "深色螢幕上的 JavaScript 程式碼"
+  image: "images/_t-l5FFH8VA-unsplash.jpg"
+  alt: "淡紫色背景上的紅色程式碼括號"
   credit:
-    photographer: "Markus Spiske"
-    photographer_url: "https://unsplash.com/@markusspiske"
-    photo_url: "https://unsplash.com/photos/javascript-code-on-dark-screen-cvBBO4PzWPg"
-images: ['images/cvBBO4PzWPg-unsplash.jpg']
+    photographer: "Jackson Sophat"
+    photographer_url: "https://unsplash.com/@jacksonsophat"
+    photo_url: "https://unsplash.com/photos/red-code-bracket-on-purple-background-_t-l5FFH8VA"
+images: ['images/_t-l5FFH8VA-unsplash.jpg']
 categories: ["轉職工程師日記"]
 tags: ["程式訓練營", "Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]

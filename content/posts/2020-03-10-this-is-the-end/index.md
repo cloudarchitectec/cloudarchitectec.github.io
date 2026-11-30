@@ -5,13 +5,13 @@ date: 2020-03-10
 slug: "2020-03-10-this-is-the-end"
 description: "實習最後一週，參加 Engineer review、meetup 和公司的 team time，最後約了一群同學去 bar 慶祝。"
 cover:
-  image: "images/NItYn_1FwqM-unsplash.jpg"
-  alt: "日出時分穿過起伏丘陵的泥土路"
+  image: "images/_kd5cxwZOK4-unsplash.jpg"
+  alt: "畢業生在天空下拋起學士帽"
   credit:
-    photographer: "Valleluce"
-    photographer_url: "https://unsplash.com/@valleluce"
-    photo_url: "https://unsplash.com/photos/sunrise-over-rolling-hills-with-a-dirt-road-NItYn_1FwqM"
-images: ['images/NItYn_1FwqM-unsplash.jpg']
+    photographer: "Pang Yuhao"
+    photographer_url: "https://unsplash.com/@yuhao"
+    photo_url: "https://unsplash.com/photos/people-throwing-hats-on-air-_kd5cxwZOK4"
+images: ['images/_kd5cxwZOK4-unsplash.jpg']
 categories: ["轉職工程師日記"]
 tags: ["程式訓練營", "Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
@@ -111,4 +111,4 @@ XDDD 不過我上台講完之後還是試圖跟一個招募專員搭話，有拿
 
 其實我還是滿感謝這次的實習經驗的啦！不過我覺得我明明就過得不開心，但還是要在網路上裝作很開心的樣子，然後以後在聚會認識新的人的時候，大家問我的實習經驗怎樣，我還要給出這種「It was great! I learned a lot of new tech stacks and was working on the company’s real project.」雖然這句回答在某種程度上來說也是實話，但這絕對不是我真心想給出的答案啊……總之我覺得 IT 產業好假啊！
 
-我本來想轉職就是因為我想要在一個你的"實力"、"技術"跟"努力"會受到認可的地方啊，結果發現這個產業其實只是一堆嘴砲人互相吹捧而已……😂
+我本來想轉職就是因為我想要在一個你的「實力」、「技術」跟「努力」會受到認可的地方啊，結果發現這個產業其實只是一堆嘴砲人互相吹捧而已……😂

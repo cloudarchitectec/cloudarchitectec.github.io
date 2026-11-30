@@ -5,13 +5,13 @@ date: 2019-11-18
 slug: "2019-11-18-slowly-moving-forward"
 description: "學 JavaScript 學得像蝸牛一樣慢，還要寫一堆 essay questions 的練習簿，交完四千多字的答案只求老天保佑不要 fail。"
 cover:
-  image: "images/HzQ4pdsvf1s-unsplash.jpg"
-  alt: "在泥土小徑上慢慢爬行的蝸牛"
+  image: "images/OxK32aLJXWU-unsplash.jpg"
+  alt: "在草穗上慢慢爬行的蝸牛"
   credit:
-    photographer: "Wolfgang Hasselmann"
-    photographer_url: "https://unsplash.com/@wolfgang_hasselmann"
-    photo_url: "https://unsplash.com/photos/a-snail-crawls-across-a-dirt-path-HzQ4pdsvf1s"
-images: ['images/HzQ4pdsvf1s-unsplash.jpg']
+    photographer: "Krzysztof Niewolny"
+    photographer_url: "https://unsplash.com/@epan5"
+    photo_url: "https://unsplash.com/photos/selective-focus-photography-of-snail-on-plant-OxK32aLJXWU"
+images: ['images/OxK32aLJXWU-unsplash.jpg']
 categories: ["轉職工程師日記"]
 tags: ["程式訓練營", "Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]

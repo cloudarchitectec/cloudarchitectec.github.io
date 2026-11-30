@@ -5,13 +5,13 @@ date: 2020-01-22
 slug: "2020-01-22-interviews"
 description: "期末專題的圖片上傳功能終於有進展，學校卻突然安排我去面試，IT 大頭問的 coding 問題我幾乎都答不出來。"
 cover:
-  image: "images/G9xnCMi2qPU-unsplash.jpg"
-  alt: "木地板上的兩張椅子"
+  image: "images/Hl1HIQ0fmQk-unsplash.jpg"
+  alt: "隔著桌子進行面試的兩人"
   credit:
-    photographer: "Artem Balashevsky"
-    photographer_url: "https://unsplash.com/@abalashevsky"
-    photo_url: "https://unsplash.com/photos/two-chairs-sitting-on-top-of-a-wooden-floor-G9xnCMi2qPU"
-images: ['images/G9xnCMi2qPU-unsplash.jpg']
+    photographer: "Vitaly Gariev"
+    photographer_url: "https://unsplash.com/@silverkblack"
+    photo_url: "https://unsplash.com/photos/woman-in-suit-interviews-man-across-table-Hl1HIQ0fmQk"
+images: ['images/Hl1HIQ0fmQk-unsplash.jpg']
 categories: ["轉職工程師日記"]
 tags: ["程式訓練營", "Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
@@ -121,7 +121,7 @@ S 公司總共才五個人，然後工程師其實才多明尼克一個、麥凱
 
 我臨走前也是問大頭說，除了馬克跟我，他們還有計畫面試其他學生嗎？
 
-大頭說：「我們不打算再面試任何人，你會是我最後一個面試，我要回去跟我的團隊討論一下，看看這次我們要召”一個”還是”兩個”工讀生。」我覺得他們的意思應該就是想聘馬克吧！
+大頭說：「我們不打算再面試任何人，你會是我最後一個面試，我要回去跟我的團隊討論一下，看看這次我們要召『一個』還是『兩個』工讀生。」我覺得他們的意思應該就是想聘馬克吧！
 
 沒關係我也不太想去那邊，就讓馬克去吧哈哈哈
 

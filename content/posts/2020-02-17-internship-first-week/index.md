@@ -5,13 +5,13 @@ date: 2020-02-17
 slug: "2020-02-17-internship-first-week"
 description: "實習第一天一走出電梯就遇到麥凱爾，只好立刻開始 small talk。用 TypeScript 跟 Angular 寫一個簡單功能，就花了我們三個小時。"
 cover:
-  image: "images/cckf4TsHAuw-unsplash.jpg"
-  alt: "桌上的筆電、白色馬克杯與手機"
+  image: "images/CuoMduHwRZY-unsplash.jpg"
+  alt: "明亮書桌上的筆電與盆栽"
   credit:
-    photographer: "Andrew Neel"
-    photographer_url: "https://unsplash.com/@andrewtneel"
-    photo_url: "https://unsplash.com/photos/macbook-pro-white-ceramic-mugand-black-smartphone-on-table-cckf4TsHAuw"
-images: ['images/cckf4TsHAuw-unsplash.jpg', 'images/86935389_559356518012915_7477196840069234688_n.jpg', 'images/87018620_2262422097398510_4067544310910812160_n.jpg', 'images/87033110_170804301040403_8636623888689659904_n.jpg', 'images/87037672_236776254002169_1176147622591725568_n.jpg', 'images/87044098_191884335365396_1040341405232267264_n.jpg']
+    photographer: "Mia Baker"
+    photographer_url: "https://unsplash.com/@miabaker"
+    photo_url: "https://unsplash.com/photos/turned-on-macbook-pro-CuoMduHwRZY"
+images: ['images/CuoMduHwRZY-unsplash.jpg', 'images/86935389_559356518012915_7477196840069234688_n.jpg', 'images/87018620_2262422097398510_4067544310910812160_n.jpg', 'images/87033110_170804301040403_8636623888689659904_n.jpg', 'images/87037672_236776254002169_1176147622591725568_n.jpg', 'images/87044098_191884335365396_1040341405232267264_n.jpg']
 categories: ["轉職工程師日記"]
 tags: ["程式訓練營", "Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
@@ -105,7 +105,7 @@ episodeseries: ["轉職工程師日記"]
 
 ## 2020.02.21 Fri｜Internship – Survived the First Week
 
-![辦公室廚房流理台上擺滿保鮮盒與購物袋](images/87033110_170804301040403_8636623888689659904_n.jpg)
+![辦公室廚房流理台上擺滿保鮮盒與購物袋](images/87033110_170804301040403_8636623888689659904_n.jpg "S 的公司的廚房")
 
 今天早上我終於把做了超久的 TypeScript challenge 做出來了（雖然這其實只是其中一個XD）！！！人超好的里奇大哥其實還在多明尼克不在時問我說要不要看一下他的答案，我說不用（心想，就讓我死在這裡吧XD），沒想到後來居然還是成功做出來了！！！
 
@@ -137,7 +137,7 @@ episodeseries: ["轉職工程師日記"]
 
 （只有麥凱爾敢試吃了一口）
 
-{{< gallery cols="3" >}}
+{{< gallery cols="3" caption="team time 現炸甜甜圈，配料由大家各自帶來" >}}
 {{< figure src="images/86935389_559356518012915_7477196840069234688_n.jpg" alt="team time 活動現炸義大利甜甜圈" >}}
 {{< figure src="images/87018620_2262422097398510_4067544310910812160_n.jpg" alt="桌上擺滿炸好的義大利甜甜圈與各式配料" >}}
 {{< figure src="images/87037672_236776254002169_1176147622591725568_n.jpg" alt="淋上巧克力醬與彩色糖珠的義大利甜甜圈" >}}
@@ -145,7 +145,7 @@ episodeseries: ["轉職工程師日記"]
 
 今天也剛好有這棟大樓的喝喝活動，所以我們又一起下去聊了天～
 
-![大樓交流活動上的啤酒與葡萄酒](images/87044098_191884335365396_1040341405232267264_n.jpg)
+![大樓交流活動上的啤酒與葡萄酒](images/87044098_191884335365396_1040341405232267264_n.jpg "大樓喝喝活動，酒擺滿一整桌")
 
 我今天還約了羅比小弟跟妮娜一起下班後喝酒小聚（其他參加的人還有里奇大哥、偉恩大哥、哈利、麥克斯小弟），結果絕大部分的人都有一堆苦水要吐XDDDD
 

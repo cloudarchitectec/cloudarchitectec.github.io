@@ -5,13 +5,13 @@ date: 2019-12-09
 slug: "2019-12-09-i-want-my-money-back"
 description: "老師去參加 workshop，由剛畢業的新助教代課，我氣到想退費！結果跟學校反映後，談話內容一點隱私都沒有。"
 cover:
-  image: "images/RTFX0TQHXko-unsplash.jpg"
-  alt: "陽光灑進空無一人的教室"
+  image: "images/Qw6wa96IvvQ-unsplash.jpg"
+  alt: "擺滿桌椅的明亮教室"
   credit:
-    photographer: "Jun Ren"
-    photographer_url: "https://unsplash.com/@renjunn"
-    photo_url: "https://unsplash.com/photos/sunlight-streams-into-an-empty-classroom-with-desks-RTFX0TQHXko"
-images: ['images/RTFX0TQHXko-unsplash.jpg']
+    photographer: "Nathan Cima"
+    photographer_url: "https://unsplash.com/@nathan_cima"
+    photo_url: "https://unsplash.com/photos/a-classroom-filled-with-lots-of-desks-and-chairs-Qw6wa96IvvQ"
+images: ['images/Qw6wa96IvvQ-unsplash.jpg']
 categories: ["轉職工程師日記"]
 tags: ["程式訓練營", "Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
@@ -135,7 +135,7 @@ episodeseries: ["轉職工程師日記"]
 
 放學時跟里奇大哥還有偉恩大哥一起回家，隨口聊到這件事，里奇大哥說他完全不擔心分組的事……然後他突然轉頭對偉恩大哥說：「對不起，雖然你很棒，但馬克跟 EC 是好棒棒（Sorry, you are ‘plus plus’, but EC and 馬克 are ‘plus plus plus plus’ to me）」。我在旁邊一整個快笑死XDD
 
-原來里奇大哥在上次的分組調查裡把除了我跟馬克之外的 18 位同學都評為「有害 ‘detrimental’」，所以他非常有自信他一定會跟我跟馬克分到一組！！！
+原來里奇大哥在上次的分組調查裡把除了我跟馬克之外的 18 位同學都評為「有害（detrimental）」，所以他非常有自信他一定會跟我跟馬克分到一組！！！
 
 😆😆😆 我只能說里奇大哥肯定是沒見過這個世界的險惡XD 我完全不覺得老師會因為里奇大哥把 18 個同學都評為有害，就因為里奇大哥的意願把我們三個分在一組😂
 
@@ -149,7 +149,7 @@ episodeseries: ["轉職工程師日記"]
 
 ## 2019.12.13｜Super Pissed!
 
-今天不知道為什麼同學們上課都特別嗨，完全吵吵鬧鬧沒辦法靜下來聽老師上課（我一直到放學的路上才驚覺原來今天是週五！我還以為今天是週四明天還要上課，難怪一堆人在說”have a nice weekend”! 真心是遲鈍如我😂）
+今天不知道為什麼同學們上課都特別嗨，完全吵吵鬧鬧沒辦法靜下來聽老師上課（我一直到放學的路上才驚覺原來今天是週五！我還以為今天是週四明天還要上課，難怪一堆人在說「have a nice weekend」！ 真心是遲鈍如我😂）
 
 老師今天在課堂上宣布 Final Project 會是 2–3 人一組…… 這樣人真的不會太少嗎？LOL
 
@@ -173,7 +173,7 @@ episodeseries: ["轉職工程師日記"]
 
 總之我今天非常不開心！！！
 
-覺得他們這樣連看都不看就打發我真心是太鳥了，雖然我也覺得我要反省我自己的態度，因為我覺得我後來完全是把我不爽的心情擺在臉上（因為我就是氣炸啊XD）但我決定看在老師後來還是幫我花時間研究的份上，原諒他吧～ (其實也沒有原諒啦！反正我們本來就不合，"偶爾"維持表面和平而已啦XD
+覺得他們這樣連看都不看就打發我真心是太鳥了，雖然我也覺得我要反省我自己的態度，因為我覺得我後來完全是把我不爽的心情擺在臉上（因為我就是氣炸啊XD）但我決定看在老師後來還是幫我花時間研究的份上，原諒他吧～ (其實也沒有原諒啦！反正我們本來就不合，「偶爾」維持表面和平而已啦XD
 
 我們老師也是一個很情緒化的人，他要是心情好就會超嗨地跟我打招呼，要是心情一般就對我簡短回應，要是心情很差就當我空氣哈哈哈)
 

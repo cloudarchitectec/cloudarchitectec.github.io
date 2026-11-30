@@ -5,13 +5,13 @@ date: 2019-11-05
 slug: "2019-11-05-marketplace-project-presentation"
 description: "Marketplace 專案最後衝刺，好心的里奇大哥終於回學校救我的 CSS，上台發表時我對自己的節奏控制非常滿意！"
 cover:
-  image: "images/MAYsdoYpGuk-unsplash.jpg"
-  alt: "桌上開著的投影機"
+  image: "images/wD1LRb9OeEo-unsplash.jpg"
+  alt: "在白板前向同事簡報的人"
   credit:
-    photographer: "Alex Litvin"
-    photographer_url: "https://unsplash.com/@alexlitvin"
-    photo_url: "https://unsplash.com/photos/turned-on-led-projector-on-table-MAYsdoYpGuk"
-images: ['images/MAYsdoYpGuk-unsplash.jpg', 'images/ERD.jpg']
+    photographer: "Austin Distel"
+    photographer_url: "https://unsplash.com/@austindistel"
+    photo_url: "https://unsplash.com/photos/three-men-sitting-while-using-laptops-and-watching-man-beside-whiteboard-wD1LRb9OeEo"
+images: ['images/wD1LRb9OeEo-unsplash.jpg', 'images/ERD.jpg']
 categories: ["轉職工程師日記"]
 tags: ["程式訓練營", "Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
@@ -109,7 +109,7 @@ episodeseries: ["轉職工程師日記"]
 
 ## 2019.11.11｜Marketplace Project Presentation
 
-![Marketplace 專案的 ERD](images/ERD.jpg)
+![Marketplace 專案的 ERD](images/ERD.jpg "我的 Marketplace 資料庫一共有九個表格")
 
 今天是雙十一（雖然這個源自中國的購物節跟我一點關係也沒有哈哈），但好友 C 說我們剛好在今天發表我們的 Marketplace 專案，會不會太湊巧😆
 
@@ -123,7 +123,7 @@ episodeseries: ["轉職工程師日記"]
 
 感覺這次大家做的功能都比較類似，雖然主題是滿不一樣的啦，但基本上就是新增、修改、刪除和展示（create, edit, delete, show）物品或服務，再加上其他相關功能，所以每個人上台報告時，台下同學發問的踴躍程度遠不如之前的兩個專案XD
 
-俄羅斯同學妮娜的專案是出租展示櫥窗，然後她示範她的作品示範到一半，我突然就看到 ‘Beauty is Spirit’ 跟 ‘Aussie Beauty Market’，想說「咦！那不是我的專案嗎？XDDD」沒想到妮娜會把我的作品放在她的網站上，超驚喜的XDD
+俄羅斯同學妮娜的專案是出租展示櫥窗，然後她示範她的作品示範到一半，我突然就看到「Beauty is Spirit」跟「Aussie Beauty Market」，想說「咦！那不是我的專案嗎？XDDD」沒想到妮娜會把我的作品放在她的網站上，超驚喜的XDD
 
 但我同時也覺得很奇怪，因為我們兩個在這次的專案期間完全沒說過一句話，她怎麼知道我的專案叫這個的（我這次做專案時候非常專心，完全沒怎麼跟里奇大哥還有馬克之外的人聊天，就連偉恩大哥我也沒怎麼聊LOL）。
 

@@ -6,13 +6,13 @@ slug: "2019-08-19-coding-bootcamp-orientation"
 aliases: ["/posts/2019-08-20-the-real-game-begins/", "/posts/2019-08-21-im-feeling-it/", "/posts/2019-08-22-embracing-the-aussie-values/", "/posts/2019-08-23-survived-the-1st-week/"]
 description: "程式訓練營開學第一週！從手忙腳亂安裝軟體、Kahoot 挑戰到被迫午休社交，身為 I 人的我努力活過了第一個週五。"
 cover:
-  image: "images/medium-0*ywUyojRimOqTsYDU.jpg"
-  alt: "程式訓練營開學典禮"
+  image: "images/JChRnikx0tM-unsplash.jpg"
+  alt: "寫滿名字的彩色名牌紙卡"
   credit:
-    photographer: "ELLA DON"
-    photographer_url: "https://unsplash.com/@elladon"
-    photo_url: "https://unsplash.com"
-images: ['images/medium-0*ywUyojRimOqTsYDU.jpg', 'images/medium-1*T33PqOmEL0pTFAPtEBik6w.jpg', 'images/medium-1*FOxr1FMZLAjVNj05LHyPQA.jpg', 'images/medium-1*IdpP0Od1KWlotDuL2WDBEw.jpg', 'images/medium-1*VNE86kjdCT4cTLI1VdM3HQ.jpg', 'images/medium-1*NyILRsUnysMY9zenjmapLg.jpg', 'images/medium-1*7a1x7n2BZAQeg_gBhC4KfQ.jpg', 'images/medium-1*EK-BV5tt74fIsFBNXx8H6w.jpg', 'images/medium-1*rfFRUsSLioLKW7Je957Rvw.jpg', 'images/medium-1*_SCp5ZN1j1qxdBtGuQueoQ.jpg', 'images/medium-1*XgWjsWSwsIsIJ0IUQAYwwg.jpg', 'images/medium-1*7EQG-I-GJB0mHfammLy-7Q.jpg']
+    photographer: "CHUTTERSNAP"
+    photographer_url: "https://unsplash.com/@chuttersnap"
+    photo_url: "https://unsplash.com/photos/assorted-color-of-name-cards-JChRnikx0tM"
+images: ['images/JChRnikx0tM-unsplash.jpg', 'images/medium-1*T33PqOmEL0pTFAPtEBik6w.jpg', 'images/medium-1*FOxr1FMZLAjVNj05LHyPQA.jpg', 'images/medium-1*IdpP0Od1KWlotDuL2WDBEw.jpg', 'images/medium-1*VNE86kjdCT4cTLI1VdM3HQ.jpg', 'images/medium-1*NyILRsUnysMY9zenjmapLg.jpg', 'images/medium-1*7a1x7n2BZAQeg_gBhC4KfQ.jpg', 'images/medium-1*EK-BV5tt74fIsFBNXx8H6w.jpg', 'images/medium-1*rfFRUsSLioLKW7Je957Rvw.jpg', 'images/medium-1*_SCp5ZN1j1qxdBtGuQueoQ.jpg', 'images/medium-1*XgWjsWSwsIsIJ0IUQAYwwg.jpg', 'images/medium-1*7EQG-I-GJB0mHfammLy-7Q.jpg']
 categories: ["轉職工程師日記"]
 tags: ["程式訓練營", "Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
@@ -147,7 +147,7 @@ episodeseries: ["轉職工程師日記"]
 
 ### 電腦基本硬體架構
 
-![電腦硬體基礎架構教學](images/medium-1*VNE86kjdCT4cTLI1VdM3HQ.jpg)
+![電腦硬體基礎架構教學](images/medium-1*VNE86kjdCT4cTLI1VdM3HQ.jpg "老師直接把主機拆開來上課")
 
 結束後一樣分開兩個小隊，老師開始拆解電腦結構，跟我們說明了一下各個重點。之後就開始講 Command Line（CLI），雖然 CLI 的概念在事先預習功課上就有提到，但我也只是勉強跟上而已！老師講得啪啪快，重點是同學還能一直踴躍發問，我真心是要累死 🙂‍↕️
 
@@ -173,7 +173,7 @@ episodeseries: ["轉職工程師日記"]
 
 但不得不說，走完的確覺得心情變好了，感覺我做人也不是太失敗XD
 
-![程式訓練營同學午休漫步時光](images/medium-1*NyILRsUnysMY9zenjmapLg.jpg)
+![Coder Academy 的 Bootcamp Workbook 練習簿](images/medium-1*NyILRsUnysMY9zenjmapLg.jpg "回來之後狂寫的就是這本練習簿")
 
 回來之後就開始狂做練習簿（Workbook）。這裡再度批評一下，有些題目根本只有用 Mac 的人才做得了，老師也不事先說，我回家看 Slack 才看到，練習題我也是做得七零八落……
 
@@ -243,7 +243,7 @@ episodeseries: ["轉職工程師日記"]
 
 結果第一個花生醬三明治當然完全大失敗，我整個笑到不行XDD
 
-我給的指令是「輕輕把花生醬上的封膜撕掉」，後來大家學乖了，每個指令要嘛加上溫柔地（“gently”），要嘛就要描述得很明確，避免老師又用暴力破解法XD
+我給的指令是「輕輕把花生醬上的封膜撕掉」，後來大家學乖了，每個指令要嘛加上溫柔地（gently），要嘛就要描述得很明確，避免老師又用暴力破解法XD
 
 {{< future-ec >}}
 當年的我只覺得這段教學的娛樂性很強，在台下哈哈大笑。現在的我發現這真是深刻的一課，雖然電腦的運算能力比人類強大太多，但如果指令下得不夠明確，或是不了解電腦的運作方式，其實很容易會得到意外的結果，這也是為什麼我們工程師常常在 Debug 的原因！
@@ -260,10 +260,10 @@ episodeseries: ["轉職工程師日記"]
 
 這個酷東西真的很好玩，葛瑞老師真的是一個很有想法的老師！
 
-{{< gallery cols="3" >}}
-{{< figure src="images/medium-1*_SCp5ZN1j1qxdBtGuQueoQ.jpg" alt="程式實作創意教學道具" >}}
-{{< figure src="images/medium-1*XgWjsWSwsIsIJ0IUQAYwwg.jpg" alt="老師自製程式概念教學工具" >}}
-{{< figure src="images/medium-1*7EQG-I-GJB0mHfammLy-7Q.jpg" alt="創意程式學習互動裝置" >}}
+{{< gallery cols="3" caption="新玩具開箱，接上筆電寫程式就能讓它發光" >}}
+{{< figure src="images/medium-1*_SCp5ZN1j1qxdBtGuQueoQ.jpg" alt="Circuit Playground 開發板與 USB 傳輸線包裝" >}}
+{{< figure src="images/medium-1*XgWjsWSwsIsIJ0IUQAYwwg.jpg" alt="筆電上的程式編輯畫面與接上電腦發光的開發板" >}}
+{{< figure src="images/medium-1*7EQG-I-GJB0mHfammLy-7Q.jpg" alt="Circuit Playground 開發板特寫" >}}
 {{< /gallery >}}
 
 ### 凱西小姐
