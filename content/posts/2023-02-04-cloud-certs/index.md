@@ -68,7 +68,7 @@ AWS 考試模式非常一致，不管是基礎證照或進階證照都是考理�
 
 Azure 考試模式天差地遠，例如 AZ-104 超級重視實作細節，甚至到了我覺得過頭的地步(例如 Azure portal 介面上每一個步驟的順序)。我覺得背誦這些小細節毫無意義，實際操作時再看文件照著做不就好了嗎？XD 但 AZ-305 就超級重視整體 solution 架構跟每一個服務的核心概念，如果你抱持著考 AZ-104 的心態去準備考試，只專注在背誦操作細節，那可能會有機會失敗XD
 
-Azure 的考試題型非常多元，這點其實我還滿喜歡的，除了單選題、多選題之外，還有配對題、順序題、是非題，算是從不同方向測試了考生的知識。不過其中 case study 的部分我覺得操作介面真是爛斃了XD 首先題目上會有好幾個 tabs，然後每一頁都是一個超長的段落，題目跟選項又在另一個 section，看敘述跟題目跟選項時，需要不停地跳來跳去……我每次寫到這個題型都很崩潰! 不過這個考試題型其實最接近實際工作情形。因為在實際工作上我們就是必須要多方面收集客戶的相關資訊 (existing infrastructure, target architecture diagram, any compliance requirements, cost concerns, limitations etc)，再根據客戶的要求來提出解決方案。
+Azure 的考試題型非常多元，這點其實我還滿喜歡的，除了單選題、多選題之外，還有配對題、順序題、是非題，算是從不同方向測試了考生的知識。不過其中 case study 的部分我覺得操作介面真是爛斃了XD 首先題目上會有好幾個 tabs，然後每一頁都是一個超長的段落，題目跟選項又在另一個 section，看敘述跟題目跟選項時，需要不停地跳來跳去⋯⋯我每次寫到這個題型都很崩潰! 不過這個考試題型其實最接近實際工作情形。因為在實際工作上我們就是必須要多方面收集客戶的相關資訊 (existing infrastructure, target architecture diagram, any compliance requirements, cost concerns, limitations etc)，再根據客戶的要求來提出解決方案。
 
 ### 學習資源
 

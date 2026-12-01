@@ -36,7 +36,7 @@ episodeseries: ["倖存者日記"]
 
 我後來跟幾個同事聊過，也看過網路論壇 [Blind](https://www.teamblind.com/)，大家普遍認為 Microsoft Azure 算是比較安全的組織，因為去年營收還不錯。(Blind 是美國/全球最大的匿名專業論壇，要使用公司信箱才能通過註冊，基本上各科技大廠的員工 Facebook/Meta、 Amazon、Microsoft、Google、Oracle 都在上面，你甚至可以看到專屬於你公司的消息)
 
-### 事情就這樣發生了……
+### 事情就這樣發生了⋯⋯
 
 週一跟經理 one-on-one 時他還表現得一切正常，結果半小時後的 team meeting 上，經理突然宣布我們 team 不幸受到裁員影響，有一位同事即將離開。我當下完全錯愕，其他人也幾乎是面無表情（也是內心無限震驚中？）。
 

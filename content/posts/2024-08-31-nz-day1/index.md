@@ -31,7 +31,7 @@ episodeseries: ["紐西蘭旅記"]
 
 想像你放了一瓶水後，想把手機也放進去，那手機就會從水瓶撐開的空間掉下去。單純放手機也不行，因為現代手機都滿重的，放了也是直接掉到地板，我真是台灣人問號？？？
 
-{{< gallery cols="2" caption="這背袋設計…." >}}
+{{< gallery cols="2" caption="這背袋設計⋯⋯" >}}
 {{< figure src="images/medium-1*rlnReA8jGgj7TSS22Lws9Q.jpg" alt="捷星飛機背袋設計缺陷" >}}
 {{< figure src="images/medium-1*WDGzYgn2D58lq_DH3Ka1ug.jpg" alt="機上座椅置物問題" >}}
 {{< /gallery >}}

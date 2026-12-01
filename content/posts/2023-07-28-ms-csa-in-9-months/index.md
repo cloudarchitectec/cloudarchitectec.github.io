@@ -56,7 +56,7 @@ episodeseries: ["微軟雲端架構師職位解析"]
 
 ### 4\. 體驗了產業導向的職位 (industry-aligned role) 以及新的產業
 
-我之前在 AWS 做的是公部門 (public sector)，現在做的是金融服務業 (Financial Services Industry)。雖然大家都說每個產業之間差異很大，所以微軟才把所有雲端架構師（Cloud Solution Architect, CSA) 分成產業導向。但可能我待的時間太短了吧？或是層級不夠，就實務上來說，其實我覺得跟我之前做澳洲聯邦政府客戶沒什麼差別。組織推動改革的步調…超…級…慢。
+我之前在 AWS 做的是公部門 (public sector)，現在做的是金融服務業 (Financial Services Industry)。雖然大家都說每個產業之間差異很大，所以微軟才把所有雲端架構師（Cloud Solution Architect, CSA) 分成產業導向。但可能我待的時間太短了吧？或是層級不夠，就實務上來說，其實我覺得跟我之前做澳洲聯邦政府客戶沒什麼差別。組織推動改革的步調⋯⋯超⋯⋯級⋯⋯慢。
 
 而且我這九個月內可能只學到了 0.05% 的產業知識，這還是因為有一個資深 Chief Architect 特地點醒我/教我的。我的三任經理 (沒錯，我在微軟工作九個月，換了三個經理哈哈哈) 跟其他十幾個 CSA 同事從來沒跟我深入聊過產業知識。他們老是把金融服務業（FSI）是一個特別的產業掛在嘴上，但除了澳洲審慎監理局（The Australian Prudential Regulation Authority，APRA）的那套法遵要求之外，好像也說不出什麼。那我之前做的澳洲政府公部門也有他們自己的資安評鑑制度 Information Security Registered Assessor Program (IRAP) 啊🤣
 
