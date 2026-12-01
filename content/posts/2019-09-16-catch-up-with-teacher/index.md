@@ -188,7 +188,7 @@ PS：其實這幾天我又大崩潰了一次，這篇是我調整完心態寫的
 
 「哇！你的網站看起來進步好多！你的『關於我』頁面現在可以放大縮小⋯⋯等等你還在 projects 頁放了投影片效果！！！可惡，那個工作經驗頁面上的翻卡牌效果也太酷了吧，現在我開始討厭你了！」
 
-> Your site has a much better look now! And you have this zoom-in effect on your ‘about me’ page, and wait, you also got a slideshow effect on your projects page?
+> Your site has a much better look now! And you have this zoom-in effect on your 'about me' page, and wait, you also got a slideshow effect on your projects page?
 > Damn, the flip card effect on your experiences page is so cool! Now I hate you 😊
 
 我整個快被他的反應笑死 XDD
