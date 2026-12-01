@@ -89,7 +89,7 @@ episodeseries: ["DevOps 面試紀錄"]
     * A: Centralised repo, good git practices (main/dev branches), make sure when you deploy everything comes from your template and pipeline, avoid any click-ops.
   
   * **Q: Have you ever set up a custom CI/CD agent? How do you connect your agent hosted in whether it’s self hosted or vendor to your AWS env?**
-    * A: Tried to answer a bit with my assumption, and asked HM to clarify question ‘Can you tell me a bit more what you mean by that’? Then I realised that the question was related to one of my current projects. Tell him it’s still on the design phase and I know the conceptual framework, but don’t know the implementation. I might know more as the project go further, but currently have no experience. But that’s also why I wanted to learn as currently I don't have any chances of doing that.
+    * A: Tried to answer a bit with my assumption, and asked HM to clarify question 'Can you tell me a bit more what you mean by that'? Then I realised that the question was related to one of my current projects. Tell him it’s still on the design phase and I know the conceptual framework, but don’t know the implementation. I might know more as the project go further, but currently have no experience. But that’s also why I wanted to learn as currently I don't have any chances of doing that.
   
   * **Q: How can you ensure all AWS security groups are not open to the world (0.0.0.0/0) and not to be open across all ports? What options do you have to implement these requirements?**
     * A: 1). Service Control Policy to regulate: when creating, don’t allow to be created if port is open to 0.0.0.0/0 or if all the ports are open. 2). Use compliance tool like AWS Security Hub and Config to regularly check the compliance status, implement automatic remediation to rectify if any non-compliance is identified.
@@ -97,14 +97,14 @@ episodeseries: ["DevOps 面試紀錄"]
   * **Q: Any experience with working on monitoring and logging tool?**
     * A: Don’t have the implementation experience, but understand monitoring/logging design principles. 1) Some customers use a central logging place, some of them split logs into two places: security logs (only accessible to security team as logs may contain sensitive info that you don’t want other teams to have visibility with) or general logs (all logs other than security logs). 2) Understand what are you trying to monitor? Without monitoring strategy, your logs are just sitting there and when you try to use it, you don’t know where to start. 3). Once you have the logs collected, the next step is set up alerting (who to alert? How to alert? Do you need automatic remediation?).
   
-  * **Q: You have a containerised app deployed in ECS, what metrics you put in to ensure its’ working?**
+  * **Q: You have a containerised app deployed in ECS, what metrics you put in to ensure its' working?**
     * A: 1) Infra: CPU, memory, system info, 2) App: app log, telemetry (how’s your app integrates with other parts of your infra and the compute resource as well)
   
   * **Q: Any limitations of AWS API-Gateway that might affect the design?**
     * A: From memory, 1) How many times you can hit the API GW within certain time limit, 2) How do you allocate capacity to different API connected to API-GW?. But I might be wrong. Sorry I haven’t working on AWS for a while.
   
   * **Q: Any side projects you currently work on?**
-    * A: Currently I’m not working on any side project as work gets busy all the time. I know this is an ‘excuse’ and I’m really trying to get back to side projects. But a project I did a while ago was with React/hitting a public API for Covid cases in Australia and Taiwan /SPA (single page application). In that side project, I played with different visualisation packages to show the data in different format (pie chart, line chart etc.). => HM: Although I’m asking this question, there’s actually no requirement for you to do anything, I’m just interested in knowing what you are interested to learn and work on.
+    * A: Currently I’m not working on any side project as work gets busy all the time. I know this is an 'excuse' and I’m really trying to get back to side projects. But a project I did a while ago was with React/hitting a public API for Covid cases in Australia and Taiwan /SPA (single page application). In that side project, I played with different visualisation packages to show the data in different format (pie chart, line chart etc.). => HM: Although I’m asking this question, there’s actually no requirement for you to do anything, I’m just interested in knowing what you are interested to learn and work on.
 
 
 從最後一個例子，就可以看出他真的是一個很 decent 的 hiring manager!!! 

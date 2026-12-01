@@ -102,7 +102,7 @@ episodeseries: ["微軟雲端架構師職位解析"]
 
 ### 14.了解到我需要學習適度 care less，適度 say no
 
-我其實不想要成為一個把工作推卸給別人的人，可能因為 Amazon 的 ownership culture「如果你看到問題，就解決它。不要說『這不是我的工作』（“If you see a problem, pick it up and fix it. Don’t say ‘it’s not my job’”）」對我影響太深了，我總覺得看到問題/任務，我不能不先嘗試解決就把它推給別人。但我發現在微軟，大家好像覺得只要我把球踢給別人了，那我已經做完我負責的部分了(找到接球的人)，剩下的問題就是別人的問題了😂
+我其實不想要成為一個把工作推卸給別人的人，可能因為 Amazon 的 ownership culture「如果你看到問題，就解決它。不要說『這不是我的工作』（"If you see a problem, pick it up and fix it. Don’t say 'it’s not my job'"）」對我影響太深了，我總覺得看到問題/任務，我不能不先嘗試解決就把它推給別人。但我發現在微軟，大家好像覺得只要我把球踢給別人了，那我已經做完我負責的部分了(找到接球的人)，剩下的問題就是別人的問題了😂
 
 ### 15\. 網路 Networking 知識成長了很多
 

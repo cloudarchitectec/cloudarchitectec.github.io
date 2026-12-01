@@ -17,7 +17,7 @@ tags: ["程式訓練營", "Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
 ---
 
-## 2019.11.05｜Marketplace Project (‘I don’t feel sorry for them’)
+## 2019.11.05｜Marketplace Project (I don’t feel sorry for them)
 
 今天里奇大哥還是沒來學校，我已經開始覺得有點寂寞了LOL
 
@@ -65,7 +65,7 @@ episodeseries: ["轉職工程師日記"]
 
 ---
 
-## 2019.11.06 & 2019.11.07｜Marketplace Project (‘He’s back!’)
+## 2019.11.06 & 2019.11.07｜Marketplace Project ('He’s back!')
 
 今天里奇大哥終於又來學校了～真是太想念他了嗚嗚！果然他一來又幫我解決了很多問題，里奇大哥人真心超好的！！！
 

@@ -5,7 +5,7 @@ date: 2023-02-04
 slug: "2023-02-04-cloud-certs"
 cover:
   image: "images/medium-0*Psml5_ESx4uZ9sFr.jpg"
-  alt: "a paper with ‘empowerment’ on it"
+  alt: "a paper with 'empowerment' on it"
   credit:
     photographer: "Markus Winkler"
     photographer_url: "https://unsplash.com/@markuswinkler"
