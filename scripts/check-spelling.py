@@ -159,8 +159,8 @@ LATIN_NUM_TOKEN = (
 # Product / ticker compounds — no internal CJK↔Latin spacing (e.g. 0050正2, 正2)
 COMPOUND_TOKEN = re.compile(r"\d+正2|正2")
 
-# EC voice emoticons — no space before (e.g. 啊XD, 社交XDD, 折磨QAQ, 真難lol)
-EC_EMOTICON_PATTERN = r"X[D]+|QAQ|lol|LOL"
+# EC voice emoticons — no space before (e.g. 啊XD, 社交XDD, 折磨QAQ, 真難😂)
+EC_EMOTICON_PATTERN = r"X[D]+|QAQ|lol|😂"
 EC_EMOTICON = re.compile(EC_EMOTICON_PATTERN, re.IGNORECASE)
 
 # Currency names for amount normalisation

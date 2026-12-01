@@ -65,4 +65,4 @@ Signal island 的沙灘野生超多礁岩，想要進去海裡浮潛，一開始
 {{< figure src="images/medium-1*_eBC6rpbJ7VZ63sn1niKHQ.jpg" alt="郵輪80年代螢光棒派對" >}}
 {{< /gallery >}}
 
-很多人也裝扮得很認真，但超多首 80 年代的歌我跟 Ashley 都不知道，很難嗨起來lol
+很多人也裝扮得很認真，但超多首 80 年代的歌我跟 Ashley 都不知道，很難嗨起來😂

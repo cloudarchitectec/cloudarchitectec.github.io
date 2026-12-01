@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 650" width="400" height="650" role="img" aria-label="座位表：之前的位子與昨天的位子" font-family='"PingFang TC","Noto Sans TC",sans-serif'>
-<title>座位表：之前的位子與昨天的位子</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 650" width="400" height="650" role="img" aria-label="座位表：原本的位子與 10 月 21 日的位子" font-family='"PingFang TC","Noto Sans TC",sans-serif'>
+<title>座位表：原本的位子與 10 月 21 日的位子</title>
 <rect width="400" height="650" fill="#ffffff"/>
 <line x1="16" y1="325" x2="384" y2="325" stroke="#d6d6d6" stroke-width="1"/>
-<text x="200" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">之前的位子</text>
+<text x="200" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">原本的位子</text>
 <rect x="140" y="40" width="120" height="30" rx="6" fill="#f2f2f2" stroke="#9a9a9a"/>
 <text x="200" y="60" text-anchor="middle" font-size="13" fill="#1a1a1a">老師（講台）</text>
 <text x="144.0" y="98" text-anchor="middle" font-size="12" fill="#6b6b6b">桌子一</text>
@@ -31,7 +31,7 @@
 <text x="144" y="281" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1a1a1a">偉恩大哥</text>
 <rect x="232" y="258" width="156" height="36" rx="8" fill="#ffffff" stroke="#9a9a9a"/>
 <text x="310" y="281" text-anchor="middle" font-size="12.5" font-weight="400" fill="#1a1a1a">艾力克斯小弟</text>
-<text x="200" y="356" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">昨天的位子</text>
+<text x="200" y="356" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">10 月 21 日的位子</text>
 <rect x="140" y="370" width="120" height="30" rx="6" fill="#f2f2f2" stroke="#9a9a9a"/>
 <text x="200" y="390" text-anchor="middle" font-size="13" fill="#1a1a1a">老師（講台）</text>
 <text x="144.0" y="428" text-anchor="middle" font-size="12" fill="#6b6b6b">桌子一</text>

@@ -113,7 +113,7 @@ Head of Solution Architecture 說：「這裡我就必須插嘴一下，我家�
 
 ### Head of Portfolio
 
-  * 想要請問兩位的團隊平常如何合作？ (How do your teams work together?): 其實我問這題是想要搞懂女性面試官的團隊在做什麼，結果她答完我還是不懂LOL
+  * 想要請問兩位的團隊平常如何合作？ (How do your teams work together?): 其實我問這題是想要搞懂女性面試官的團隊在做什麼，結果她答完我還是不懂😂
   * 你或你的團隊在日常工作中遇到的最大挑戰是什麼？這些挑戰是 DevOps 團隊可以幫助你們解決的問題嗎？還是 DevOps 團隊無法幫忙的挑戰？(What are your or your team’s biggest day-to-day challenges? Are they something that the DevOps team can help you with? Or are they something else?)
 
 

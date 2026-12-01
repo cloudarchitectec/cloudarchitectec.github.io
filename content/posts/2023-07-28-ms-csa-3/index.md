@@ -117,7 +117,7 @@ Solution 3 我也是官方文件看了幾次，YouTube 影片看了幾個，然�
 
 其實這種情形不只發生在客戶身上，有時候我自己的內部團隊找我跟客戶開會，也是一點 context (背景脈絡) 都沒有，大家各憑本事直接上陣。事先問同事也沒用，因為他們就是什麼都不知道，然後就急急忙忙抓了一個 Solution Architect 就來開會 (當我們什麼都知道?)。
 
-就算我接到會議邀請後，先寫信問客戶說「你好，那請問你們的 challenges & requirements 是什麼？ Would be great if you can share these with us before the meeting so that we can make sure that we have the relevant resources ready。」基本上客戶也都不會回信，大家就是直到開會的那一刻再來談lol
+就算我接到會議邀請後，先寫信問客戶說「你好，那請問你們的 challenges & requirements 是什麼？ Would be great if you can share these with us before the meeting so that we can make sure that we have the relevant resources ready。」基本上客戶也都不會回信，大家就是直到開會的那一刻再來談😂
 
 我覺得這種運作模式對於一個資深的 Solution Architect 可能沒有問題，因為他們可能有辦法運用自己過去的經驗來提供客戶技術建議。對於我這種，連 Azure 服務也還不熟的菜鳥 SA 就慘了，絕大部分的時候我是連客戶在講什麼都不知道的XD
 

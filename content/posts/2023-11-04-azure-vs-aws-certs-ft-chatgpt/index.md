@@ -60,7 +60,7 @@ tags: ["雲端證照", "Azure", "AWS", "微軟", "ChatGPT"]
 
 
 
-如果你的證照是 Specialty level，例如圖中的 AWS Security Specialty，那你更新證照的唯一方式，就只有重新再考一次lol
+如果你的證照是 Specialty level，例如圖中的 AWS Security Specialty，那你更新證照的唯一方式，就只有重新再考一次😂
 
 **更新微軟 Azure 雲端的證照方式則簡單得多：**
 

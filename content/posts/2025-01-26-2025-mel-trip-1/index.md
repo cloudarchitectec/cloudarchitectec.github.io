@@ -47,7 +47,7 @@ episodeseries: ["2025 墨爾本澳網行"]
 {{< figure src="images/medium-1*hwomF-3ethAj2uw8sEcyIA.jpg" alt="Daybreak cafe 美味餐點" >}}
 {{< /gallery >}}
 
-接著下午跟 Jen 一起去逛了 Fitzroy market & artist market，不得不說兩者都有點失望，感覺攤位性質很重複，藝術品不是手工首飾就是手繪，Fitzroy market 還有很多賣二手衣物的攤位，但也不是我們感興趣的風格lol
+接著下午跟 Jen 一起去逛了 Fitzroy market & artist market，不得不說兩者都有點失望，感覺攤位性質很重複，藝術品不是手工首飾就是手繪，Fitzroy market 還有很多賣二手衣物的攤位，但也不是我們感興趣的風格😂
 
 {{< gallery cols="2" >}}
 {{< figure src="images/medium-1*7Lxy-98mmkZnd2VkmbBwag.jpg" alt="Fitzroy market 手工藝品攤位" >}}

@@ -27,7 +27,7 @@ tags: ["英文面試", "微軟", "雲端架構師", "Solution Architect", "AWS"]
 
 2020.06 我面試了 AWS Tech U Graduate Program。當時的第一關是一小時的技術電話面試 (technical phone screen)。通過之後，會安排現場面試 (onsite interviews，在 AWS 內部稱之為 loops)，但因為當時澳洲疫情正嚴重，所有的 loops 都是視訊完成的。
 
-Loops 會在一天之內完成，總共有五關，一關一個小時，面試官可能是跟你同職位的人(我的職位是 Professional Services Cloud Architect )，也可能是 Professional Services team 裡面其他職位的人(例如 Engagement Manager)。前四關是 Amazon leadership principles questions，最後一關是 side project presentation。中間除了午餐休息一小時，面試之間是沒有休息時間的，面試完整個人都要虛脫了lol
+Loops 會在一天之內完成，總共有五關，一關一個小時，面試官可能是跟你同職位的人(我的職位是 Professional Services Cloud Architect )，也可能是 Professional Services team 裡面其他職位的人(例如 Engagement Manager)。前四關是 Amazon leadership principles questions，最後一關是 side project presentation。中間除了午餐休息一小時，面試之間是沒有休息時間的，面試完整個人都要虛脫了😂
 
 ### 微軟 Phone Screen
 
@@ -59,7 +59,7 @@ Loops 會在一天之內完成，總共有五關，一關一個小時，面試�
 
 第二重要的是「你有辦法跟客戶進行雲技術的對話嗎 (Can you talk about cloud to customers)? 你有辦法獨立面對技術職位的客戶跟非技術職位的客戶(technical customers and non-technical business customers)，了解他們的需求，提出解決方案嗎？」
 
-有時候即使是一個技術大神，但如果我們覺得我們沒有辦法把你放在客戶面前進行對話的話，你是絕對不會被錄取的。就我面試人的經驗來說，有時候真的是有技術很強的申請者，但我一想到我要派他們去跟客戶講話，我就覺得不行，他們一定會把客戶惹毛或是無法得到客戶的信任lol
+有時候即使是一個技術大神，但如果我們覺得我們沒有辦法把你放在客戶面前進行對話的話，你是絕對不會被錄取的。就我面試人的經驗來說，有時候真的是有技術很強的申請者，但我一想到我要派他們去跟客戶講話，我就覺得不行，他們一定會把客戶惹毛或是無法得到客戶的信任😂
 
 其實我覺得我第二關面試表現得一般，因為前面也說了我不是特別有信心。沒想到隔一天我就收到 recruiter 的電話說面試通過了，他跟我講了一下第三關的面試形式跟給我一些提醒 (微軟整體給我的面試感覺是非常好的，所有人都非常專業而且效率超高! 而且他們是一輪通過之後才進下一輪，我覺得壓力比 AWS 小多了XD)。
 

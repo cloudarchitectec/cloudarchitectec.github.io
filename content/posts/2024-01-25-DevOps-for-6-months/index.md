@@ -66,7 +66,7 @@ DevOps 工程師完完全全就是一個 engineering role！我再也不用每�
 
 我的工作核心內容很簡單：解決技術問題！
 
-每次討論的重點就是我們要如何設計更好的 solution、如何解決其他工程師在 platform 上遇到的問題、如何開發更好的內部 tooling、如何讓我寫的 code 運行得更有效率更加 fault proof。 而且現在開會討論完，我還可以作為實際上去執行的人，不像以前當 solution architect，講完 solution 之後執行的是其他人，然後其他人執行上有問題又要回來問我，但我沒有他們的 environment access 也看不到實際上執行的 code，我真的很難給建議啊lol
+每次討論的重點就是我們要如何設計更好的 solution、如何解決其他工程師在 platform 上遇到的問題、如何開發更好的內部 tooling、如何讓我寫的 code 運行得更有效率更加 fault proof。 而且現在開會討論完，我還可以作為實際上去執行的人，不像以前當 solution architect，講完 solution 之後執行的是其他人，然後其他人執行上有問題又要回來問我，但我沒有他們的 environment access 也看不到實際上執行的 code，我真的很難給建議啊😂
 
 所有的問題都很實際（因為都是技術問題），也可以第一手得知用戶考量跟獲得用戶回饋，我覺得非常實際、也非常有成就感！但也是有壞處啦，因為我們做的是中央基礎建設跟平台，所以只要一有問題，公司所有的工程師就會被 blocked，我的第一個月就在摸索的階段中 broke 了幾次 production 哈哈哈
 

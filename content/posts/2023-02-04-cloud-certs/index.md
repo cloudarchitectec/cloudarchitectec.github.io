@@ -56,7 +56,7 @@ Azure 證照則是完全相反，他們有超多 fundamental (例如 AI、Azure�
 
 其實我覺得在同一個領域有各種等級的證照不是壞事，可以讓大家循序漸進的學習，壞在 Azure 的規劃太糟! 更別提有些證照等於一個考試，有些證照等於兩個考試，例如 Solution Architect Expert = AZ104 + AZ-305，AZ 305 的前身還是 AZ303 & AZ304，到底要有多亂?XD
 
-而且有些考試的名稱跟最終證照的名稱還不一樣，例如 AZ-104 的考試名稱是 Microsoft Azure Administrator，但考試通過後的證照名稱是 Microsoft Azure Administrator Associate。AZ-305 的考試名稱叫做 Designing Microsoft Azure Infrastructure Solutions，通過之後拿到的證照叫 Microsoft Solutions Architect Expert (如果你之前已經通過 AZ-104 的話，不然光考過 305 也沒用)。我真心不懂他們為什麼要把一件很簡單的事搞得這麼複雜lol
+而且有些考試的名稱跟最終證照的名稱還不一樣，例如 AZ-104 的考試名稱是 Microsoft Azure Administrator，但考試通過後的證照名稱是 Microsoft Azure Administrator Associate。AZ-305 的考試名稱叫做 Designing Microsoft Azure Infrastructure Solutions，通過之後拿到的證照叫 Microsoft Solutions Architect Expert (如果你之前已經通過 AZ-104 的話，不然光考過 305 也沒用)。我真心不懂他們為什麼要把一件很簡單的事搞得這麼複雜😂
 
 除此之外，Azure 證照領域的區分細緻到很奇怪的地步，例如把 identity 分出來單純做一個證照 (通常 identity 會是 security 的一部分，而且是比重最高的部分)。甚至其中一個 Azure service AVD (Azure Virtual Desktop) 也可以自己獨立出來一個證照，我覺得完全就是莫名其妙XDD
 
@@ -84,7 +84,7 @@ AWS 的學習資源多出非常多，不管是各大線上學習網站 (A Cloud 
 
 如果你是一個沒有什麼業界經驗的人，那就算你擁有再多張雲端證照，你的知識通常還是停留在紙上談兵的理論階段。如果你是一個進階的學習者，那你可能會自己登入平台照著網路教學實際操作過一遍，這一點我覺得很棒，但是在自己的私人帳戶操作是非常簡單的，你不需要設定權限，也不需要設定 role based access，你也不會受到公司 organisation policy 的限制 (有時候你 debug 半天，後來發現你的設定根本沒問題，只是被你看不到的 organisation policy 限制住了)。
 
-等你真正進入職場後，你會發現客戶會問你的問題基本上都是你在 documentation 上找不到的，而且你必須根據客戶的需求、以及他們的環境、預算、compliance 的限制下試圖找出最佳解，有時候甚至會因為這些限制，最後弄出一個四不像的架構方案 (這就是現實職場人生啊lol)
+等你真正進入職場後，你會發現客戶會問你的問題基本上都是你在 documentation 上找不到的，而且你必須根據客戶的需求、以及他們的環境、預算、compliance 的限制下試圖找出最佳解，有時候甚至會因為這些限制，最後弄出一個四不像的架構方案 (這就是現實職場人生啊😂)
 
 再來是從面試官的角度，如果你有一兩張基礎證照，我的想法是「不錯不錯，你感覺對雲端技術真的有興趣，而且願意自主學習」，但這個想法大概只會停留三秒。最終要錄取哪一位求職者，跟你是否擁有證照完全沒有關係，基本上還是以面試表現為主 (如果公司真的對證照有要求，等你被錄取之後再要求你考也不遲，這些雇主也通常會規定你必須要在一定時間內考取某些指定證照)。
 
