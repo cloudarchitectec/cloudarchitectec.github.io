@@ -226,5 +226,12 @@ disablePathToLower = true
   [markup.goldmark.renderer]
     unsafe = true
 
+  # Keep straight quotation marks as written; apostrophe, dash, ellipsis and angle-quote substitutions stay on.
+  [markup.goldmark.extensions.typographer]
+    leftSingleQuote = "&#39;"
+    rightSingleQuote = "&#39;"
+    leftDoubleQuote = "&quot;"
+    rightDoubleQuote = "&quot;"
+
 [outputs]
   home = ["HTML", "RSS", "JSON"] # is necessary
