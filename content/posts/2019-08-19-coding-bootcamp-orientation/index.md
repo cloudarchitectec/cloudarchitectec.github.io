@@ -4,7 +4,7 @@ title: "[轉職工程師日記]：2019.08.19–23 開學典禮與第一週，I �
 date: 2019-08-19
 slug: "2019-08-19-coding-bootcamp-orientation"
 aliases: ["/posts/2019-08-20-the-real-game-begins/", "/posts/2019-08-21-im-feeling-it/", "/posts/2019-08-22-embracing-the-aussie-values/", "/posts/2019-08-23-survived-the-1st-week/"]
-description: "程式訓練營開學第一週！從手忙腳亂安裝軟體、Kahoot 挑戰到被迫午休社交，身為 I 人的我努力活過了第一個週五。"
+description: "Coding Bootcamp 開學第一週！從手忙腳亂安裝軟體、Kahoot 挑戰到被迫午休社交，身為 I 人的我努力活過了第一個週五。"
 cover:
   image: "images/JChRnikx0tM-unsplash.jpg"
   alt: "寫滿名字的彩色名牌紙卡"
@@ -18,15 +18,15 @@ tags: ["程式訓練營", "Coding Bootcamp"]
 episodeseries: ["轉職工程師日記"]
 ---
 
-這個系列記錄了我從 2019 年踏上轉職之路的心路歷程，以日記的形式，分享當時在 Coding Bootcamp 學習程式設計的點點滴滴。
+這個系列記錄了我從 2019 年踏上轉職之路的心路歷程，以日記的形式，分享當時在 coding bootcamp 學習程式設計的點點滴滴。
 
 我想透過這些紀錄，與大家分享自己如何從零基礎，一步步走上工程師這條路。從初學程式設計時的摸索與挫折，到學習過程中的挑戰、成長與收穫，忠實記錄這段轉變的過程。
 
-這趟旅程的起點，就從 2019 年，我在澳洲雪梨就讀 Coding Bootcamp 開始……
+這趟旅程的起點，就從 2019 年，我在澳洲雪梨就讀 coding bootcamp 開始……
 
 ### Coding Bootcamp 簡介
 
-開始之前，先來跟大家簡單介紹一下我當年讀的 Coding Bootcamp — [Coder Academy](https://coderacademy.edu.au/web-development/bootcamp)。
+開始之前，先來跟大家簡單介紹一下我當年讀的 coding bootcamp — [Coder Academy](https://coderacademy.edu.au/web-development/bootcamp)。
 
 先說明一下，我是 2019 年讀的，之後的系列文章分享都會以我當年的經驗為主，可能會跟現在很不一樣。
 
@@ -51,9 +51,9 @@ episodeseries: ["轉職工程師日記"]
 
 ---
 
-## 2019.08.19｜程式訓練營開學典禮
+## 2019.08.19｜Coding Bootcamp 開學典禮
 
-今天是 Coding Bootcamp 開始的第一天，跟我想像中完全不一樣XDD
+今天是 coding bootcamp 開始的第一天，跟我想像中完全不一樣XDD
 
 一到學校就先被引導到廚房公共區，開始與同學交流（Small Talk），我人生真心最討厭這種閒聊了 😭
 
@@ -63,7 +63,7 @@ episodeseries: ["轉職工程師日記"]
 
 蘇示意我她有特別想坐的位子，我才發現她居然帶了一個 20 幾吋的外接螢幕來學校！！！這真的不會太威嗎XDD（蘇是個頭嬌小、講話很秀氣的女生。）
 
-![訓練營學員自備外接螢幕](images/medium-1*T33PqOmEL0pTFAPtEBik6w.jpg "蘇 自己帶來的螢幕")
+![bootcamp 學員自備外接螢幕](images/medium-1*T33PqOmEL0pTFAPtEBik6w.jpg "蘇 自己帶來的螢幕")
 
 進了教室，老師先簡單介紹了一下課程，接下來所有工作人員跟學生就開始自我介紹。
 
@@ -81,24 +81,24 @@ episodeseries: ["轉職工程師日記"]
 - 俄羅斯「妮娜」：這位姊姊本來也是讀 CS，她就是那種你們刻板印象中的俄羅斯人，講話超級霸氣、臉上表情不多，一看就知道是一個狠人！
 
   {{< future-ec >}}
-  我們在 Bootcamp 的前五個月裡幾乎沒講到幾句話，但沒想到最後的 Final Project 我跟她一組，抖！但我們就是因為一起做 Final Project 而變成很好的朋友！好到即便我後來搬到了坎培拉或布里斯本，只要我每次回去雪梨，我都會約她出來見面 ❤️
+  我們在 bootcamp 的前五個月裡幾乎沒講到幾句話，但沒想到最後的 Final Project 我跟她一組，抖！但我們就是因為一起做 Final Project 而變成很好的朋友！好到即便我後來搬到了坎培拉或布里斯本，只要我每次回去雪梨，我都會約她出來見面 ❤️
   {{< /future-ec >}}
 
 - 埃及艾米爾（Emil）：這位先生的名字超像 Email 的啦XDDD
 - 一個十歲就移民過來的中國大哥「偉恩大哥」：人還不錯，也很幽默，人超好笑的！中間我 Social 累到不行時，我們還用中文小聊了兩句哈哈。
 
-最特別的是，我們班有一個澳洲白人姐姐「雀爾喜姐姐」，在中國住過三年！所以她也會講中文，然後在場沒有任何印度學生！（感覺跟雪梨的人口比例不太符合哈哈，還是因為他們基本上都是 IT 本科，不需要讀 Bootcamp？XD）
+最特別的是，我們班有一個澳洲白人姐姐「雀爾喜姐姐」，在中國住過三年！所以她也會講中文，然後在場沒有任何印度學生！（感覺跟雪梨的人口比例不太符合哈哈，還是因為他們基本上都是 IT 本科，不需要讀 bootcamp？XD）
 
 大家的背景相當多元（不過年齡層以 20 出頭的大學畢業生為主，我本來以為會來的都是 30–40 歲想轉職的人？），很多人會樂器（有一個做混音的，有一個昨天發行唱片的）、很多人會騎重機、很多人喜歡打遊戲（感覺身為一個宅宅，但卻不喜歡打遊戲的我，好不宅宅喔XD）。
 
 中午學校提供了免費午餐，午餐時間當然要跟同學們繼續交流啊QAQ（聊到我又啞了一次），下午開始玩一個要跟所有同學、老師、工作人員交談，並尋找每個人跟你的三個共通點的破冰遊戲……我真心用盡我最後一絲力氣（內心不斷在想 Give me a breakkkkkkk!!!!），最後收集了 22 個人，我也算是盡力了吧LOL
 
-![程式設計訓練營破冰遊戲](images/medium-1*FOxr1FMZLAjVNj05LHyPQA.jpg "破冰遊戲簡直要累死 I 人")
+![bootcamp 破冰遊戲](images/medium-1*FOxr1FMZLAjVNj05LHyPQA.jpg "破冰遊戲簡直要累死 I 人")
 
-第一天上課，我比較有好感的同學有：好學小夥伴蘇（是一個 Bootcamp 都還沒開始，就積極展開各式活動的人！而且她想參加的活動多到她還做了一個 Excel Sheet 哈哈哈）、第二次見面的好聊義大利里奇大哥、會講中文人超級好的澳洲姐姐雀爾喜姐姐、超好笑的中國大哥偉恩大哥、剛發吉他專輯的澳籍菲律賓裔小弟雷根小弟～
+第一天上課，我比較有好感的同學有：好學小夥伴蘇（是一個 bootcamp 都還沒開始，就積極展開各式活動的人！而且她想參加的活動多到她還做了一個 Excel Sheet 哈哈哈）、第二次見面的好聊義大利里奇大哥、會講中文人超級好的澳洲姐姐雀爾喜姐姐、超好笑的中國大哥偉恩大哥、剛發吉他專輯的澳籍菲律賓裔小弟雷根小弟～
 
 {{< future-ec >}}
-這位小哥是我們 Bootcamp 的 Coding 神童！！！他後來去了 HelloFresh 跟 Atlassian
+這位小哥是我們 bootcamp 的 Coding 神童！！！他後來去了 HelloFresh 跟 Atlassian
 {{< /future-ec >}}
 
 來看看我心目中這份喜歡的人類名單會不會維持下去XDDD
@@ -115,7 +115,7 @@ episodeseries: ["轉職工程師日記"]
 
 下面是今天獲得的贈品，有一個冷水壺／咖啡杯／提袋／T-shirt／兩張貼紙／開瓶器鑰匙圈（友人 Clair 表示：看起來有種宅宅的感覺XD）
 
-![程式訓練營開學禮品包](images/medium-1*IdpP0Od1KWlotDuL2WDBEw.jpg "上課第一天的大禮包")
+![bootcamp 開學禮品包](images/medium-1*IdpP0Od1KWlotDuL2WDBEw.jpg "上課第一天的大禮包")
 
 今天下午上課在講 Self-branding，我真心覺得我來錯地方了，這麼需要社交、需要經營個人品牌的地方，不是我想要去的地方啊LOL
 
@@ -125,13 +125,13 @@ episodeseries: ["轉職工程師日記"]
 嗯，結果後來我發現在澳洲科技業／西方職場，經營個人品牌就是一切，尤其是在 Tier 1 公司如 Amazon、微軟更是如此。
 {{< /future-ec >}}
 
-真心希望這只是一時的，不然我辭去穩定的工作來讀 Bootcamp，真心會是我人生最大的錯誤XDDD
+真心希望這只是一時的，不然我辭去穩定的工作來讀 bootcamp，真心會是我人生最大的錯誤XDDD
 
 ---
 
 ## 2019.08.20｜好戲登場
 
-今天正式進入 Coding Bootcamp 的課程！
+今天正式進入 coding bootcamp 的課程！
 
 ### 安裝軟體
 
@@ -203,7 +203,7 @@ episodeseries: ["轉職工程師日記"]
 
 今天一開始是葛瑞老師的 Lightning Talk……
 
-沒錯！這個 Bootcamp 還是一個包含公開演說（Public Speaking）的課程呢XD
+沒錯！這個 bootcamp 還是一個包含公開演說（Public Speaking）的課程呢XD
 
 我們每個人（包括老師）都要輪流上台進行 15–30 分鐘的演講，題目任選！
 
@@ -216,9 +216,9 @@ episodeseries: ["轉職工程師日記"]
 而且他幾乎是什麼程式語言都學過，如果加上前端框架跟後端的伺服器，大概有二三十種（不誇張），也太驚人了吧！
 
 {{< future-ec >}}
-後來才發現 Bootcamp 的師資流動量很高，很多老師可能教個一兩期就會離職，而且師資的程度參差不齊。有些讀完 Bootcamp 之後沒有辦法成功找到工作的學生，也會留下來 Bootcamp 當助教，甚至是當老師。而且我真心覺得 Bootcamp 師資跟轉職的成功機率有很大的關係。
+後來才發現 bootcamp 的師資流動量很高，很多老師可能教個一兩期就會離職，而且師資的程度參差不齊。有些讀完 bootcamp 之後沒有辦法成功找到工作的學生，也會留下來 bootcamp 當助教，甚至是當老師。而且我真心覺得 bootcamp 師資跟轉職的成功機率有很大的關係。
 
-後來我才發現葛瑞老師除了寫程式的能力很強、自學能力很強，他其實也很擅長教學！葛瑞老師從 Bootcamp 離職後，先是去了 Canva，後來也進了 Amazon 當 AWS Training and Certification Technical Trainer，真心是很強！
+後來我才發現葛瑞老師除了寫程式的能力很強、自學能力很強，他其實也很擅長教學！葛瑞老師從 bootcamp 離職後，先是去了 Canva，後來也進了 Amazon 當 AWS Training and Certification Technical Trainer，真心是很強！
 {{< /future-ec >}}
 
 ### Kahoot 挑戰
@@ -246,7 +246,7 @@ episodeseries: ["轉職工程師日記"]
 {{< /future-ec >}}
 
 {{< gallery cols="2" caption="最後被留在講桌上的花生醬吐司（右），也太慘烈了lol" >}}
-{{< figure src="images/medium-1*EK-BV5tt74fIsFBNXx8H6w.jpg" alt="程式訓練營早餐互動時光" >}}
+{{< figure src="images/medium-1*EK-BV5tt74fIsFBNXx8H6w.jpg" alt="bootcamp 早餐互動時光" >}}
 {{< figure src="images/medium-1*rfFRUsSLioLKW7Je957Rvw.jpg" alt="剩餘的早餐花生醬吐司" >}}
 {{< /gallery >}}
 
@@ -320,7 +320,7 @@ PS：老師點他的時候，其實也沒記起他叫什麼LOL，然後湯姆跟
 
 我昨天回家也跟雀爾喜姐姐同路了一段，她也是英文講一講突然就開始「烙」中文，這些人真心是常常喜歡轉換語言，殺得我措手不及耶XDD
 
-我覺得這個 Bootcamp 對我來說完全也是英語訓練營！我每天都要說超多英文（要 Social、要提問、要喇賽，還要解釋自己的想法），然後現在完全也被傳染澳洲人不管在何時何地，只要看到「認識」的人就要展開 Small Talk 的文化習慣XD
+我覺得這個 bootcamp 對我來說完全也是英語訓練營！我每天都要說超多英文（要 Social、要提問、要喇賽，還要解釋自己的想法），然後現在完全也被傳染澳洲人不管在何時何地，只要看到「認識」的人就要展開 Small Talk 的文化習慣XD
 
 ---
 
@@ -354,6 +354,6 @@ PS：老師點他的時候，其實也沒記起他叫什麼LOL，然後湯姆跟
 
 今天下午學校的總經理莎莉買了一堆啤酒、紅酒、白酒，所以下午可以一邊喝一邊做 Coding 練習，覺得爽！！！立馬喝了兩瓶啤酒，免錢的酒不喝對不起我自己！！！
 
-Bootcamp 第一週，覺得很開心，每天都學到很多東西，同學也都很有趣，但這個 Bootcamp 真的可以帶我去我想要去的地方嗎？
+Bootcamp 第一週，覺得很開心，每天都學到很多東西，同學也都很有趣，但這個 bootcamp 真的可以帶我去我想要去的地方嗎？
 
 不過我想去的地方又是哪裡呢？XD

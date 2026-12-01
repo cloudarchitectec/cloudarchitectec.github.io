@@ -77,7 +77,7 @@ Rails 專案結束後，我們就正式開始學習鼎鼎大名的 JavaScript �
 
 我跟好心的里奇大哥要了一份他的答案，打算之後自己做一次，不知道要到底要花我多少時間LOL
 
-今天下課之後我留下來參加我們 Bootcamp 辦的聚會，是由我們的校友來講 progressive web application。其實後來聽了好幾個不同的人帶課，真的發現我們目前的 bootcamp 老師還是當中最最會教的一個！！！
+今天下課之後我留下來參加我們 bootcamp 辦的聚會，是由我們的校友來講 progressive web application。其實後來聽了好幾個不同的人帶課，真的發現我們目前的 bootcamp 老師還是當中最最會教的一個！！！
 
 ---
 

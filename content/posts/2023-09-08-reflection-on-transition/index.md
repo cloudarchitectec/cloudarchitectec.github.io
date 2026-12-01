@@ -19,7 +19,7 @@ tags: ["轉職工程師"]
 
 ### 前言
 
-上週我在 LinkedIn 上發表了一篇文章，跟大家分享我的新工作，還有我轉職的心路歷程，談我一路怎麼從英文系、移民澳洲並成為紐澳會計師協會的 Senior Accounting Assessor (工作內容是協助澳洲移民局審核澳洲會計師移民資格)、辭掉安定的工作去讀程式訓練營、加入 AWS 成為 Technical Consultant、加入微軟成為 Solution Architect，最近又轉職成 DevOps Engineer 的故事，收到了不少迴響。
+上週我在 LinkedIn 上發表了一篇文章，跟大家分享我的新工作，還有我轉職的心路歷程，談我一路怎麼從英文系、移民澳洲並成為紐澳會計師協會的 Senior Accounting Assessor (工作內容是協助澳洲移民局審核澳洲會計師移民資格)、辭掉安定的工作去讀 coding bootcamp、加入 AWS 成為 Technical Consultant、加入微軟成為 Solution Architect，最近又轉職成 DevOps Engineer 的故事，收到了不少迴響。
 
 ![LinkedIn轉職經驗分享文章](images/medium-1*p-3UiwWyvNPEmIzUrGPvxg.png "LinkedIn Post about my new job as DevOps Engineer")
 

@@ -41,7 +41,7 @@
 | 2025-10-18 | [好想要退休]：在澳洲想投資美股該如何進行？直接買美股 ETF 會比投入 ASX 好嗎？ | 投資理財 · 系列:好想要退休 | ETF, FIRE | 在澳洲投資全球股市，該直接買美股 VT，還是澳洲上市的 VGS？比較兩者的費用、稅務和美國遺產稅風險。 | content/posts/2025-10-18-invest-us-stocks-in-au |
 | 2025-10-04 | 掰掰 Medium！我搬家啦～自架部落格澳洲雲端架構師 EC 正式啟用 | EC | 部落格 | 嗨大家！ | content/posts/2025-10-04-goodbye-medium |
 | 2025-07-23 | 澳洲首次置業指南：Refinance 是什麼，可以吃嗎？手把手幫你釐清房貸轉貸考量與思路！ | 投資理財 | 澳洲首次置業指南, 澳洲房地產, 昆士蘭 | 澳洲房貸轉貸入門：整理房貸名詞、決定是否轉貸的五個因素，以及轉貸流程。 | content/posts/2025-07-23-refinance |
-| 2025-07-11 | 轉職 IT 不踩雷：文組轉職工程師的 Coding Bootcamp 挑選指南 | 澳洲職場 | 程式訓練營, Coding Bootcamp | 程式訓練營（coding bootcamp）挑選指南：轉職方式比較、選學校前要問自己的 6 個問題，以及入學前一定要問的 12 個問題。 | content/posts/2025-07-11-why-coding-bootcamp |
+| 2025-07-11 | 轉職 IT 不踩雷：文組轉職工程師的 Coding Bootcamp 挑選指南 | 澳洲職場 | 程式訓練營, Coding Bootcamp | Coding Bootcamp 挑選指南：轉職方式比較、選學校前要問自己的 6 個問題，以及入學前一定要問的 12 個問題。 | content/posts/2025-07-11-why-coding-bootcamp |
 | 2025-06-22 | 倖存者日記：2025 Q2 沒想到還有續集？當裁員成為澳洲科技業的新常態！ | 澳洲職場 · 系列:倖存者日記 | 裁員, 科技業 | 2025 年的裁員潮燒到我現在的公司，團隊裡最資深的同事就這樣消失了。 | content/posts/2025-06-22-layoff |
 | 2025-04-28 | [太平洋小島上的大冒險]：萬那杜花費分析以及心得總結 | 旅行紀錄 · 系列:萬那杜旅記 | 萬那杜, 獨旅, 自駕 | 萬那杜獨旅總結：九天八夜的花費分析、萬那杜的優缺點，也和斐濟比一比。 | content/posts/2025-04-28-vanuatu-summary |
 | 2025-04-27 | [太平洋小島上的大冒險]：2025.04.27 Vanuatu Day 9 挑戰完成！一個女生成功闖蕩萬那杜！ | 旅行紀錄 · 系列:萬那杜旅記 | 萬那杜, 獨旅, 自駕 | 萬那杜獨旅最後一天，在 Port Vila 市區閒晃，跑去按摩店吹冷氣，沒想到是真的泰式按摩XD | content/posts/2025-04-27-vanuatu-day-9 |
@@ -149,7 +149,7 @@
 | 2022-12-16 | 澳洲微軟菜鳥 Azure Cloud Solution Architect 的一天 | 澳洲職場 | 微軟, 雲端架構師, Solution Architect | 加入微軟第八週，客戶丟來一個我從沒用過的 Azure 服務問題，記錄菜鳥雲端架構師怎麼四處求救、拼湊出解法。 | content/posts/2022-12-16-day-of-ms-csa |
 | 2022-12-10 | 轉職風險與規劃全解析：如何判斷你該換工作了？來自成功海外轉職者的建議 (台灣文組轉澳洲工程師) | 澳洲職場 | 轉職工程師 | 想轉職，但不知道該不該換工作？從文組轉職澳洲工程師的我，分享判斷該不該轉職的內外部因素。 | content/posts/2022-12-10-career-transition-analysis |
 | 2022-12-03 | 從 AWS (Amazon Web Services) 到微軟 Azure：為什麼我決定跳槽到另一朵雲？ | 澳洲職場 | AWS, 微軟 | 在 AWS 度過 760 個 Day 1 之後，我決定跳槽到微軟 Azure，為什麼選擇另一朵雲？ | content/posts/2022-12-03-aws-to-ms |
-| 2022-12-03 | 文組轉職澳洲 IT 工程師，我靠 Coding Bootcamp 進了 Amazon 當工程師！ | 澳洲職場 | 轉職工程師, 科技業, Coding Bootcamp, 程式訓練營, AWS | 英文系畢業、31 歲才在澳洲決定轉職，我靠六個月的程式訓練營（coding bootcamp）進了 Amazon 當工程師！ | content/posts/2022-12-03-bootcamp-to-aws |
+| 2022-12-03 | 文組轉職澳洲 IT 工程師，我靠 Coding Bootcamp 進了 Amazon 當工程師！ | 澳洲職場 | 轉職工程師, 科技業, Coding Bootcamp, 程式訓練營, AWS | 英文系畢業、31 歲才在澳洲決定轉職，我靠六個月的 Coding Bootcamp 進了 Amazon 當工程師！ | content/posts/2022-12-03-bootcamp-to-aws |
 | 2022-11-25 | 科技大廠 FAANG 的薪資結構解析: 澳洲亞馬遜新鮮人年薪價值 230 萬台幣!? | 澳洲職場 | 科技業, 薪資 | 科技大廠 FAANG 的年薪是怎麼算的？以澳洲 Amazon 新鮮人為例，拆解底薪、澳洲養老金、簽約金和股票。 | content/posts/2022-11-25-faang-salary |
 | 2022-11-25 | 微軟雲端架構師 Microsoft Azure Cloud Solution Architect 面試心得 (同場加映 AWS 面試心得) | 澳洲職場 | 英文面試, 微軟, 雲端架構師, Solution Architect, AWS | 微軟 Azure 雲端架構師面試心得：從 phone screen、Hiring Manager、技術面試到 panel interview 的完整流程，同場加映 AWS 畢業生計畫面試經驗。 | content/posts/2022-11-25-ms-csa-interview |
 | 2022-11-19 | 微軟 Azure 雲端證照: AZ-104 Azure Administrator Associate 考試心得 | 澳洲職場 | 雲端證照, Azure, 微軟 | 微軟 Azure AZ-104 考試心得，考完我只覺得也太難了吧XD 跟大家分享我考過八張雲端證照的難易度排名。 | content/posts/2022-11-19-azure-az-104-exam |
@@ -157,7 +157,7 @@
 | 2022-01-02 | 2021 年澳洲生活回顧 | 澳洲生活 | 年度回顧 | 2021 年的我搬到坎培拉、戴上牙套，還在封城結束後一時衝動買了一間公寓！回顧這一年，也聊聊我和冒牌者症候群的戰鬥。 | content/posts/2022-01-02-2021-life |
 | 2021-07-24 | 2021 上半年坎培拉 AWS生活四個月分享 | 澳洲生活 | 年度回顧, 坎培拉, AWS | 結束 AWS Tech U 畢業生計畫，搬到坎培拉，並加入政府客戶團隊的第四個月！ | content/posts/2021-07-24-aws-cbr-life |
 | 2021-04-22 | 澳洲首次置業指南：2021 坎培拉購房流程經驗分享｜First Home Loan Deposit Scheme 實際應用 | 投資理財 | 澳洲首次置業指南, 澳洲房地產, 坎培拉 | 2021 年在坎培拉買下人生第一間房：分享澳洲首次置業的完整購房流程。 | content/posts/2021-04-22-2021-fhlds |
-| 2021-01-02 | 2020 年澳洲生活回顧 | 澳洲生活 | 年度回顧 | 2020 年讀完程式訓練營，在疫情中找工作屢屢碰壁，沒想到隨手一投的 AWS 居然錄取了！ | content/posts/2021-01-02-2020-life |
+| 2021-01-02 | 2020 年澳洲生活回顧 | 澳洲生活 | 年度回顧 | 2020 年讀完 Coding Bootcamp，在疫情中找工作屢屢碰壁，沒想到隨手一投的 AWS 居然錄取了！ | content/posts/2021-01-02-2020-life |
 | 2020-03-10 | [轉職工程師日記]： 2020.03.10-13 實習最後一週，正式結業 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 實習最後一週，參加 Engineer review、meetup 和公司的 team time，最後約了一群同學去 bar 慶祝。 | content/posts/2020-03-10-this-is-the-end |
 | 2020-02-24 | [轉職工程師日記]： 2020.02.24-03.07 實習持續中，第一次當 mentor | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 永遠做不完的 TypeScript challenge 讓我躲進廁所偷哭，週末第一次當 mentor，反而得到滿滿的成就感。 | content/posts/2020-02-24-internship-week-two-and-three |
 | 2020-02-17 | [轉職工程師日記]： 2020.02.17-21 實習第一週，三小時寫一個小功能 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 實習第一天一走出電梯就遇到麥凱爾，只好立刻開始 small talk。用 TypeScript 跟 Angular 寫一個簡單功能，就花了我們三個小時。 | content/posts/2020-02-17-internship-first-week |
@@ -178,6 +178,6 @@
 | 2019-09-16 | [轉職工程師日記]： 2019.09.16-24 個人作業 2 Portfolio 網站意外獲得大好評 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 個人網站作業越改越心驚膽戰，週末狂改到交件，還意外獲得里奇大哥的大大好評。 | content/posts/2019-09-16-catch-up-with-teacher |
 | 2019-09-04 | [轉職工程師日記]： 2019.09.04-13 開學滿一個月，個人作業 1 Terminal App | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 交完第一個個人作業後，壓力測試差點沒過，還加入了小弟弟們的桌遊團。一轉眼居然已經開學一個月了！ | content/posts/2019-09-04-first-personal-project |
 | 2019-08-27 | [轉職工程師日記]： 2019.08.27-09.01 第二週，跟不上高手的腳步 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 第一個大作業的說明加評分標準就有五千多字，全班聽到快發瘋，我也開始跟不上高手的腳步了。 | content/posts/2019-08-27-bang-bang-bang |
-| 2019-08-19 | [轉職工程師日記]：2019.08.19–23 開學典禮與第一週，I 人的生存挑戰 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | 程式訓練營開學第一週！從手忙腳亂安裝軟體、Kahoot 挑戰到被迫午休社交，身為 I 人的我努力活過了第一個週五。 | content/posts/2019-08-19-coding-bootcamp-orientation |
+| 2019-08-19 | [轉職工程師日記]：2019.08.19–23 開學典禮與第一週，I 人的生存挑戰 | 轉職工程師日記 · 系列:轉職工程師日記 | 程式訓練營, Coding Bootcamp | Coding Bootcamp 開學第一週！從手忙腳亂安裝軟體、Kahoot 挑戰到被迫午休社交，身為 I 人的我努力活過了第一個週五。 | content/posts/2019-08-19-coding-bootcamp-orientation |
 | 2018-01-02 | 澳洲雲端架構師 EC 文章列表 | EC |  | EC 的文章總整理：依主題整理澳洲職場、工程師轉職、雲端證照、履歷與面試技巧、澳洲生活、旅行紀錄與 FIRE 理財等文章，方便你快速找到需要的內容。 | content/posts/2018-01-02-ec-post-list |
 | 2018-01-01 | 大家好，我是 EC | EC | 轉職工程師, 澳洲移民 | 從台灣英文系到成功移民澳洲、轉職成為 Amazon 與微軟的雲端架構師 - EC 的完整職涯故事分享 | content/posts/2018-01-01-iam-ec |

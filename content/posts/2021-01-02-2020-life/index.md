@@ -1,6 +1,6 @@
 ---
 title: "2020 年澳洲生活回顧"
-description: "2020 年讀完程式訓練營，在疫情中找工作屢屢碰壁，沒想到隨手一投的 AWS 居然錄取了！"
+description: "2020 年讀完 Coding Bootcamp，在疫情中找工作屢屢碰壁，沒想到隨手一投的 AWS 居然錄取了！"
 date: 2021-01-02
 slug: "2021-01-02-2020-life"
 cover:

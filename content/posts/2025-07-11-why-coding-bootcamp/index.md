@@ -1,6 +1,6 @@
 ---
 title: "轉職 IT 不踩雷：文組轉職工程師的 Coding Bootcamp 挑選指南"
-description: "程式訓練營（coding bootcamp）挑選指南：轉職方式比較、選學校前要問自己的 6 個問題，以及入學前一定要問的 12 個問題。"
+description: "Coding Bootcamp 挑選指南：轉職方式比較、選學校前要問自己的 6 個問題，以及入學前一定要問的 12 個問題。"
 date: 2025-07-11
 slug: "2025-07-11-why-coding-bootcamp"
 cover:

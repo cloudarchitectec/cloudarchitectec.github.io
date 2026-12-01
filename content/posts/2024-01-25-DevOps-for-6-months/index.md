@@ -21,7 +21,7 @@ tags: ["薪資", "DevOps 工程師"]
 
   * 大學學歷：政大英文系
   * 移民澳洲後在會計師執業協會擔任會計移民資格審核師 (Accounting Migration Assessor)
-  * 裸辭去讀了六個月的程式訓練營 (coding bootcamp)
+  * 裸辭去讀了六個月的 coding bootcamp
   * 成功轉職科技業，進入 Amazon Web Services (AWS) 擔任 Professional Services Cloud Architect (簡單來說就是 AWS Technical Consultant)
   * 之後跳槽到微軟擔任雲端架構師 (Azure Solution Architect)
   * 2023 年突然覺得我還是應該要追求自己想當工程師的夢想，於是在沒什麼相關領域知識的背景下再度轉職成 DevOps Platform Engineer XD

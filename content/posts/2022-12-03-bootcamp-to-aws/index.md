@@ -1,6 +1,6 @@
 ---
 title: "文組轉職澳洲 IT 工程師，我靠 Coding Bootcamp 進了 Amazon 當工程師！"
-description: "英文系畢業、31 歲才在澳洲決定轉職，我靠六個月的程式訓練營（coding bootcamp）進了 Amazon 當工程師！"
+description: "英文系畢業、31 歲才在澳洲決定轉職，我靠六個月的 Coding Bootcamp 進了 Amazon 當工程師！"
 date: 2022-12-03
 slug: "2022-12-03-bootcamp-to-aws"
 cover:
