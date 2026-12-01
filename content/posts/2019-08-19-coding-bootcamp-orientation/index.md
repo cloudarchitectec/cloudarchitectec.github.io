@@ -4,7 +4,7 @@ title: "[轉職工程師日記]：2019.08.19–23 開學典禮與第一週，I �
 date: 2019-08-19
 slug: "2019-08-19-coding-bootcamp-orientation"
 aliases: ["/posts/2019-08-20-the-real-game-begins/", "/posts/2019-08-21-im-feeling-it/", "/posts/2019-08-22-embracing-the-aussie-values/", "/posts/2019-08-23-survived-the-1st-week/"]
-description: "Coding Bootcamp 開學第一週！從手忙腳亂安裝軟體、Kahoot 挑戰到被迫午休社交，身為 I 人的我努力活過了第一個週五。"
+description: "Coding Bootcamp 開學第一週！從手忙腳亂安裝軟體、Kahoot! 挑戰到被迫午休社交，身為 I 人的我努力活過了第一個週五。"
 cover:
   image: "images/JChRnikx0tM-unsplash.jpg"
   alt: "寫滿名字的彩色名牌紙卡"
@@ -221,9 +221,9 @@ episodeseries: ["轉職工程師日記"]
 後來我才發現葛瑞老師除了寫程式的能力很強、自學能力很強，他其實也很擅長教學！葛瑞老師從 bootcamp 離職後，先是去了 Canva，後來也進了 Amazon 當 AWS Training and Certification Technical Trainer，真心是很強！
 {{< /future-ec >}}
 
-### Kahoot 挑戰
+### Kahoot! 挑戰
 
-結束後我們用一個叫 Kahoot 的軟體，一起玩搶答遊戲！
+結束後我們用一個叫 Kahoot! 的軟體，一起玩搶答遊戲！
 
 遊戲有點像百萬大富翁一樣，題目跟選項在大螢幕上，每個人在自己的電腦上點選正確的解答（四選一）。
 
