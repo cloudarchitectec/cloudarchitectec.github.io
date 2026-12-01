@@ -90,7 +90,7 @@ episodeseries: ["轉職工程師日記"]
 
 我說：「對啊～我每天都來上課，但我都快覺得自己要跟不上了 😭」
 
-今天我已經開始深深懷疑：「Am I too stupid to become developer?（我是不是太笨了，根本沒辦法成為一個工程師？）」
+今天我已經開始深深懷疑：「Am I too stupid to become a developer?（我是不是太笨了，根本沒辦法成為一個工程師？）」
 
 最近上課的難度已經難出一個新高度了！！！
 

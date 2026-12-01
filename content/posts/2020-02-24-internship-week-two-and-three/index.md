@@ -113,14 +113,9 @@ D 先生還跟我們說，現在你們跟 Angular 比較熟了，你們可以�
 
 總之問題大致如下：
 
-- ·       How was last week?
-- ·       What did you do well last week? What didn’t
-
-you do well last week?
-
-- ·       What did we (Mr. M & D) do well last
-
-week? What didn’t we do well last week?
+- How was last week?
+- What did you do well last week? What didn’t you do well last week?
+- What did we (Mr. M & D) do well last week? What didn’t we do well last week?
 
 這些問題到底要怎麼答哈哈哈！我根本都在隨便亂答，第一題我講說：「我是金魚腦，根本想不起來我們上週做了什麼XDDD」
 

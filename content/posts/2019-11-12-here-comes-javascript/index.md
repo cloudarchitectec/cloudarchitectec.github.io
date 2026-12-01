@@ -37,12 +37,12 @@ Rails 專案結束後，我們就正式開始學習鼎鼎大名的 JavaScript �
 
 ## 2019.11.13｜CS Fun Review Is Fun
 
-今天下午我們繼續複習數學課，解題解到一半，無俚頭的天使小哥就突然問台上的助教說：「我很好奇你的實習經驗怎麼樣？(I’m curious, how was your internship?)」然後全班整個大爆笑，連助教在台上都是先被嚇到，然後一邊狂笑，一邊還是稍微回答了一下（大家都很習慣天使小哥突如其來的無俚頭發問了XDDD）
+今天下午我們繼續複習數學課，解題解到一半，無俚頭的天使小哥就突然問台上的助教說：「我很好奇你的實習經驗怎麼樣？（I’m curious, how was your internship?）」然後全班整個大爆笑，連助教在台上都是先被嚇到，然後一邊狂笑，一邊還是稍微回答了一下（大家都很習慣天使小哥突如其來的無俚頭發問了XDDD）
 
 接著講到一半我有點沒聽懂，所以我就問了旁邊的里奇大哥，里奇大哥說：「這個就是 from row to column」（但是他意外把 row 發音成 Rome），然後前面的無俚頭天使小哥就轉過來對我們說：
 
 > **天使小哥**：「我很好奇羅馬人都是怎樣的人？」  
-> *How’s people in Rome like?*
+> *What are people in Rome like?*
 >
 > **里奇大哥**（立馬淡淡地回）：「喔～他們會殺死問題太多的人。」  
 > *Oh, they kill people who ask too many questions.*

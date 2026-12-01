@@ -26,9 +26,17 @@ episodeseries: ["轉職工程師日記"]
 
 我決定先搞定我的個人 app 的程式，因為寫程式是我最沒信心的部分，但奈拉吉大哥決定先做文件的部分（今天奈拉吉大哥坐我旁邊，我等於被他跟馬克夾在中間XD）
 
-奈拉吉大哥打了幾個字之後，突然對我說：「EC 我覺得你的溝通能力這麼強，這些說明文件的部分對你來說應該是輕而易舉吧？不像我，我真的很不會處理文書作業的部分（EC I feel like you must be so good at communication!!! You can definitely tackle these documentation stuffs with an ease… not like me, I’m so bad at communication!!!）」
+奈拉吉大哥打了幾個字之後，突然對我說：
 
-我回他說：「……你知道我為什麼想要轉職成工程師嗎？因為我最討厭與人『溝通』了，我根本不喜歡跟人類說話，我甚至也不是很喜歡人類……我還寧願跟機器人對話！(do you know why I decided to become a developer? Coz I hate communication! I actually don’t like to talk to human beings. And tbh I don’t like human beings at all. I’d rather deal with robots!)」
+「EC 我覺得你的溝通能力這麼強，這些說明文件的部分對你來說應該是輕而易舉吧？不像我，我真的很不會處理文書作業的部分」
+
+> EC, I feel like you must be so good at communication!!! You can definitely tackle this documentation stuff with ease… Not like me, I’m so bad at communication!!!
+
+我回他說：
+
+「……你知道我為什麼想要轉職成工程師嗎？因為我最討厭與人『溝通』了，我根本不喜歡跟人類說話，我甚至也不是很喜歡人類……我還寧願跟機器人對話！」
+
+> Do you know why I decided to become a developer? Coz I hate communication! I actually don’t like talking to human beings. And tbh I don’t like human beings at all. I’d rather deal with robots!
 
 結果我話一說完，不只是奈拉吉大哥跟我旁邊的馬克笑了，身後的偉恩大哥也笑了，連坐在教室前面兩排的所有小弟弟們（大概有 4–6 個人）都噗哧一笑或是身體抖動了一下（我坐在教室第三排）！！！
 
@@ -54,7 +62,7 @@ episodeseries: ["轉職工程師日記"]
 
 今天我又聽到同樣的對話，坐在偉恩大哥旁邊（=我後面）的艾力克斯小弟說：「我本來想說去找 EC 測試一下我的小程式，結果我都還沒去找她，我剛剛自己改了一個小東西然後我的小程式就掛了 LOL」
 
-我的新稱號就決定是「小程式破壞者 EC (EC the Breaker)」了 😆
+我的新稱號就決定是「小程式破壞者 EC（EC the Breaker）」了 😆
 
 ## 2019.09.04
 
@@ -232,7 +240,7 @@ episodeseries: ["轉職工程師日記"]
 
 今天在台上發表時，我講十二生肖的故事講到一半……
 
-突然我的 Slack 訊息整個彈到大螢幕上，原來是我們轉兼職的奈拉吉大哥傳訊息跟我說：「EC 祝你今天發表順利～（EC~ Good luck to your presentation today）」！！！
+突然我的 Slack 訊息整個彈到大螢幕上，原來是我們轉兼職的奈拉吉大哥傳訊息跟我說：「EC 祝你今天發表順利～（EC~ Good luck with your presentation today）」！！！
 
 前面說過我們一人只有五分鐘發表，要有多巧才能讓奈拉吉大哥剛好在我發表時祝我發表一切順利XDDD（好險他沒傳什麼私人訊息給我，不然整個當場被全班看光XDD）
 

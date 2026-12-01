@@ -75,11 +75,9 @@ episodeseries: ["轉職工程師日記"]
 
 結果居然就成功了XDDDDDDDD
 
-馬克立馬說：「EC~
+馬克立馬說：「EC~ 你看，我就知道你靠得住！！！（I know I can count on you!）」
 
-你看，我就知道你靠得住！！！
-
-(I know I can count on you!)」我心想，這難道不就是解決所有 IT 問題的終極絕招嗎？
+我心想，這難道不就是解決所有 IT 問題的終極絕招嗎？
 
 關掉重開哈哈哈哈哈～
 
