@@ -1,6 +1,7 @@
 {{- $page := . -}}
-{{- $cat := index .Params.categories 0 -}}
-{{- if $cat -}}
+{{- $cat := "" -}}
+{{- with .Params.categories }}{{ $cat = index . 0 }}{{ end -}}
+{{- if or $cat .Params.episodeseries -}}
   {{- $pool := where site.RegularPages "Type" "posts" -}}
   {{- $pool = where $pool "Draft" false -}}
   {{- /* Same-series posts are already listed by series_nav. */ -}}
@@ -8,7 +9,8 @@
     {{- $pool = complement (where $pool "Params.episodeseries" "intersect" .) $pool -}}
   {{- end -}}
   {{- /* Tag/category matches first, then the newest posts in the same category. */ -}}
-  {{- $newest := (where $pool "Params.categories" "intersect" (slice $cat)).ByDate.Reverse -}}
+  {{- $newest := slice -}}
+  {{- if $cat }}{{ $newest = (where $pool "Params.categories" "intersect" (slice $cat)).ByDate.Reverse }}{{ end -}}
   {{- $candidates := ($pool.Related $page) | append $newest -}}
   {{- $related := slice -}}
   {{- $seenLinks := slice -}}
@@ -32,11 +34,11 @@
     <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
     {{- end }}
   </ul>
-  {{- with index ($page.GetTerms "categories") 0 }}
+  {{- with $page.GetTerms "categories" }}{{ with index . 0 }}
   {{- if not (in (site.Data.categories.meta | default slice) .LinkTitle) }}
   <p class="related-posts-more"><a href="{{ .RelPermalink }}">更多「{{ .LinkTitle }}」文章 →</a></p>
   {{- end }}
-  {{- end }}
+  {{- end }}{{ end }}
 </nav>
   {{- end -}}
 {{- end -}}

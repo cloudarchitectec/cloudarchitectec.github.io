@@ -250,6 +250,7 @@ def protect_regions(body: str) -> tuple[str, list[str], list[str]]:
     out = mask(r"!\[[^\]]*\]\([^)]+\)", "image markdown", out)
     out = mask(r"\[[^\]]*\]\([^)]+\)", "link (url preserved)", out)
     out = mask(r"https?://[^\s)>\]]+", "URL", out)
+    out = mask(r"(?<!~)~~(?=[^\s~])[^~\n]*?(?<=[^\s~])~~(?!~)", "strikethrough", out)
     return out, regions, labels
 
 
@@ -387,7 +388,7 @@ def _needs_cjk_latin_space(left: str, right: str) -> bool:
 def apply_currency_zh(text: str, fix: bool, changes: list[Change]) -> str:
     """Convert ISO currency codes to Chinese names; normalise 約台幣 → 約 X 台幣."""
     twd_patterns: list[tuple[str, str]] = [
-        (r"（約台幣\s*\$?([^）]+)）", r"（約 \1 台幣）"),
+        (r"（約台幣\s*\$?([^）]+)）", r"(約 \1 台幣)"),
         (r"\(約台幣\s*\$?([^)]+)\)", r"(約 \1 台幣)"),
         (r"約台幣\s*\$?([\d,]+(?:\.\d+)?(?:\s*萬(?:\s*[\d]+)?)?)", r"約 \1 台幣"),
         (r"\$([\d,]+(?:\.\d+)?)\s*台幣", r"\1 台幣"),
@@ -755,6 +756,115 @@ def apply_zh_fixes(text: str, fix: bool, changes: list[Change]) -> str:
     return text
 
 
+# Chinese text takes full-width punctuation; English text keeps half-width.
+ZH_CONTEXT = r"[\u3400-\u9fff「」『』（）！？，。：；、～⋯]"
+ZH_CHAR = r"[\u3400-\u9fff]"
+HALF_TO_FULL = {"!": "！", "?": "？", ",": "，", ":": "：", ";": "；"}
+ZH_PUNCT_RULES: list[tuple[re.Pattern[str], object]] = [
+    # 好棒! / 真的嗎 ? / 然後, 我 / 轉職 : 就讀 / 這樣; 那樣
+    (
+        re.compile(rf"(?<={ZH_CONTEXT})[ \t]*([!?]+|[,;]|:(?!//))(?:[ \t]+(?={ZH_CONTEXT}))?"),
+        lambda m: "".join(HALF_TO_FULL[c] for c in m.group(1)),
+    ),
+    # No space after full-width punctuation: 證照： AZ-305 → 證照：AZ-305
+    (re.compile(r"(?<=[！？，：；])[ \t]+(?=[A-Za-z0-9(\[「『$\x00])"), lambda m: ""),
+    # 好吃~ / OK~ 換你了 / 0.5~1 小時 → ～, dropping the space after it
+    (
+        re.compile(
+            rf"(?:(?<={ZH_CONTEXT}|[\u2600-\u27bf\U0001f000-\U0001faff])~+"
+            rf"|(?<!~)~+(?=[ \t]?{ZH_CHAR})"
+            rf"|(?<=\d)~(?=\d+(?:\.\d+)?[ \t]?{ZH_CHAR}))(?: (?! ))?"
+        ),
+        lambda m: "～" * m.group(0).count("~"),
+    ),
+]
+# A dash between Chinese words should be ——, but - / — may also be a minus sign or
+# a list separator, so these are reported for review rather than fixed.
+ZH_DASH_RE = re.compile(rf"(?<={ZH_CONTEXT})[ \t]*(?:--|(?<!—)—(?!—)|[–―－])[ \t]*(?={ZH_CONTEXT})")
+
+
+def apply_zh_punctuation(text: str, fix: bool, changes: list[Change]) -> str:
+    """Use full-width !?,:;～ in Chinese text; English text keeps half-width."""
+    lines = text.split("\n")
+    for i, line in enumerate(lines):
+        new_line = line
+        for regex, repl in ZH_PUNCT_RULES:
+            new_line = regex.sub(repl, new_line)  # type: ignore[arg-type]
+        if new_line != line:
+            changes.append(
+                Change(line=i + 1, before=line.strip()[:80], after=new_line.strip()[:80], lang="zh", applied=fix)
+            )
+            if fix:
+                lines[i] = new_line
+    return "\n".join(lines)
+
+
+# Parentheses are always half-width. Outside them goes one space, except next to
+# Chinese punctuation, an emoji or an XD/QAQ emoticon; no spaces inside them.
+ZH_PUNCT_CHARS = "，。、；：？！「」『』《》〈〉【】⋯…～—·“”‘’"
+EMOJI_RE = re.compile(r"[\u2600-\u27bf\U0001f000-\U0001faff]")
+NEEDS_SPACE_RE = re.compile(r"[\u3400-\u9fffA-Za-z0-9]")
+EMOTICON_END_RE = re.compile(r"(?:X+D+|QAQ)$")
+EMOTICON_START_RE = re.compile(r"^(?:X+D+|QAQ)(?![A-Za-z])")
+
+
+def _is_no_space_neighbour(ch: str) -> bool:
+    return ch in ZH_PUNCT_CHARS or bool(EMOJI_RE.match(ch))
+
+
+def style_parentheses(line: str) -> str:
+    line = line.replace("（", "(").replace("）", ")")
+    line = re.sub(r"\([ \t]+", "(", line)
+    line = re.sub(r"(?<=\S)[ \t]+\)", ")", line)
+
+    def before(m: re.Match[str]) -> str:
+        prev = line[: m.start()]
+        left = prev[-1:]
+        if not left:
+            return m.group(0)
+        if _is_no_space_neighbour(left) or EMOTICON_END_RE.search(prev):
+            return "("
+        if NEEDS_SPACE_RE.match(left):
+            return " ("
+        return m.group(0)
+
+    line = re.sub(r"([ \t]*)\(", before, line)
+
+    def after(m: re.Match[str]) -> str:
+        rest = line[m.end():]
+        right = rest[:1]
+        if not right:
+            return ")"
+        if _is_no_space_neighbour(right) or EMOTICON_START_RE.match(rest):
+            return ")"
+        if NEEDS_SPACE_RE.match(right):
+            return ") "
+        return m.group(0)
+
+    line = re.sub(r"\)[ \t]*", after, line)
+    return line
+
+
+def apply_paren_style(text: str, fix: bool, changes: list[Change]) -> str:
+    lines = text.split("\n")
+    for i, line in enumerate(lines):
+        new_line = style_parentheses(line)
+        if new_line != line:
+            changes.append(
+                Change(line=i + 1, before=line.strip()[:80], after=new_line.strip()[:80], lang="zh", applied=fix)
+            )
+            if fix:
+                lines[i] = new_line
+    return "\n".join(lines)
+
+
+def find_zh_dash_flags(text: str) -> list[Flag]:
+    return [
+        Flag(line=line_number_at(text, m.start()), text=m.group(0).strip(), reason="Chinese dash should be —— (or a minus sign?)", lang="zh")
+        for m in ZH_DASH_RE.finditer(text)
+    ]
+
+
 BOLD_SPAN_RE = re.compile(r"\*\*([^*\n]+)\*\*")  # never span lines: stray ** would swallow paragraphs
 
 
@@ -919,12 +1029,15 @@ def process_file(path: Path, fix: bool) -> FileResult:
     new_masked = apply_ae_be(new_masked, fix=fix, changes=changes)
     new_masked = apply_zh_fixes(new_masked, fix=fix, changes=changes)
     new_masked = apply_currency_zh(new_masked, fix=fix, changes=changes)
+    new_masked = apply_zh_punctuation(new_masked, fix=fix, changes=changes)
     new_masked = apply_cjk_latin_spacing(new_masked, fix=fix, changes=changes)
     new_masked = apply_zh_fixes_after_spacing(new_masked, fix=fix, changes=changes)
     new_masked = apply_chinese_amount_format(new_masked, fix=fix, changes=changes)
+    new_masked = apply_paren_style(new_masked, fix=fix, changes=changes)
     flags: list[Flag] = []
     new_masked = apply_emphasis_hygiene(new_masked, fix=fix, changes=changes, flags=flags)
     flags.extend(find_flags(new_masked))
+    flags.extend(find_zh_dash_flags(new_masked))
 
     new_body = restore_regions(new_masked, regions)
     new_content = fm + new_body

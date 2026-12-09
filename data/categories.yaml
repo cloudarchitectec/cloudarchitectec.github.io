@@ -1,19 +1,31 @@
 # Single source of truth for blog categories.
 #
 # order: display sequence on the ec-post-list page (categorized-posts shortcode)
+# home_hidden: left out of the homepage category links
+# uncategorised_series: episode series whose posts carry no category; the
+#   post-list page links each series directly
 # meta: allowed in front matter but hidden from the post-list page (e.g. EC)
 # consultation_cta: categories whose post footer shows the 職涯諮詢 nudge
 #   instead of the coffee one
+# consultation_cta_series: series whose posts show the same nudge
 
 order:
+  - 澳洲求職
   - 澳洲職場
   - 投資理財
   - 旅行紀錄
   - 澳洲生活
+
+home_hidden: []
+
+uncategorised_series:
   - 轉職工程師日記
 
 consultation_cta:
+  - 澳洲求職
   - 澳洲職場
+
+consultation_cta_series:
   - 轉職工程師日記
 
 meta:

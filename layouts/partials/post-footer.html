@@ -3,6 +3,10 @@
 {{- range .Params.categories }}
 {{- if in $careerCats . }}{{ $isCareer = true }}{{ end }}
 {{- end }}
+{{- $careerSeries := site.Data.categories.consultation_cta_series | default slice }}
+{{- range .Params.episodeseries }}
+{{- if in $careerSeries . }}{{ $isCareer = true }}{{ end }}
+{{- end }}
 <div class="post-nudges">
   {{- if $isCareer }}
   {{- with site.Data.portfolio.consultation_link.zh }}

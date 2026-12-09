@@ -45,6 +45,7 @@ def test_valid_published_post_passes_all_core_rules():
         (GOOD_POST.replace('title: "Test post"\n', ""), "test-slug", "title"),
         (GOOD_POST, "wrong-slug", "slug must match"),
         (GOOD_POST.replace('categories: ["澳洲職場"]\n', ""), "test-slug", "categories"),
+        (GOOD_POST.replace('categories: ["澳洲職場"]', 'categories: ["澳洲職場"]\nepisodeseries: ["轉職工程師日記"]'), "test-slug", "must not set categories"),
         (wrap('title: "Published"\ndate: 2025-01-01\nslug: "published"'), "published", "cover.image"),
         (GOOD_POST.replace("date: 2025-01-01", "date: 2026-12-01"), "test-slug", "description"),
         (

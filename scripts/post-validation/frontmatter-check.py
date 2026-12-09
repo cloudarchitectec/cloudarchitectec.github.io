@@ -52,6 +52,7 @@ def _load_categories_registry():
 
 _categories = _load_categories_registry()
 ALLOWED_CATEGORIES = _categories.load_allowed_categories()
+UNCATEGORISED_SERIES = _categories.load_uncategorised_series()
 _tags_registry = _load_script_module("tags_registry")
 APPROVED_TAGS, TAG_SYNONYMS = _tags_registry.load_registry()
 SERIES_NAMES = set(_load_script_module("episodeseries_registry").load_series_list())
@@ -106,6 +107,14 @@ def get_fm_episodeseries(fm: str) -> list[str]:
 def check_categories(fm: str) -> list[str]:
     errors: list[str] = []
     categories = get_fm_categories(fm)
+    series = UNCATEGORISED_SERIES.intersection(get_fm_episodeseries(fm))
+    if series:
+        if categories:
+            errors.append(
+                f"posts in the {next(iter(series))!r} series must not set categories "
+                "(the series page replaces the category)"
+            )
+        return errors
     if not categories:
         errors.append(
             "required front matter missing: categories "

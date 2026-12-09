@@ -3,6 +3,7 @@
   <nav class="home-nav" aria-label="文章分類">
     {{- range site.Data.categories.order }}
     {{- $cat := . }}
+    {{- if in (site.Data.categories.home_hidden | default slice) $cat }}{{ continue }}{{ end }}
     <a href="/categories/{{ $cat | urlize }}/" class="home-nav-item">
       {{- partial "category_icon.html" $cat }}
       <span>{{ $cat }}</span>

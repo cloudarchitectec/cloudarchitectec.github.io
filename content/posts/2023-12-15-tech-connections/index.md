@@ -1,17 +1,17 @@
 ---
-title: "澳洲求職必勝法則：利用 Tech Meet-ups 增加工作人脈、經營職場品牌，提高錄取機率!"
-description: "在澳洲找科技業工作，可以多參加科技聚會（tech meet-ups）！整理我在雪梨、布里斯本和坎培拉參加過的聚會。"
+title: "澳洲求職必勝法則：利用 Tech Meet-ups 增加工作人脈、經營職場品牌，提高錄取機率！"
+description: "在澳洲找科技業工作，可以多參加科技聚會 (tech meet-ups)！整理我在雪梨、布里斯本和坎培拉參加過的聚會。"
 date: 2023-12-15
 slug: "2023-12-15-tech-connections"
 cover:
   image: "images/medium-0*M-Nsha3Kr5GQFhi_.jpg"
-  alt: "澳洲求職必勝法則：利用 Tech Meet-ups 增加工作人脈、經營職場品牌，提高錄取機率!"
+  alt: "澳洲求職必勝法則：利用 Tech Meet-ups 增加工作人脈、經營職場品牌，提高錄取機率！"
   credit:
     photographer: "Kenny Eliason"
     photographer_url: "https://unsplash.com/@neonbrand"
     photo_url: "https://unsplash.com"
 images: ['images/medium-0*M-Nsha3Kr5GQFhi_.jpg', 'images/medium-1*cUxo55MxD-zjIxzSzIHw8Q.png', 'images/medium-1*Mf2_XB6J4I6s3JQg-WUjRA.png', 'images/medium-1*Tas7j8ZA1GVKhLmMkeUUKw.png', 'images/medium-1*vNUhERllI0LNMPp4aa6hFQ.png', 'images/medium-1*sFJD3jQZURveaRmypOKonQ.png', 'images/medium-1*TYCUwHvFWpXFnzR1ett3rA.png', 'images/medium-1*9jJ12WPnePR-vuJ_IF3HTg.png', 'images/medium-1*WnBcHvtXznF5SCPBr-wFrA.png', 'images/medium-1*Ts4-MJD68Kw2BzNl2z11lQ.png', 'images/medium-0*TozX87zgUY3ia-IV.jpg.jpg', 'images/medium-1*owy9aRx6zJK_mHlUZiVlsA.png', 'images/medium-1*SF8Npxo4g2o6puU29vjyNQ.png']
-categories: ["澳洲職場"]
+categories: ["澳洲求職"]
 tags: ["科技業", "職涯"]
 episodeseries: ["澳洲求職必勝法則"]
 ---
@@ -30,7 +30,7 @@ Meetup 通常會提供食物 (大多是披薩) 以及酒水 (啤酒汽水等等)
 
 ![Muses Code JS meetup 群組頁面](images/medium-1*Mf2_XB6J4I6s3JQg-WUjRA.png)
 
-介紹：如果你是一個在科技界工作的女性或其他性別認同 (LGBTQ+) 的人，想要學習寫程式卻不知從何開始？或者你已經會寫程式了，但想要更深入地學習 JavaScript 和 Node? 想要擴大人脈，結識有共同興趣的新朋友嗎? 那麼這個群組正適合你。我們舉辦技術以及非技術工作坊，以協助你在 IT 職業生涯中成長，同時也幫助初學者踏入科技領域。
+介紹：如果你是一個在科技界工作的女性或其他性別認同 (LGBTQ+) 的人，想要學習寫程式卻不知從何開始？或者你已經會寫程式了，但想要更深入地學習 JavaScript 和 Node? 想要擴大人脈，結識有共同興趣的新朋友嗎？那麼這個群組正適合你。我們舉辦技術以及非技術工作坊，以協助你在 IT 職業生涯中成長，同時也幫助初學者踏入科技領域。
 
 心得：算是我參加過最多次的 meetups，他們會不定期舉辦一整天的 JavaScript/Node 相關的 workshops，活動非常有趣，而且參與的人通常也滿多的。我有一次還自願成為 workshop mentor，協助 workshop 參與者解決學習寫程式上的問題，我覺得非常有意義。
 
@@ -82,9 +82,9 @@ Meetup 通常會提供食物 (大多是披薩) 以及酒水 (啤酒汽水等等)
 
 介紹：歡迎加入 Brisbane AWS 用戶群組！ 我們每個月舉辦的 AWS Meetup 活動將為您敞開學習雲端技術的大門。Brisbane AWS 用戶群組是一個由 IT 專業人員、商業人士、創新者和企業家組成的社群，我們對 Amazon Web Services 抱有極大的熱情。AWS 不斷挑戰我們以不同的方式來思考我們的工作，讓我們更大膽、更靈活、更有創造力。
 
-心得：前前東家 AWS (Amazon Web Services) 布里斯本辦的 meet up 團體。活動通常是在布里斯本 AWS 辦公室進行，主題大多都是跟 AWS 雲端技術相關。辦公室位於市中心 30 樓，風景很好。因為公司大、活動經費多，我上次去覺得食物好吃 (是廚師外燴，而不像一般活動都只是訂披薩而已)，布里斯本 AWS 辦公室還有特殊的 beer tap （中文我不會說，但請看以下示意圖）。這個是布里斯本辦公室特有的，有機會去的人一定要體驗看看XD 就當作免費去參觀 AWS 辦公室也值得XD
+心得：前前東家 AWS (Amazon Web Services) 布里斯本辦的 meet up 團體。活動通常是在布里斯本 AWS 辦公室進行，主題大多都是跟 AWS 雲端技術相關。辦公室位於市中心 30 樓，風景很好。因為公司大、活動經費多，我上次去覺得食物好吃 (是廚師外燴，而不像一般活動都只是訂披薩而已)，布里斯本 AWS 辦公室還有特殊的 beer tap (中文我不會說，但請看以下示意圖)。這個是布里斯本辦公室特有的，有機會去的人一定要體驗看看XD 就當作免費去參觀 AWS 辦公室也值得XD
 
-![酒吧啤酒龍頭（beer tap）示意圖](images/medium-0*TozX87zgUY3ia-IV.jpg.jpg "beer tap 示意圖，圖片來源：<https://englishlive.ef.com/zh-tw/blog/english-in-the-real-world/bar-pub/>")
+![酒吧啤酒龍頭 (beer tap) 示意圖](images/medium-0*TozX87zgUY3ia-IV.jpg.jpg "beer tap 示意圖，圖片來源：<https://englishlive.ef.com/zh-tw/blog/english-in-the-real-world/bar-pub/>")
 
 另外因為是 AWS 舉辦的活動，所以去那邊可以認識很多在 AWS 工作的人，不失為一個更加了解 AWS 的方式。
 
@@ -92,9 +92,9 @@ Meetup 通常會提供食物 (大多是披薩) 以及酒水 (啤酒汽水等等)
 
 ![Brisbane Azure User Group meetup 群組頁面](images/medium-1*owy9aRx6zJK_mHlUZiVlsA.png)
 
-介紹：此社群旨在代表昆士蘭地區迅速增長的 Azure 社群，為大家提供一個聚會、學習、討論和探索 Microsoft Azure 平台的場所。聚會定於每月的第二個星期三晚上（6–8pm）舉行，地點將設在微軟布里斯本辦公室。大多數聚會將包括較短的技術分享和較長的深度技術會議，使我們有機會定期深入研究 Microsoft Azure 平台。
+介紹：此社群旨在代表昆士蘭地區迅速增長的 Azure 社群，為大家提供一個聚會、學習、討論和探索 Microsoft Azure 平台的場所。聚會定於每月的第二個星期三晚上 (6–8pm) 舉行，地點將設在微軟布里斯本辦公室。大多數聚會將包括較短的技術分享和較長的深度技術會議，使我們有機會定期深入研究 Microsoft Azure 平台。
 
-心得：介紹完前前東家就不能不介紹一下前東家微軟的 meet up 團體，基本上跟 AWS 類似，主題圍繞在 Azure 雲端技術。舉辦的地點也大多在微軟的布里斯本辦公室，因為微軟的布里斯本辦公室規模很小，所以辦公室本身不太值得期待，食物就是一般的披薩，酒還要從鎖上辦公室儲物間廚房拿出來XDD (辦公室本身不值得參觀，比一些小公司都不如XD) 不過一樣可以遇到很多微軟的員工，也是一個 networking 的好機會。
+心得：介紹完前前東家就不能不介紹一下前東家微軟的 meet up 團體，基本上跟 AWS 類似，主題圍繞在 Azure 雲端技術。舉辦的地點也大多在微軟的布里斯本辦公室，因為微軟的布里斯本辦公室規模很小，所以辦公室本身不太值得期待，食物就是一般的披薩，酒還要從鎖上辦公室儲物間廚房拿出來XDD(辦公室本身不值得參觀，比一些小公司都不如XD) 不過一樣可以遇到很多微軟的員工，也是一個 networking 的好機會。
 
 ### 坎培拉
 

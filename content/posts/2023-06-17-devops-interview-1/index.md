@@ -12,7 +12,7 @@ cover:
     photographer_url: "https://unsplash.com/@altumcode"
     photo_url: "https://unsplash.com"
 images: ['images/medium-0*QVp3aout5pRymdfN.jpg', 'images/medium-1*6nycs2is5wewr0ctsxJjcg.png']
-categories: ["澳洲職場"]
+categories: ["澳洲求職"]
 tags: ["DevOps 工程師", "澳洲面試心得"]
 episodeseries: ["DevOps 面試紀錄"]
 ---
@@ -21,7 +21,7 @@ episodeseries: ["DevOps 面試紀錄"]
 
 **對我來說，這是一場接近滿分的面試體驗！滿分！！！**
 
-面試官是 Hiring Manager (HM)，他不僅做了一個完美的開場白，整場面試還問了非常多非常好的問題!!! 
+面試官是 Hiring Manager (HM)，他不僅做了一個完美的開場白，整場面試還問了非常多非常好的問題！！！ 
 
 面試的節奏帶得非常好，我覺得我們好像就是兩個 IT 同行在技術上以及工作風格上進行各式討論，只是他的專長領域是 DevOps 跟團隊管理，我的專長領域是 Cloud Infrastructure 跟 Solution Architecting。
 
@@ -29,9 +29,9 @@ episodeseries: ["DevOps 面試紀錄"]
 
 回答過程中，如果是我缺乏的知識點跟不足的地方，我也會直接說：「這個東西我只懂概念上怎麼設計解決方案，但我沒有親自動手做過，這也是我為什麼想要加入這個職位的原因，因為這就是我想要學的技能、也是我未來職涯想要前往的方向！」
 
-在我提問的環節，我也是直接把訴求表明出來，例如我問了我最近面試最熱愛的問題「What kind of onboarding support will you provided to new starters? (你們將為新進員工提供什麼樣的新進員工訓練？)」可惜這場面試是在 [Huli](https://medium.com/u/f1fb3e40dc37) 大大的指點之前，不然我肯定會用更具體的問法來表達!!! 
+在我提問的環節，我也是直接把訴求表明出來，例如我問了我最近面試最熱愛的問題「What kind of onboarding support will you provided to new starters? (你們將為新進員工提供什麼樣的新進員工訓練？)」可惜這場面試是在 [Huli](https://medium.com/u/f1fb3e40dc37) 大大的指點之前，不然我肯定會用更具體的問法來表達！！！ 
 
-關於 Huli 大大的建議，請看這裡:
+關於 Huli 大大的建議，請看這裡：
 
 ![DevOps面試準備過程圖表](images/medium-1*6nycs2is5wewr0ctsxJjcg.png)
 
@@ -47,13 +47,13 @@ episodeseries: ["DevOps 面試紀錄"]
 
 ### 面試問題與流程
 
-以下是面試問題與流程的分享:
+以下是面試問題與流程的分享：
 
-首先 HM 一開始的第一個問題是 "What do you know about our company? (你對我們公司有什麼了解?)"。
+首先 HM 一開始的第一個問題是 "What do you know about our company? (你對我們公司有什麼了解？)"。
 
 我稍微講了一下網路上查到的公司資訊，然後提到了我很喜歡他們公司的核心價值 (respect、integrity、honesty)。接著 HM 順著我的回答就開始針對公司背景、組織架構跟他們的部門做了一個簡單介紹，然後也稍微提及了一下他們的 tech stacks。一切就是如此流暢又自然，既試探了我對公司的了解，我回答後就把話題順暢地接過去，然後讓我也大概了解公司的架構。
 
-接著他問我有沒有什麼問題，於是我問了他 1) DevOps team 跟 Dev teams 的合作關係、2) CI/CD pipeline 的成熟度:
+接著他問我有沒有什麼問題，於是我問了他 1) DevOps team 跟 Dev teams 的合作關係、2) CI/CD pipeline 的成熟度：
 
   * You mentioned there are xx dev squads, are they pretty much using the same technology stacks? Or are they in general very different and your team needs to provide a consolidated solution for them?
   * How do you structure your team to support xx squads?
@@ -65,7 +65,7 @@ episodeseries: ["DevOps 面試紀錄"]
 
 接著他要求我談一談我目前在微軟的職位跟我在 AWS 的經驗，我解釋了一下這兩個職位雖然名稱聽起來很像 (AWS Cloud Architect vs Microsoft Cloud Solution Architect)，也都是做 cloud engineering 的，但其實兩個職務差別非常大，前者是 hands-on technical consultant (cloud engineering/programming)，後者是 solution architecting/technical sales，然後他問我說這兩個職位裡面我偏好哪一個，我說當然是前面那個啦，我想要回到 hands-on engineering role，他回說「很好那看來我們對職位的期許很一致」。
 
-接著他說我們之前已經聊過很多他清單上的問題了，所以那些可以直接跳過(我非常欣賞這種會隨機應變的面試官!!! 有些面試官比較僵化，一定要照本宣科把全部問題都念完，才覺得自己算達成任務，我覺得這種不太有效率XD)。
+接著他說我們之前已經聊過很多他清單上的問題了，所以那些可以直接跳過 (我非常欣賞這種會隨機應變的面試官！！！有些面試官比較僵化，一定要照本宣科把全部問題都念完，才覺得自己算達成任務，我覺得這種不太有效率XD)。
 
 [底下問題我懶得翻譯了，如果有需要的話再留言跟我說XDD]
 

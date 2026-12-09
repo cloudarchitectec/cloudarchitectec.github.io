@@ -12,13 +12,13 @@ cover:
     photographer_url: "https://unsplash.com/@timmossholder"
     photo_url: "https://unsplash.com"
 images: ['images/medium-0*IHdurgjhEtnGcDd7.jpg', 'images/medium-1*ab-E0e6C6ujxJLyl5bsXxw.png', 'images/medium-1*ov3gp1nFnVb4Je8kO3NibA.png', 'images/medium-1*gi-BinpRY4mO2kvLs90O_g.png', 'images/medium-1*xwY7-mOBLFBuG_2VRcytmw.png', 'images/medium-1*zrU3zCTWg77DjfYZMgCz_w.png', 'images/medium-1*EeFYfD0yFl2M8N5-Ue9I3w.png', 'images/medium-1*C4EmZWOgy7LR-yxBI346eA.png', 'images/medium-1*9xpuxyT1cTKIwJC9fhLdQg.png', 'images/medium-1*tB7cdH9T23yCRNJ6KFfAdQ.png', 'images/medium-1*gnswMcSZJJI9ja13c66TtQ.png']
-categories: ["澳洲職場"]
+categories: ["澳洲求職"]
 tags: ["雲端證照", "Azure", "AWS", "微軟", "ChatGPT"]
 
 ---
 
 
-今天要來跟大家分享我更新微軟證照 Microsoft Azure Solutions Architect Expert 的經驗，還有我用 ChatGPT 幫我考 Microsoft Azure Administrator Associate 證照更新考試的心得 (究竟 ChatGPT 有沒有比我聰明呢? XD)，以及微軟 Azure 和 AWS 雲端證照在更新證照規定上的差異。
+今天要來跟大家分享我更新微軟證照 Microsoft Azure Solutions Architect Expert 的經驗，還有我用 ChatGPT 幫我考 Microsoft Azure Administrator Associate 證照更新考試的心得 (究竟 ChatGPT 有沒有比我聰明呢？XD)，以及微軟 Azure 和 AWS 雲端證照在更新證照規定上的差異。
 
 
 在過去三年內我考過了 5 張微軟 Azure 雲端證照以及 6 張 AWS 雲端證照。
@@ -31,13 +31,13 @@ tags: ["雲端證照", "Azure", "AWS", "微軟", "ChatGPT"]
 本文外幣換算台幣的金額以「1 澳幣≈22 台幣」、「1 美元≈32 台幣」粗略換算，方便讀者參考；實際匯率會隨時間變動，請以換匯當時的匯率為準。
 {{< /exchange-note >}}
 
-會考這麼多，一方面是因為我之前在微軟和 AWS 工作，證照費由公司全額補助 (仔細想想賺了大概 2000–3000 澳幣（約 44,000 - 66,000 台幣）的證照費XD)，另一方面可能是因為我那時候剛入行，比較有衝勁，而且還很閒(?)
+會考這麼多，一方面是因為我之前在微軟和 AWS 工作，證照費由公司全額補助 (仔細想想賺了大概 2000–3000 澳幣 (約 44,000 - 66,000 台幣) 的證照費XD)，另一方面可能是因為我那時候剛入行，比較有衝勁，而且還很閒 (?)
 
-現在的我顯然已經失去了那些動力哈哈哈!
+現在的我顯然已經失去了那些動力哈哈哈！
 
 我在離開微軟前，利用微軟的資源預約了其他三場考試，分別為 [HashiCorp Certified: Terraform Associate (003)](https://www.hashicorp.com/certification/terraform-associate)、[Microsoft Azure AI Engineer Associate (AI-102)](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-engineer/)、 [Microsoft DevOps Engineer Expert (AZ-400)](https://learn.microsoft.com/en-us/credentials/certifications/devops-engineer/)，我至今還沒有去考。這幾場考試時間一路被我從八月延到十二月，我現在甚至不排除把他們一路延到明年XDDD
 
-如果想要了解我對雲端證照的看法，以及兩個證照系統的比較，歡迎參考我的這篇文章：[**雲端證照真的會帶領你走向夢想中的工作嗎? AWS 與 Azure 證照的解析**](/posts/2023-02-04-cloud-certs/)
+如果想要了解我對雲端證照的看法，以及兩個證照系統的比較，歡迎參考我的這篇文章：[**雲端證照真的會帶領你走向夢想中的工作嗎？AWS 與 Azure 證照的解析**](/posts/2023-02-04-cloud-certs/)
 
 ### 如何更新微軟 Azure 和 AWS 雲端證照
 
@@ -45,7 +45,7 @@ tags: ["雲端證照", "Azure", "AWS", "微軟", "ChatGPT"]
 
 **就 AWS 證照來說，更新的方法有兩種：**
 
-第一種是直接再參加一次考試，對於考生的時間成本跟經濟成本來說都是一筆不小的支出。以 AWS Solution Architect Associate 為例，重新驗證的成本是 150 美元（約 4,800 台幣） 的測驗費、130 分鐘的考試時間，以及你準備考證所需要的準備時間。
+第一種是直接再參加一次考試，對於考生的時間成本跟經濟成本來說都是一筆不小的支出。以 AWS Solution Architect Associate 為例，重新驗證的成本是 150 美元 (約 4,800 台幣) 的測驗費、130 分鐘的考試時間，以及你準備考證所需要的準備時間。
 
 第二種則是通過更高一級的考試。以 AWS Solution Architect Associate 為例，如果你在證照有效期內通過 AWS Solution Architect Professional，那麼你的 AWS Solution Architect Associate 也就會隨之延長。
 
@@ -65,8 +65,8 @@ tags: ["雲端證照", "Azure", "AWS", "微軟", "ChatGPT"]
 **更新微軟 Azure 雲端的證照方式則簡單得多：**
 
   * 你只需要通過一個線上測驗
-  * 線上測驗是個不計時的開卷考（可以 Google，可以用 ChatGPT），而且還免費！！！
-  * 線上測驗可以重考無數次，聽起來是不是有夠簡單呢？（唯一的規定是：如果考第一次沒有通過，可以立刻再考第二次。不過第二次失敗之後，每次重考需要間隔 24 小時）
+  * 線上測驗是個不計時的開卷考 (可以 Google，可以用 ChatGPT)，而且還免費！！！
+  * 線上測驗可以重考無數次，聽起來是不是有夠簡單呢？(唯一的規定是：如果考第一次沒有通過，可以立刻再考第二次。不過第二次失敗之後，每次重考需要間隔 24 小時)
 
 
 
@@ -76,21 +76,21 @@ tags: ["雲端證照", "Azure", "AWS", "微軟", "ChatGPT"]
 
 微軟證照的更新方式聽起來如此簡單，於是今天我就趁著假日來體驗一下。
 
-就 Microsoft Azure Administrator Associate 證照更新考試來說，題目是 26 題選擇題(單選)。但是我真的太久沒有碰 Azure 了，考試前也完全沒準備，考試中也沒有認真查資料，所以我獲得了一個這樣的下場：
+就 Microsoft Azure Administrator Associate 證照更新考試來說，題目是 26 題選擇題 (單選)。但是我真的太久沒有碰 Azure 了，考試前也完全沒準備，考試中也沒有認真查資料，所以我獲得了一個這樣的下場：
 
 ![Azure證照更新考試第一次成績](images/medium-1*xwY7-mOBLFBuG_2VRcytmw.png "第一次證照更新考試分數 — EC")
 
 57% 就能通過的開卷考，我居然還考了 42%，真是爛斃了XDD
 
-事實證明大家還是不要自恃聰明、心存僥倖(?)
+事實證明大家還是不要自恃聰明、心存僥倖 (?)
 
 ### ChatGPT 有比我更會考試嗎？
 
-第一次失敗後，我立刻開始了第二次考試。此時我突然想到，既然是開卷考，那我不如請 ChatGPT 來試試? 於是我把每一個問題跟答案丟給 ChatGPT，結果它獲得的分數是：
+第一次失敗後，我立刻開始了第二次考試。此時我突然想到，既然是開卷考，那我不如請 ChatGPT 來試試？於是我把每一個問題跟答案丟給 ChatGPT，結果它獲得的分數是：
 
 ![ChatGPT證照更新考試成績](images/medium-1*zrU3zCTWg77DjfYZMgCz_w.png "第二次證照更新考試分數- ChatGPT")
 
-事實證明 ChatGPT 考得比我還差XDDD (果然有沒有連網還是有差哈哈！)
+事實證明 ChatGPT 考得比我還差XDDD(果然有沒有連網還是有差哈哈！)
 
 於是我現在只能再等 24 小時考一次了，不過既然是開卷考，最後要通過應該是不難啦，所以我也沒有太擔心。
 
@@ -114,7 +114,7 @@ tags: ["雲端證照", "Azure", "AWS", "微軟", "ChatGPT"]
 
 ### Microsoft Azure Solutions Architect Expert 證照更新考試心得
 
-跟 ChatGPT 玩完之後(?)，我立刻考了下一個證照更新考試 Microsoft Azure Solutions Architect Expert。
+跟 ChatGPT 玩完之後 (?)，我立刻考了下一個證照更新考試 Microsoft Azure Solutions Architect Expert。
 
 事實證明我不愧是做過 Microsoft Solution Architect 的女子，立刻輕鬆高分通過XDD
 
@@ -124,7 +124,7 @@ tags: ["雲端證照", "Azure", "AWS", "微軟", "ChatGPT"]
 
 好吧，所以我覺得追根究底可能只是因為 Microsoft Azure Administrator Associate 跟 Microsoft Solution Architect 的考試方向差異極大，前者專注於考一些實際操作上的細節 (說真的根本沒有人會默背那些細節，要操作時再看 documentation 就可以了)，後者則是考驗 solution design 跟 solution architecting 的概念。
 
-如果想要參考我以前考 Microsoft Azure Administrator 的心得 (抱怨?)，歡迎閱讀這篇文章：[**微軟 Azure 雲端證照: AZ-104 Azure Administrator Associate 考試心得**](/posts/2022-11-19-azure-az-104-exam/)
+如果想要參考我以前考 Microsoft Azure Administrator 的心得 (抱怨？)，歡迎閱讀這篇文章：[**微軟 Azure 雲端證照：AZ-104 Azure Administrator Associate 考試心得**](/posts/2022-11-19-azure-az-104-exam/)
 
 ### 結語
 

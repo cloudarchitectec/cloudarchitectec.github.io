@@ -13,12 +13,12 @@ cover:
     photographer_url: "https://unsplash.com/@austindistel"
     photo_url: "https://unsplash.com"
 images: ['images/medium-0*qzQRQkRstSx0mfxj.jpg', 'images/medium-1*GKvx_eDUS7o26HFP7lt7tw.png', 'images/medium-1*3tTJxBcJwoagEJGSKzpTVQ.png', 'images/medium-1*eANgvW-Gq5RqZq_lB19xqA.png']
-categories: ["澳洲職場"]
+categories: ["澳洲求職"]
 tags: ["微軟", "Solution Architect","雲端架構師"]
 episodeseries: ["微軟雲端架構師職位解析"]
 ---
 
-這篇文章是《[微軟雲端架構師 (Solution Architect) 職位解析]》系列的第三集。這個系列預計會有五篇文章，以雲端架構師在日常工作中最主要的任務為例 :
+這篇文章是《[微軟雲端架構師 (Solution Architect) 職位解析]》系列的第三集。這個系列預計會有五篇文章，以雲端架構師在日常工作中最主要的任務為例：
 
   1. [《[微軟雲端架構師 (Solution Architect) 職位解析] 1：Org Chart》](2023-07-28-ms-csa-1)
   2. [《[微軟雲端架構師 (Solution Architect) 職位解析] 2：Solution Architecting》](/posts/2023-07-28-ms-csa-2/)
@@ -26,10 +26,10 @@ episodeseries: ["微軟雲端架構師職位解析"]
   4. Technical Presentation/Workshops
   5. Sales Pipeline Management
 
-**我希望大家在看完這個系列之後，可以留言告訴我:**
+**我希望大家在看完這個系列之後，可以留言告訴我：**
 
-  1. 如果你不是微軟雲端架構師 (Azure Cloud Solution Architect)，你覺得這個職位符合你對於技術職位 (technical role) 的想像嗎?
-  2. 如果你是微軟雲端架構師 (對，我最近發現有同事會看我的部落格! 太可怕了QAQ)，你覺得我對於 CSA 的工作描述還算客觀嗎?
+  1. 如果你不是微軟雲端架構師 (Azure Cloud Solution Architect)，你覺得這個職位符合你對於技術職位 (technical role) 的想像嗎？
+  2. 如果你是微軟雲端架構師 (對，我最近發現有同事會看我的部落格！太可怕了QAQ)，你覺得我對於 CSA 的工作描述還算客觀嗎？
 
 **當然，總是要先放一下免責聲明XD**
 
@@ -39,9 +39,9 @@ episodeseries: ["微軟雲端架構師職位解析"]
 
 以下我會以時間線作為小標題，讓大家一同來體驗雲端架構師平常是如何跟客戶開會並提供技術指導。
 
-### 週三早上: 收到客戶 CTO 來信，希望我可以跟客戶內部的 Domain Architect 聊一下 DSC
+### 週三早上：收到客戶 CTO 來信，希望我可以跟客戶內部的 Domain Architect 聊一下 DSC
 
-客戶的信大概是以下這樣的:
+客戶的信大概是以下這樣的：
 
 <blockquote>
 <p><em>Hi EC,</em></p>
@@ -50,11 +50,11 @@ episodeseries: ["微軟雲端架構師職位解析"]
 <p><em>Thanks!</em></p>
 </blockquote>
 
-在這之前我完全沒有聽過 DSC 哈哈哈～(DSC 是什麼？可以吃嗎?) 客戶的信件中也只寫了這個簡稱，完全沒有任何背景。感覺其實很像是上 PTT 問問題，但又不給資訊的通靈文?XD
+在這之前我完全沒有聽過 DSC 哈哈哈～(DSC 是什麼？可以吃嗎？) 客戶的信件中也只寫了這個簡稱，完全沒有任何背景。感覺其實很像是上 PTT 問問題，但又不給資訊的通靈文？XD
 
 所以雲端架構師的第一個能力就是通靈XDD 沒有啦，開玩笑的，所以第一個能力就是資訊收集。我上網查了一下，才發現 DSC 是 desired state configuration，通常是用來確保 server compliance status。
 
-於是我查了一下我的行事曆，發現我只有週四跟下週一有空，於是回信給客戶兩個時間段，看他們哪個時間可以開會，然後心裡默默希望他們選週一，這樣我可以有更多時間準備。結果客戶選了週四下午哈哈哈哈，因為他希望趕快推進這件事~
+於是我查了一下我的行事曆，發現我只有週四跟下週一有空，於是回信給客戶兩個時間段，看他們哪個時間可以開會，然後心裡默默希望他們選週一，這樣我可以有更多時間準備。結果客戶選了週四下午哈哈哈哈，因為他希望趕快推進這件事～
 
 ### 週三下午跟週四早上：準備期間
 
@@ -105,19 +105,19 @@ Solution 3 我也是官方文件看了幾次，YouTube 影片看了幾個，然�
 
 我的客戶都是 Financial Services Enterprise Accounts (澳洲大型金融組織，例如澳洲央行)，雖然我只有六個 accounts，但這六個客戶裡面可能各自有 10–20 個以上的 internal tech teams (包括 developer teams for different products/business unit, infrastructure team, cloud team, IT Ops team 等等)。所以我其實常常要跟不同的 customer stakeholders 開會，這次要開會的人我就是第一次聽說有這個人，所以我不清楚他在客戶公司裡的職位跟負責哪一部分的項目。
 
-一進入會議我就先自我介紹，然後講完他問我說「所以你是 TAM (Technical Account Manager)嗎？」我不是喔XD 只好又跟他解釋一番 Cloud Solution Architect 在微軟是在幹嘛的。你看，所以你們不知道我在做什麼其實也很正常，連這個產業裡的人都不一定知道我在幹嘛XD
+一進入會議我就先自我介紹，然後講完他問我說「所以你是 TAM (Technical Account Manager) 嗎？」我不是喔XD 只好又跟他解釋一番 Cloud Solution Architect 在微軟是在幹嘛的。你看，所以你們不知道我在做什麼其實也很正常，連這個產業裡的人都不一定知道我在幹嘛XD
 
 接著換他自我介紹，他說他是 Domain Architect in Data，此時我已經有了一個不祥的預感。
 
-微軟的 CSA 分為三個領域: core/infrastructure (就是我)、Application Innovation (同事 D)、Data & AI (本來是 A，但 A 上個月轉去新的部門了，我們至今還不知道新的 Data & AI CSA 是誰XD)。既然他的職位是 Domain Architect in Data，有極大的可能他接下來要談的技術問題跟我負責的領域不相關哈哈
+微軟的 CSA 分為三個領域：core/infrastructure (就是我)、Application Innovation (同事 D)、Data & AI (本來是 A，但 A 上個月轉去新的部門了，我們至今還不知道新的 Data & AI CSA 是誰XD)。既然他的職位是 Domain Architect in Data，有極大的可能他接下來要談的技術問題跟我負責的領域不相關哈哈
 
 然後他說「不知道我們 CTO 有沒有跟你說過我們這個項目在幹嘛跟我負責做什麼？我們這個其實跟 SQL servers 有關。」
 
 想當然爾，客戶 CTO 沒跟我說這件事！
 
-其實這種情形不只發生在客戶身上，有時候我自己的內部團隊找我跟客戶開會，也是一點 context (背景脈絡) 都沒有，大家各憑本事直接上陣。事先問同事也沒用，因為他們就是什麼都不知道，然後就急急忙忙抓了一個 Solution Architect 就來開會 (當我們什麼都知道?)。
+其實這種情形不只發生在客戶身上，有時候我自己的內部團隊找我跟客戶開會，也是一點 context (背景脈絡) 都沒有，大家各憑本事直接上陣。事先問同事也沒用，因為他們就是什麼都不知道，然後就急急忙忙抓了一個 Solution Architect 就來開會 (當我們什麼都知道？)。
 
-就算我接到會議邀請後，先寫信問客戶說「你好，那請問你們的 challenges & requirements 是什麼？ Would be great if you can share these with us before the meeting so that we can make sure that we have the relevant resources ready。」基本上客戶也都不會回信，大家就是直到開會的那一刻再來談😂
+就算我接到會議邀請後，先寫信問客戶說「你好，那請問你們的 challenges & requirements 是什麼？Would be great if you can share these with us before the meeting so that we can make sure that we have the relevant resources ready。」基本上客戶也都不會回信，大家就是直到開會的那一刻再來談😂
 
 我覺得這種運作模式對於一個資深的 Solution Architect 可能沒有問題，因為他們可能有辦法運用自己過去的經驗來提供客戶技術建議。對於我這種，連 Azure 服務也還不熟的菜鳥 SA 就慘了，絕大部分的時候我是連客戶在講什麼都不知道的XD
 
@@ -127,15 +127,15 @@ Solution 3 我也是官方文件看了幾次，YouTube 影片看了幾個，然�
 
 講完之後客戶就直接跟我確認這兩個服務跟他想要解決的問題的確是不怎麼相關XDDDD
 
-接著我就說「嗯嗯～其實我也這麼覺得！聽完你的要求，這個我覺得跟我們 Data CSA 負責的比較相關，你能不能在會議結束後寄一封簡短的 email 給我，list your SQL server specs (database engine version etc) and your specific requirements for SQL server configuration & compliance，這樣我就可以拿這個去找我們的 Data CSA 看看他們那邊有沒有適合的解決方案。(這招超級好用，尤其是當客戶的問題你只聽懂 7 成的時候，直接讓他們把要求列下來給你。但說真的，如果客戶一開始就做這件事，這個會根本不用開，或是我一開始就可以找 Data CSA 來開，但他們就偏不這樣，就是要先找一個人聊聊XD) 」
+接著我就說「嗯嗯～其實我也這麼覺得！聽完你的要求，這個我覺得跟我們 Data CSA 負責的比較相關，你能不能在會議結束後寄一封簡短的 email 給我，list your SQL server specs (database engine version etc) and your specific requirements for SQL server configuration & compliance，這樣我就可以拿這個去找我們的 Data CSA 看看他們那邊有沒有適合的解決方案。(這招超級好用，尤其是當客戶的問題你只聽懂 7 成的時候，直接讓他們把要求列下來給你。但說真的，如果客戶一開始就做這件事，這個會根本不用開，或是我一開始就可以找 Data CSA 來開，但他們就偏不這樣，就是要先找一個人聊聊XD)」
 
-然後我跟客戶說，這禮拜可能有點趕 (因為今天週四了)，但我爭取 early next week 給你回覆。結果客戶說「喔～可是我這幾天都不會進辦公室，我可能要下週三才能給你資料」。我當然是直接說沒關係啊，你慢慢來～ (但內心 OS 是：是誰趕著今天要開會的!?)
+然後我跟客戶說，這禮拜可能有點趕 (因為今天週四了)，但我爭取 early next week 給你回覆。結果客戶說「喔～可是我這幾天都不會進辦公室，我可能要下週三才能給你資料」。我當然是直接說沒關係啊，你慢慢來～(但內心 OS 是：是誰趕著今天要開會的！？)
 
 ### 後續
 
 當然這件事不會這樣結束，下週二客戶的確把他的問題整理好寄給我了。但就像我之前說過的，Data CSA 同事 A 已經轉去當 TS 了 (想要重溫微軟 CSA 相關的組織架構，請參考這個系列的[《第一集 Org Chart》](2023-07-28-ms-csa-1))。於是我詢問了我的經理這件事要找誰，經理推薦了我們團隊的另一個 Data CSA 同事 L。我簡短地跟 L 聊了一下，發現他對於 SQL Server DSC 也不是太了解。
 
-接著我跟我的 Specialist 同事 T 聊了一下這件事，他提醒了我「這個應該是 pre-sale 吧？ pre-sale 的話，就是 TS 負責啊，所以你還是可以去找同事 A！」真是一語驚醒夢中人耶～ 於是我又跑去找同事 A。
+接著我跟我的 Specialist 同事 T 聊了一下這件事，他提醒了我「這個應該是 pre-sale 吧？pre-sale 的話，就是 TS 負責啊，所以你還是可以去找同事 A！」真是一語驚醒夢中人耶～ 於是我又跑去找同事 A。
 
 然後同事 A 果然還是滿罩的，他跟我稍微解釋了一下 SQL Server DSC 這件事目前在微軟的 Azure 雲服務裡面沒有相關的 native services，一般來說遇到這個問題，業界都是仰賴第三方軟體。於是他建議我去找 Data GBB，然後我就去找了 Data Specialist V 同事，請他幫忙去找 Data GBB。
 
@@ -145,7 +145,7 @@ Solution 3 我也是官方文件看了幾次，YouTube 影片看了幾個，然�
 
 希望這個系列可以用我實際工作上的例子，來讓大家更加了解 SA 的生活。有時候寫一寫我會轉換成英文，因為我覺得寫起來比較順，畢竟因為我的工作跟所有技術知識都是用英文，有時候我可能不知道這些名詞怎麼用中文表達才比較恰當，但如果你們覺得這樣中英交雜很煩的話，也請跟我說 (其實我自己有意識到這點，我會盡量維持中文表達XD)。
 
-然後我今天的心得是，其實 SA 的工作是不是就是「代客學習」?
+然後我今天的心得是，其實 SA 的工作是不是就是「代客學習」？
 
 有時候客戶知道他們想要什麼，但是他們不知道怎麼學或是懶得學，於是就找我們來開會。我是不知道客戶要什麼，也不知道實際上怎麼運作，但我的工作就是快速學會這個領域在雲端上的知識與運用，然後把這些知識傳授給客戶。
 

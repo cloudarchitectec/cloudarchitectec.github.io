@@ -24,7 +24,11 @@ def _load_registry(path: Path | None = None) -> dict:
     if not isinstance(order, list) or not isinstance(meta, list):
         raise ValueError(f"{registry} must define list fields: order, meta")
 
-    return {"order": order, "meta": meta}
+    series = data.get("uncategorised_series") or []
+    if not isinstance(series, list):
+        raise ValueError(f"{registry} must define a list field: uncategorised_series")
+
+    return {"order": order, "meta": meta, "uncategorised_series": series}
 
 
 def load_display_order(path: Path | None = None) -> list[str]:
@@ -55,3 +59,13 @@ def load_allowed_categories(path: Path | None = None) -> frozenset[str]:
             if name:
                 names.add(name)
     return frozenset(names)
+
+
+def load_uncategorised_series(path: Path | None = None) -> frozenset[str]:
+    """Return episode series whose posts must not carry a category."""
+    registry = _load_registry(path)
+    return frozenset(
+        item.strip()
+        for item in registry["uncategorised_series"]
+        if isinstance(item, str) and item.strip()
+    )

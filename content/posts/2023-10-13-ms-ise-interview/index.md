@@ -11,12 +11,12 @@ cover:
     photographer_url: "https://unsplash.com/@jontyson"
     photo_url: "https://unsplash.com"
 images: ['images/medium-0*tVR4-5Kf3RLO75-J.jpg']
-categories: ["澳洲職場"]
+categories: ["澳洲求職"]
 tags: ["英文面試", "微軟", "澳洲面試心得"]
 
 ---
 
-如果有在追蹤我的朋友，看到這篇文章一定會覺得很奇怪「EC 你不是今年八月才從微軟離職嗎? 怎麼又會去微軟面試 software engineer 這個職位?」
+如果有在追蹤我的朋友，看到這篇文章一定會覺得很奇怪「EC 你不是今年八月才從微軟離職嗎？怎麼又會去微軟面試 software engineer 這個職位？」
 
 ### 前情提要
 
@@ -38,11 +38,11 @@ Introducing Commercial Software Engineering
 
 
 
-### 第一關面試: Drive for Results、Technical Excellence、Values
+### 第一關面試：Drive for Results、Technical Excellence、Values
 
 第一關的面試官是一個 Business Program Manager，是個偏 business side 的職位，不過面試官本身是 software engineer 出身，也做過微軟 CSA，算是非常多元的技術背景。
 
-第一關主要就是根據以下三個面試問題來作為延伸:
+第一關主要就是根據以下三個面試問題來作為延伸：
 
   1. Tell me about a mistake you made. How did you fix it and what did you do afterwards?
   2. Tell me about a project that you encountered technical complexity. What was the technical difficulty? How did you navigate the troubleshooting process and how did you resolve the issue?
@@ -54,11 +54,11 @@ Introducing Commercial Software Engineering
 
 這點我其實滿認同的，因為就我過去三年的職涯來說，我的確是沒有解過比較困難的/比較複雜的 engineering problems。在 AWS 時，因為我只是個 associate cloud architect，有前輩罩，所以這些比較困難的技術問題都是前輩負責 design，我只要執行就好。之前在微軟當 CSA 時，我的職位基本上只要用嘴寫 code，根本不用動手，所以也沒有真的遇到過 complex engineering problems。
 
-說實話我因為這段時間太忙了(忙著買房子搞到我整個人心力憔悴)，所以根本沒有做任何準備就上場了，真心是違反我以往的面試前要做好盡職調查跟準備的原則😭
+說實話我因為這段時間太忙了 (忙著買房子搞到我整個人心力憔悴)，所以根本沒有做任何準備就上場了，真心是違反我以往的面試前要做好盡職調查跟準備的原則😭
 
 面試完第一關後我立刻覺得自己真的是自討苦吃 (因為我又不想換工作XDD 何苦走這一遭？)，甚至非常想要寫信給 recruiter 立刻取消第二關面試。但是因為第二關面試其實就是第一關面試結束後的一個小時，我覺得要突然取消好像也太趕了，於是就在整個人很心累又很挫折的情況下，進行了第二關面試。
 
-### 第二關面試: Technical Excellence, Growth Mindset, Accountability
+### 第二關面試：Technical Excellence, Growth Mindset, Accountability
 
 第二關的面試官是一個 Senior Software Engineer，但一進入 Teams 會議我就發現在場還有另一個面試官，是個 Principal Software Engineer，據說是應他老闆的要求來觀摩這場面試的。
 
@@ -70,7 +70,7 @@ Introducing Commercial Software Engineering
 
 
 
-因為這場有兩個面試官，我覺得相較之下容易很多，比較沒有一對一的緊張感(?)。這場我覺得我表現得還可以，雖然舉例時 technical details 講得不多、主要都是用我的 consulting skills 混過去了，但面試官似乎對我的表現還算滿意的XD
+因為這場有兩個面試官，我覺得相較之下容易很多，比較沒有一對一的緊張感 (?)。這場我覺得我表現得還可以，雖然舉例時 technical details 講得不多、主要都是用我的 consulting skills 混過去了，但面試官似乎對我的表現還算滿意的XD
 
 ### ISE 這個部門到底在幹嘛？
 
@@ -84,7 +84,7 @@ Introducing Commercial Software Engineering
 
 首先，如果 ISE 對客戶來說是 free resources，好處可能是客戶對他們的預期可能比較低，不會像是請 consulting services 一樣，因為每一分每一秒都在燒客戶的錢，所以客戶通常會希望 consulting services 的 engineers 能夠在很短的時間就 deliver 成果。但壞處就是，既然 ISE 不跟客戶收錢，對於微軟來說這個部門就不是一個會賺錢的部門，通常這種部門在裁員時很容易就會變成公司開刀的對象。我之前待的微軟 CSA 部門也是這個模式，所以我們遭遇了好幾波裁員，最後微軟高層甚至決定今年七月起要改變 CSA 部門的運作模式，把 CSA 部門從 free resources 改向 delivery 模式 (也就是開始跟客戶收取費用)。
 
-再來是 ISE 似乎滿自負的，他們只接 Fortune 500 的客戶 (也就是公司規模太小的還找不到他們出馬)，再來是他們對於 projects 的挑選標準也很嚴格，他們只做全新的 solutions (也就是說如果客戶要求的 solutions 在市場上有第三方產品/軟體可以使用的話， ISE 是不會幫你做的)。最後是 ISE (至少我遇到的那四個面試官都是) 覺得自己比 ISD 厲害得多，他們覺得 ISD 技術很弱、常常搞不定客戶需求 (EC: 你們都是微軟的部門，何必文人相輕XDD)。
+再來是 ISE 似乎滿自負的，他們只接 Fortune 500 的客戶 (也就是公司規模太小的還找不到他們出馬)，再來是他們對於 projects 的挑選標準也很嚴格，他們只做全新的 solutions (也就是說如果客戶要求的 solutions 在市場上有第三方產品/軟體可以使用的話，ISE 是不會幫你做的)。最後是 ISE (至少我遇到的那四個面試官都是) 覺得自己比 ISD 厲害得多，他們覺得 ISD 技術很弱、常常搞不定客戶需求 (EC: 你們都是微軟的部門，何必文人相輕XDD)。
 
 ### 糾結
 
@@ -92,7 +92,7 @@ Introducing Commercial Software Engineering
 
 最後在我的糾結之下，面試的那天也就到了，所以我後來還是跑完了這個流程。
 
-### 第三關面試: Diverse & Inclusive, Technical Excellence, Adaptability
+### 第三關面試：Diverse & Inclusive, Technical Excellence, Adaptability
 
 第三關的面試官是一個 Principal Software Engineer，基本上也就是問了我三個大問題，然後從中延伸：
 
@@ -104,7 +104,7 @@ Introducing Commercial Software Engineering
 
 最後一關在微軟的面試流程來說稱為 As Appropriate (AA round)，通常面試官都是特別資深的微軟高層，受過特別的面試訓練，而且據說在決定是否給你 offer 的會議上有一票否決權。
 
-這一關的面試官在知道我之前是微軟員工後，突然就放鬆了很多，所以我們的面試基本上半小時就結束了（也或者是他已經做出 hire or not hire 的決定了，所以覺得不需要再收集更多 data points），剩下的時間就是讓我問問題。不過當天的視訊品質不是很好，所以他的回答一直斷斷續續的，雖然我問的每個問題他都給了我一個超長的回答，但我總覺得他都沒有提到我想要知道的點XDD
+這一關的面試官在知道我之前是微軟員工後，突然就放鬆了很多，所以我們的面試基本上半小時就結束了 (也或者是他已經做出 hire or not hire 的決定了，所以覺得不需要再收集更多 data points)，剩下的時間就是讓我問問題。不過當天的視訊品質不是很好，所以他的回答一直斷斷續續的，雖然我問的每個問題他都給了我一個超長的回答，但我總覺得他都沒有提到我想要知道的點XDD
 
 ### 總結
 

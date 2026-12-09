@@ -1,5 +1,5 @@
 ---
-title: "雲端證照真的會帶領你走向夢想中的工作嗎? AWS 與 Azure 證照的解析"
+title: "雲端證照真的會帶領你走向夢想中的工作嗎？AWS 與 Azure 證照的解析"
 description: "AWS 和 Azure 雲端證照比較：學習路線規劃、考試方式和學習資源，以及雲端證照到底有沒有用。"
 date: 2023-02-04
 slug: "2023-02-04-cloud-certs"
@@ -11,7 +11,7 @@ cover:
     photographer_url: "https://unsplash.com/@markuswinkler"
     photo_url: "https://unsplash.com"
 images: ['images/medium-0*Psml5_ESx4uZ9sFr.jpg']
-categories: ["澳洲職場"]
+categories: ["澳洲求職"]
 tags: ["雲端證照", "Azure", "AWS"]
 
 ---
@@ -46,7 +46,7 @@ AWS 分級非常清晰，分別為 fundamental 一張、Associate 三張、Profe
 
 通常大部分的人會選擇從 Cloud Practitioner 或是 Solution Architect Associate 考起。我個人覺得考 Cloud Practitioner 對求職或是職涯的幫助完全不大，而且這個考試通常是非技術人員在考的XD
 
-除非考試免費或是你的目標是盡可能蒐集更多 AWS 證照，或是你是非技術人員(sales、account executive、manager)，但公司又要求你要考基礎 AWS 證照，不然建議技術職的大家完全可以從 Solution Architect Associate 考起，省時省力XD (Cloud Practitioner 在面試的加分程度基本上是近乎於零XD)
+除非考試免費或是你的目標是盡可能蒐集更多 AWS 證照，或是你是非技術人員 (sales、account executive、manager)，但公司又要求你要考基礎 AWS 證照，不然建議技術職的大家完全可以從 Solution Architect Associate 考起，省時省力XD(Cloud Practitioner 在面試的加分程度基本上是近乎於零XD)
 
 **[Azure 證照](https://learn.microsoft.com/en-us/certifications/browse/)**
 
@@ -54,21 +54,21 @@ Azure 證照則是完全相反，他們有超多 fundamental (例如 AI、Azure�
 
 我覺得規劃非常混亂，完整的學習路線我到現在也沒搞懂過XD
 
-其實我覺得在同一個領域有各種等級的證照不是壞事，可以讓大家循序漸進的學習，壞在 Azure 的規劃太糟! 更別提有些證照等於一個考試，有些證照等於兩個考試，例如 Solution Architect Expert = AZ104 + AZ-305，AZ 305 的前身還是 AZ303 & AZ304，到底要有多亂?XD
+其實我覺得在同一個領域有各種等級的證照不是壞事，可以讓大家循序漸進的學習，壞在 Azure 的規劃太糟！更別提有些證照等於一個考試，有些證照等於兩個考試，例如 Solution Architect Expert = AZ104 + AZ-305，AZ 305 的前身還是 AZ303 & AZ304，到底要有多亂？XD
 
 而且有些考試的名稱跟最終證照的名稱還不一樣，例如 AZ-104 的考試名稱是 Microsoft Azure Administrator，但考試通過後的證照名稱是 Microsoft Azure Administrator Associate。AZ-305 的考試名稱叫做 Designing Microsoft Azure Infrastructure Solutions，通過之後拿到的證照叫 Microsoft Solutions Architect Expert (如果你之前已經通過 AZ-104 的話，不然光考過 305 也沒用)。我真心不懂他們為什麼要把一件很簡單的事搞得這麼複雜😂
 
 除此之外，Azure 證照領域的區分細緻到很奇怪的地步，例如把 identity 分出來單純做一個證照 (通常 identity 會是 security 的一部分，而且是比重最高的部分)。甚至其中一個 Azure service AVD (Azure Virtual Desktop) 也可以自己獨立出來一個證照，我覺得完全就是莫名其妙XDD
 
-如果可以的話，我也是建議跳過 AZ-900，直接考 AZ-104。但針對 Azure 證照 AZ-900 有一個小秘訣，如果你上微軟的網站報名免費的 [virtual training day](https://info.microsoft.com/AU-HCSAzureHybridInfra-CATALOG-FY21-07Jul-07-MicrosoftAzureVirtualTrainingDayFundamentals-SRDEM33006_CatalogDisplayPage.html)，上完課之後就可以直接獲得免費的考試 voucher 一張! AWS 完全就沒有這個優惠!
+如果可以的話，我也是建議跳過 AZ-900，直接考 AZ-104。但針對 Azure 證照 AZ-900 有一個小秘訣，如果你上微軟的網站報名免費的 [virtual training day](https://info.microsoft.com/AU-HCSAzureHybridInfra-CATALOG-FY21-07Jul-07-MicrosoftAzureVirtualTrainingDayFundamentals-SRDEM33006_CatalogDisplayPage.html)，上完課之後就可以直接獲得免費的考試 voucher 一張！AWS 完全就沒有這個優惠！
 
 ### 考試本身
 
 AWS 考試模式非常一致，不管是基礎證照或進階證照都是考理論知識，只是 scope 不同以及深度不同而已。題型基本上就是單選題或是多選題。相信從小到大不知道考過多少考試的台灣人應該很習慣這兩種題型XD
 
-Azure 考試模式天差地遠，例如 AZ-104 超級重視實作細節，甚至到了我覺得過頭的地步(例如 Azure portal 介面上每一個步驟的順序)。我覺得背誦這些小細節毫無意義，實際操作時再看文件照著做不就好了嗎？XD 但 AZ-305 就超級重視整體 solution 架構跟每一個服務的核心概念，如果你抱持著考 AZ-104 的心態去準備考試，只專注在背誦操作細節，那可能會有機會失敗XD
+Azure 考試模式天差地遠，例如 AZ-104 超級重視實作細節，甚至到了我覺得過頭的地步 (例如 Azure portal 介面上每一個步驟的順序)。我覺得背誦這些小細節毫無意義，實際操作時再看文件照著做不就好了嗎？XD 但 AZ-305 就超級重視整體 solution 架構跟每一個服務的核心概念，如果你抱持著考 AZ-104 的心態去準備考試，只專注在背誦操作細節，那可能會有機會失敗XD
 
-Azure 的考試題型非常多元，這點其實我還滿喜歡的，除了單選題、多選題之外，還有配對題、順序題、是非題，算是從不同方向測試了考生的知識。不過其中 case study 的部分我覺得操作介面真是爛斃了XD 首先題目上會有好幾個 tabs，然後每一頁都是一個超長的段落，題目跟選項又在另一個 section，看敘述跟題目跟選項時，需要不停地跳來跳去⋯⋯我每次寫到這個題型都很崩潰! 不過這個考試題型其實最接近實際工作情形。因為在實際工作上我們就是必須要多方面收集客戶的相關資訊 (existing infrastructure, target architecture diagram, any compliance requirements, cost concerns, limitations etc)，再根據客戶的要求來提出解決方案。
+Azure 的考試題型非常多元，這點其實我還滿喜歡的，除了單選題、多選題之外，還有配對題、順序題、是非題，算是從不同方向測試了考生的知識。不過其中 case study 的部分我覺得操作介面真是爛斃了XD 首先題目上會有好幾個 tabs，然後每一頁都是一個超長的段落，題目跟選項又在另一個 section，看敘述跟題目跟選項時，需要不停地跳來跳去⋯⋯我每次寫到這個題型都很崩潰！不過這個考試題型其實最接近實際工作情形。因為在實際工作上我們就是必須要多方面收集客戶的相關資訊 (existing infrastructure, target architecture diagram, any compliance requirements, cost concerns, limitations etc)，再根據客戶的要求來提出解決方案。
 
 ### 學習資源
 

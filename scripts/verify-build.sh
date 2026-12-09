@@ -49,7 +49,7 @@ grep -qF "related-posts" "${PUBLIC_DIR}/posts/"*/index.html \
   && echo "✅ Related posts block present in built posts" \
   || (echo "❌ Related posts block missing — check layouts/partials/related_posts.html" && exit 1)
 
-grep -qF "轉職工程師日記系列" "${PUBLIC_DIR}/posts/2019-08-29-how-to-position-yourself/index.html" \
+grep -qF "轉職工程師日記系列" "${PUBLIC_DIR}/posts/2019-08-27-bang-bang-bang/index.html" \
   && echo "✅ Series nav present on episodic post" \
   || (echo "❌ Series nav missing on episodic post — check layouts/partials/series_nav.html" && exit 1)
 
@@ -60,12 +60,10 @@ grep -qF 'series-term-list' "$EPISODE_TERM" \
 echo "✅ Episode series taxonomy term page built with the series template"
 
 CATEGORY_TERM="${PUBLIC_DIR}/categories/轉職工程師日記/index.html"
-[ -f "$CATEGORY_TERM" ] || (echo "❌ Career category term page missing: $CATEGORY_TERM" && exit 1)
-CANONICAL_EPISODE_URL="https://cloudarchitectec.com/episodeseries/%E8%BD%89%E8%81%B7%E5%B7%A5%E7%A8%8B%E5%B8%AB%E6%97%A5%E8%A8%98/"
-grep -q "rel=canonical href=${CANONICAL_EPISODE_URL}" "$CATEGORY_TERM" \
-  && grep -q "rel=canonical href=${CANONICAL_EPISODE_URL}" "$EPISODE_TERM" \
-  && echo "✅ Career category canonical points to its episode-series page" \
-  || (echo "❌ Career category and episode-series canonical URLs do not match" && exit 1)
+[ -f "$CATEGORY_TERM" ] \
+  && grep -q "url=https://cloudarchitectec.com/episodeseries/" "$CATEGORY_TERM" \
+  && echo "✅ Retired career category redirects to its episode-series page" \
+  || (echo "❌ Career category redirect to its episode-series page missing: $CATEGORY_TERM" && exit 1)
 
 HOME_PAGINATION_REDIRECT="${PUBLIC_DIR}/page/index.html"
 HOME_URL="https://cloudarchitectec.com/"

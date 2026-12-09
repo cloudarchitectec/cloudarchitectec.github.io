@@ -17,7 +17,7 @@ tags: ["澳洲旅遊","布里斯本"]
 
   * 官方網站：<https://parks.des.qld.gov.au/parks/bribie-island>
   * Bribie Island 距離布里斯本市區約 85 公里，開車大約 1.5 小時，這對澳洲人來說算是一個不算太遠的距離XD
-  * 註：是說這個小島念 Bribie (布萊比) 喔，不是 Barbie ( 芭比) 喔～😆
+  * 註：是說這個小島念 Bribie (布萊比) 喔，不是 Barbie (芭比) 喔～😆
 
 
 
@@ -33,7 +33,7 @@ tags: ["澳洲旅遊","布里斯本"]
 
 ### Gather & Feast 咖啡店
 
-一開始我們先到了一家位於卡布丘的咖啡店 [**Gather & Feast**](https://maps.app.goo.gl/bGFKDigfQJPu1FmcA?g_st=ic)，裝潢非常有氣氛！我們看到別桌客人的餐點份量都很巨大、擺盤也都很美，不過藉於我們剛吃完早餐才出門，所以這次就只點了咖啡，他們的咖啡非常好喝(雖然拉花有點弱)，我們已經決定會再拜訪這家店！
+一開始我們先到了一家位於卡布丘的咖啡店 [**Gather & Feast**](https://maps.app.goo.gl/bGFKDigfQJPu1FmcA?g_st=ic)，裝潢非常有氣氛！我們看到別桌客人的餐點份量都很巨大、擺盤也都很美，不過藉於我們剛吃完早餐才出門，所以這次就只點了咖啡，他們的咖啡非常好喝 (雖然拉花有點弱)，我們已經決定會再拜訪這家店！
 
 {{< gallery cols="3" caption="Gather & Feast" >}}
 {{< figure src="images/medium-1*47A-V60RsbpvtmX2uvHciA.jpg" alt="Gather & Feast 咖啡店內部裝潢" >}}
@@ -41,7 +41,7 @@ tags: ["澳洲旅遊","布里斯本"]
 {{< figure src="images/medium-1*JmHm7EqKqO7-YyE9XoM7Bg.jpg" alt="Gather & Feast 咖啡店溫馨的用餐環境" >}}
 {{< /gallery >}}
 
-接著就是前往今天的重頭戲 Bribie Island 了，這個島跟澳洲本土有個跨海大橋連接，所以不用坐船，一到達島上我們立刻驚呼連連，這個島實在太美了!
+接著就是前往今天的重頭戲 Bribie Island 了，這個島跟澳洲本土有個跨海大橋連接，所以不用坐船，一到達島上我們立刻驚呼連連，這個島實在太美了！
 
 ![Bribie Island 海岸風景](images/medium-1*eTRCuym_rwEMOoEFYJksrA.jpg "Bribie Island 一景")
 
@@ -52,7 +52,7 @@ tags: ["澳洲旅遊","布里斯本"]
 {{< figure src="images/medium-1*IHBDUL_0F-t_2T5fHN05xg.jpg" alt="Savige’s Seafood 的海鮮拼盤" >}}
 {{< /gallery >}}
 
-吃完午餐本來打算去吃冰淇淋的，結果我們突發奇想，突然好奇這個小島上不知道有沒有珍奶店，於是我們就到了一家開在日式旋轉壽司店裡的珍奶店，也是這個小島的唯一一家珍奶店[Cube Tea Bribie Island](https://maps.app.goo.gl/1EaasG65dQjm36us6?g_st=ic)，有夠神奇😆 (但是珍奶沒有特別好喝，建議不要來XD 我們還開車繞了超久才到這家珍奶店！)
+吃完午餐本來打算去吃冰淇淋的，結果我們突發奇想，突然好奇這個小島上不知道有沒有珍奶店，於是我們就到了一家開在日式旋轉壽司店裡的珍奶店，也是這個小島的唯一一家珍奶店[Cube Tea Bribie Island](https://maps.app.goo.gl/1EaasG65dQjm36us6?g_st=ic)，有夠神奇😆(但是珍奶沒有特別好喝，建議不要來XD 我們還開車繞了超久才到這家珍奶店！)
 
 然後我們就開始模仿 IG 拍一些意義不明的網美照，但是真的好難喔！通常拍了十幾張也只會成功一張，常常還不成功🤣🤣🤣
 

@@ -4,7 +4,7 @@ Features:
 - Reads pre-publish `.md` from `tools/blog-publisher/input/` only (filename, no absolute paths)
 - Writes directly to `content/posts/{slug}/` (`index.md` + `images/`) — no staging folder
 - Interactive prompts: date, slug, category, tags, episodeseries
-- Category picker: exactly one from `data/categories.yaml` (via frontmatter-check)
+- Category picker: exactly one from `data/categories.yaml` (via frontmatter-check); skipped for series listed under `uncategorised_series`
 - Tag-based category hint (e.g. 投資/ETF → 投資理財)
 - Episode series: pick from registry or add new (`data/episodeseries.json`)
 - Unsplash cover by default, or a selected local cover; Unsplash downloads use `UNSPLASH_ACCESS_KEY` in repo `.env`
@@ -75,6 +75,12 @@ def allowed_categories() -> list[str]:
     """Single source of truth: data/categories.yaml."""
     fm = _load_module("frontmatter_check", FRONTMATTER_CHECK)
     return sorted(fm.ALLOWED_CATEGORIES)
+
+
+def uncategorised_series() -> frozenset[str]:
+    """Series whose posts carry no category: data/categories.yaml."""
+    fm = _load_module("frontmatter_check", FRONTMATTER_CHECK)
+    return fm.UNCATEGORISED_SERIES
 
 
 def load_size_check_module():
@@ -753,7 +759,7 @@ def generate_front_matter(
 
     block = [
         f"images: {json.dumps(images_list, ensure_ascii=False)}",
-        f"categories: {json.dumps(categories, ensure_ascii=False)}",
+        *([f"categories: {json.dumps(categories, ensure_ascii=False)}"] if categories else []),
         f"tags: {json.dumps(tags, ensure_ascii=False)}",
     ]
     if episode_series:
@@ -895,9 +901,13 @@ def main(input_file: str, no_hugo: bool, cover_image: str | None, cover_alt: str
         slug = slug_override[:SLUG_MAX_LENGTH]
     click.echo(f"📁 Output: content/posts/{slug}/")
 
-    selected_categories = prompt_category(draft_categories, draft_tags)
-    tags = prompt_tags(draft_tags)
     episode_series = prompt_episode_series(draft_episode, title)
+    if episode_series in uncategorised_series():
+        click.echo(f"⏭️  {episode_series} 系列不設分類 — 略過分類")
+        selected_categories = []
+    else:
+        selected_categories = prompt_category(draft_categories, draft_tags)
+    tags = prompt_tags(draft_tags)
 
     post_dir = HUGO_CONTENT_DIR / slug
     if not confirm_replace_post_dir(post_dir):

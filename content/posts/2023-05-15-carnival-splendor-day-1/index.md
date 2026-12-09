@@ -20,9 +20,9 @@ episodeseries: ["Carnival Splendor 郵輪"]
 
 ### 前言
 
-住在布里斯本的我跟住在塔斯馬尼亞的友人 Ashley 決定一起進行一個為期 10 天 9 夜的南太平洋郵輪之旅。這是我人生第一次的郵輪旅行，Ashley 則是在十年前參加過一個類似的郵輪行程。這趟郵輪之行從雪梨出發，途中會經過 Vanuatu (台灣: 萬那杜/中國: 瓦努阿圖) 的 Mystery Island 跟 New Caledonia (新喀里多尼亞)的 Noumea 小島、Lifou 小島。除去登船當天以及下船當天，我們會有四天在海上的行程以及四天在小島上的行程。
+住在布里斯本的我跟住在塔斯馬尼亞的友人 Ashley 決定一起進行一個為期 10 天 9 夜的南太平洋郵輪之旅。這是我人生第一次的郵輪旅行，Ashley 則是在十年前參加過一個類似的郵輪行程。這趟郵輪之行從雪梨出發，途中會經過 Vanuatu (台灣：萬那杜/中國：瓦努阿圖) 的 Mystery Island 跟 New Caledonia (新喀里多尼亞) 的 Noumea 小島、Lifou 小島。除去登船當天以及下船當天，我們會有四天在海上的行程以及四天在小島上的行程。
 
-我們訂的是有陽台的雙人房，一個人大概是 1200 澳幣，我覺得就一趟包吃包住的旅行來說價位還算合理。詳細的行程資訊請參考郵輪公司的官方網站:[Carnival Splendor](https://www.carnival.com.au/cruise-ships/carnival-splendor?gclid=Cj0KCQjwu-KiBhCsARIsAPztUF1B8jgTP6Wzn-B7RAF8712AR9k2fl12NQaL460P8mqYZKXyv6O8cewaArifEALw_wcB)。
+我們訂的是有陽台的雙人房，一個人大概是 1200 澳幣，我覺得就一趟包吃包住的旅行來說價位還算合理。詳細的行程資訊請參考郵輪公司的官方網站：[Carnival Splendor](https://www.carnival.com.au/cruise-ships/carnival-splendor?gclid=Cj0KCQjwu-KiBhCsARIsAPztUF1B8jgTP6Wzn-B7RAF8712AR9k2fl12NQaL460P8mqYZKXyv6O8cewaArifEALw_wcB)。
 
 ![Carnival Splendor 郵輪航線圖](images/medium-1*9VkvnBxVqpdapqOWreIMLg.png)
 
@@ -40,7 +40,7 @@ episodeseries: ["Carnival Splendor 郵輪"]
 
 上船後的第一件事就是參加安全講習 (safety briefing)，結束後就可以直接去房間了，房卡會放在房門口信箱裡，用一個信封裝著。
 
-我們訂的陽台房出發前剛好正對著雪梨歌劇院，真的是非常幸運~
+我們訂的陽台房出發前剛好正對著雪梨歌劇院，真的是非常幸運～
 
 ![郵輪陽台房眺望雪梨歌劇院](images/medium-1*NGs8vDgoTxS8ea4He7OHzw.jpg "從陽台看雪梨歌劇院")
 
@@ -64,6 +64,6 @@ Check-in 時我們選的是 early dine-in，所以 5:15 就可以入座用餐了
 
 ### 第一天小結
 
-郵輪還算平穩，但三不五時還是會有搖晃感，我們兩個人都吃了一顆暈船藥做準備，所以完全沒有不舒服的感覺。但如果特別會暈船的人，可能還是要三思再決定要不要參與郵輪行(或是需要勤奮地吃暈船藥XD)。
+郵輪還算平穩，但三不五時還是會有搖晃感，我們兩個人都吃了一顆暈船藥做準備，所以完全沒有不舒服的感覺。但如果特別會暈船的人，可能還是要三思再決定要不要參與郵輪行 (或是需要勤奮地吃暈船藥XD)。
 
 ![郵輪九樓露天電影院設施](images/medium-1*Qvetd6cVsxK8xkBuGM6UmA.jpg "九樓的露天電影院")

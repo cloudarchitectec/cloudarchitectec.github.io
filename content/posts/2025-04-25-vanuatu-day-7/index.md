@@ -26,7 +26,7 @@ episodeseries: ["萬那杜旅記"]
 
 沒想到第一站就出師不利，表定開車 10 分鐘路程的巧克力工廠，我開了 1 個小時 20 分，包含塞車、被 Google maps 欺騙，問了路人後又繞回市區，最後問了兩個路人才發現它根本沒開🤣
 
-因為被我問路的 cafe 店員人實在很 nice，於是決定在他們店裡喝一杯抹茶星冰樂(老闆應該是中國人，所以菜單還有中文😆）。是我近期喝到最好喝的抹茶冰沙，打敗澳洲咖啡店😆
+因為被我問路的 cafe 店員人實在很 nice，於是決定在他們店裡喝一杯抹茶星冰樂 (老闆應該是中國人，所以菜單還有中文😆)。是我近期喝到最好喝的抹茶冰沙，打敗澳洲咖啡店😆
 
 {{< gallery cols="2" caption="Grace Cafe 成為我在 Port Vila 的新愛店" >}}
 {{< figure src="images/medium-1*VHN9OVLrSbv8uuJ8RbwUDw.jpg" alt="Grace Cafe 抹茶星冰樂" >}}
@@ -37,7 +37,7 @@ episodeseries: ["萬那杜旅記"]
 
 ![Hideaway Island 度假村](images/medium-1*F2OyrZ4d2NNVHwmnbF140Q.jpg "Hideaway Island")
 
-之後就一路坑坑窪窪地開到 Mele Beach，當初會選擇住在 Hideaway Island Resort 這個小島上（他們的 review 很兩極），就是因為在 Mele Beach 的 The beach bar 每週五晚上都有最著名的海邊火焰秀，但這邊交通非常難抵達，離市區開車約 40–60 分鐘。雖然我租了車，解決了交通問題，但是我還是不想要在萬那杜晚上開車，於是住 hideaway island 就是最佳選項！晚上看完秀就直接搭船回住宿，還可以喝酒，請叫我小聰明😆
+之後就一路坑坑窪窪地開到 Mele Beach，當初會選擇住在 Hideaway Island Resort 這個小島上 (他們的 review 很兩極)，就是因為在 Mele Beach 的 The beach bar 每週五晚上都有最著名的海邊火焰秀，但這邊交通非常難抵達，離市區開車約 40–60 分鐘。雖然我租了車，解決了交通問題，但是我還是不想要在萬那杜晚上開車，於是住 hideaway island 就是最佳選項！晚上看完秀就直接搭船回住宿，還可以喝酒，請叫我小聰明😆
 
 {{< gallery cols="3" caption="Hideaway Island" >}}
 {{< figure src="images/medium-1*-Sp5itPOK0GWT9bIqOTnXg.jpg" alt="度假村住宿房間" >}}
@@ -58,7 +58,7 @@ episodeseries: ["萬那杜旅記"]
 
 ### Beach Bar 火焰秀
 
-洗完澡之後就開心搭船回 the beach bar，超爆多人😂 不過他們人不錯，我當初一個人訂位，他們還是有幫我安排位子（六人桌的其中一個位子，我還沒坐下來之前旁邊的奶奶就跟我說「這個位子超濕」，奶奶果然沒有騙我，應該是白天下雨把這塊木頭浸濕了，就算我下面墊了牛仔外套還是一路濕上來，這塊木頭到底多吸水🤣）
+洗完澡之後就開心搭船回 the beach bar，超爆多人😂 不過他們人不錯，我當初一個人訂位，他們還是有幫我安排位子 (六人桌的其中一個位子，我還沒坐下來之前旁邊的奶奶就跟我說「這個位子超濕」，奶奶果然沒有騙我，應該是白天下雨把這塊木頭浸濕了，就算我下面墊了牛仔外套還是一路濕上來，這塊木頭到底多吸水🤣)
 
 ![The Beach Bar 海邊餐廳](images/medium-1*x1YnJLPQqgp-BjkNxGlbUg.jpg "The Beach Bar")
 
@@ -76,7 +76,7 @@ episodeseries: ["萬那杜旅記"]
 {{< figure src="images/medium-1*8A9yv7rX3AZ9MbT2N-W6dA.jpg" alt="手電筒照明披薩" >}}
 {{< /gallery >}}
 
-最後火焰秀晚了半個小時才開始（餐廳規定要 5:30 前入座才能保留位子，也就是我們等了 2 個小時，等到快睡著🤣），但我覺得很值得耶，表演非常精彩！！！有西方音樂、傳統配樂，甚至還有空中瑜珈😆😆😆 而且表演是靠自由樂捐的模式，我真心覺得這麼精彩的表演值得強制收費😆
+最後火焰秀晚了半個小時才開始 (餐廳規定要 5:30 前入座才能保留位子，也就是我們等了 2 個小時，等到快睡著🤣)，但我覺得很值得耶，表演非常精彩！！！有西方音樂、傳統配樂，甚至還有空中瑜珈😆😆😆 而且表演是靠自由樂捐的模式，我真心覺得這麼精彩的表演值得強制收費😆
 
 {{< gallery cols="2" caption="火焰秀" >}}
 {{< figure src="images/medium-1*eKuSQNJ0lJ8lvDsv9qI29g.jpg" alt="海邊火焰表演秀" >}}
