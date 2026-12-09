@@ -13,13 +13,13 @@ tags: ["墨爾本", "澳網"]
 episodeseries: ["2025 墨爾本澳網行"]
 ---
 
-旅程的起因是去年台灣朋友 Jen 去墨爾本看完澳網後，跑來昆州找我玩，她說就算平常不看網球的人，也很值得參與這場盛事！並說她今年還要再來看澳網，問我要不要一起，於是我就答應了XD (去之前對於網球的知識近乎於零)
+旅程的起因是去年台灣朋友 Jen 去墨爾本看完澳網後，跑來昆州找我玩，她說就算平常不看網球的人，也很值得參與這場盛事！並說她今年還要再來看澳網，問我要不要一起，於是我就答應了XD(去之前對於網球的知識近乎於零)
 
 
 
 **1/18 Sat**
 
-第一天大約中午抵達墨爾本，下午立刻跟俄羅斯朋友 I 約見面 (這是我之前內推進 AWS 的朋友)。這是我第一次見到他太太跟兒子！必須說他太太好有氣質又好聊，兒子 Matthew 是一個超可愛的天使寶寶 (超愛笑又超 chill）
+第一天大約中午抵達墨爾本，下午立刻跟俄羅斯朋友 I 約見面 (這是我之前內推進 AWS 的朋友)。這是我第一次見到他太太跟兒子！必須說他太太好有氣質又好聊，兒子 Matthew 是一個超可愛的天使寶寶 (超愛笑又超 chill)
 
 {{< gallery cols="3" caption="墨爾本的韓餐～ 我們完全點太多XD" >}}
 {{< figure src="images/medium-1*x9MDnMbbKv9t-ruvsLHrPw.jpg" alt="墨爾本韓式料理大餐" >}}
@@ -40,14 +40,14 @@ episodeseries: ["2025 墨爾本澳網行"]
 
 必須說我大推這間位於 Docklands 的 [Daybreak cafe ](https://www.daybreakcafe.com.au/)
 
-*咖啡爆炸好喝，餐點也好吃（是亞洲咖啡店)。當初只是想找個離旅館近的咖啡廳聚會，沒想到是個意外的驚喜~*
+*咖啡爆炸好喝，餐點也好吃 (是亞洲咖啡店)。當初只是想找個離旅館近的咖啡廳聚會，沒想到是個意外的驚喜～*
 
 {{< gallery cols="2" caption="Daybreak cafe 太有水準了吧！" >}}
 {{< figure src="images/medium-1*3QGgpLYqTa8njm4QTLcVuw.jpg" alt="Daybreak cafe 精緻咖啡" >}}
 {{< figure src="images/medium-1*hwomF-3ethAj2uw8sEcyIA.jpg" alt="Daybreak cafe 美味餐點" >}}
 {{< /gallery >}}
 
-接著下午跟 Jen 一起去逛了 Fitzroy market & artist market，不得不說兩者都有點失望，感覺攤位性質很重複，藝術品不是手工首飾就是手繪，Fitzroy market 還有很多賣二手衣物的攤位，但也不是我們感興趣的風格lol
+接著下午跟 Jen 一起去逛了 Fitzroy market & artist market，不得不說兩者都有點失望，感覺攤位性質很重複，藝術品不是手工首飾就是手繪，Fitzroy market 還有很多賣二手衣物的攤位，但也不是我們感興趣的風格😂
 
 {{< gallery cols="2" >}}
 {{< figure src="images/medium-1*7Lxy-98mmkZnd2VkmbBwag.jpg" alt="Fitzroy market 手工藝品攤位" >}}
@@ -58,7 +58,7 @@ episodeseries: ["2025 墨爾本澳網行"]
 
 剛好知名可頌店 Lune (號稱世界第一可頌) 就在附近，回程時我們發現排隊人潮消失了，所以就想說去試試。
 
-結論：可頌是好吃的，可以看到中央廚房很酷，但世界第一真的不至於（我隨隨便便可以舉出兩三家更好吃的）。然後內用的人工候位系統簡直笨到讓我生氣耶，做人/做事可不可以聰明一點 囧
+結論：可頌是好吃的，可以看到中央廚房很酷，但世界第一真的不至於 (我隨隨便便可以舉出兩三家更好吃的)。然後內用的人工候位系統簡直笨到讓我生氣耶，做人/做事可不可以聰明一點 囧
 
 {{< gallery cols="2" caption="Lune" >}}
 {{< figure src="images/medium-1*xFLzR7JH8DLfwtkpImgiXQ.jpg" alt="Lune 可頌店中央廚房" >}}
@@ -82,13 +82,13 @@ episodeseries: ["2025 墨爾本澳網行"]
 {{< figure src="images/medium-1*z5SLEb-5ggAN2IotkvIVHg.jpg" alt="澳網比賽進行中" >}}
 {{< /gallery >}}
 
-我看到了男單世界第一 Sinner （義大利選手）跟世界第 9 Rune (丹麥選手)的比賽，真心是超級爆炸好看！兩個人都打得超好
+我看到了男單世界第一 Sinner (義大利選手) 跟世界第 9 Rune (丹麥選手) 的比賽，真心是超級爆炸好看！兩個人都打得超好
 
 雖然 Sinner 的發球還是更勝一籌！
 
 而且我覺得買坐票是值得的，我的票雖然是倒數第三排，但現場看還是很清楚。而且大場館的氣氛跟不用特地買坐票的小場館真的差很多。
 
-我還看了世界男單第三 Alcaraz (西班牙)的練習，他的暖身動作讓我超傻眼，然後暖身結束他就脫上衣了！！！我在 IG 發完影片之後他立刻就收穫好幾個新女粉，還有朋友說「澳網居然可以看到這種好東西」XDDD
+我還看了世界男單第三 Alcaraz (西班牙) 的練習，他的暖身動作讓我超傻眼，然後暖身結束他就脫上衣了！！！我在 IG 發完影片之後他立刻就收穫好幾個新女粉，還有朋友說「澳網居然可以看到這種好東西」XDDD
 
 {{< gallery cols="2" >}}
 {{< figure src="images/medium-1*1f6snXEPsf37byBuMZdu_w.jpg" alt="Alcaraz 練習暖身動作" >}}
@@ -107,7 +107,7 @@ episodeseries: ["2025 墨爾本澳網行"]
 {{< figure src="images/medium-1*PHS3D5IjWVQEx2cxFDzhDg.jpg" alt="澳網限定紀念品" >}}
 {{< /gallery >}}
 
-最後我要說澳網的紀念品超級好買，很多東西我都很心動（雖然最後很克制只買了一頂帽子)。
+最後我要說澳網的紀念品超級好買，很多東西我都很心動 (雖然最後很克制只買了一頂帽子)。
 
 {{< gallery cols="2" >}}
 {{< figure src="images/medium-1*KGrjyZvoFG0HrQ6SvMTiwg.jpg" alt="澳網紀念品商店" >}}
@@ -120,7 +120,7 @@ episodeseries: ["2025 墨爾本澳網行"]
 本文澳幣換算台幣的金額以「1 澳幣≈22 台幣」粗略換算，方便讀者參考；實際匯率會隨時間變動，請以換匯當時的匯率為準。
 {{< /exchange-note >}}
 
-最後要說整個澳網就跟嘉年華一樣，氣氛超好，我推薦每個人都去參加！最便宜的坐票大概 $130（約 2,860 台幣） 就可以坐主場館了，如果覺得太貴，也可以買！$19（約 418 台幣） 的 ground pass 進去感受氣氛，我大推！
+最後要說整個澳網就跟嘉年華一樣，氣氛超好，我推薦每個人都去參加！最便宜的坐票大概 $130 (約 2,860 台幣) 就可以坐主場館了，如果覺得太貴，也可以買！$19 (約 418 台幣) 的 ground pass 進去感受氣氛，我大推！
 
 {{< gallery cols="2" >}}
 {{< figure src="images/medium-1*Mtu0cqa3A54GaJO79A0w8Q.jpg" alt="澳網嘉年華活動氣氛" >}}

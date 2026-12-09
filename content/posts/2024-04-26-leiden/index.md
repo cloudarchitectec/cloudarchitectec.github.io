@@ -1,6 +1,6 @@
 ---
 
-title: "[一個女生的歐洲獨旅]： 2024.04.26 荷蘭 萊登 (Leiden) 荷蘭最古老的大學城"
+title: "[一個女生的歐洲獨旅]：2024.04.26 荷蘭 萊登 (Leiden) 荷蘭最古老的大學城"
 description: "回到我當年交換的荷蘭萊登大學，這座荷蘭最古老的大學城跟記憶中差不多。"
 date: 2024-04-26
 slug: "2024-04-26-leiden"
@@ -34,7 +34,7 @@ episodeseries: ["一個女生的歐洲獨旅"]
 {{< figure src="images/medium-1*0s3FAE_foWD-2171Szt2Gg.jpg" alt="荷蘭最古老大學城街景" >}}
 {{< /gallery >}}
 
-本來想買個萊登大學 T 來紀念一下，結果逛了一下他們的大學紀念品店，只有幾件零星(而且很醜的大學 T），看起來根本就是個 thrift shop，簡直太讓人失望了QAQ
+本來想買個萊登大學 T 來紀念一下，結果逛了一下他們的大學紀念品店，只有幾件零星 (而且很醜的大學 T)，看起來根本就是個 thrift shop，簡直太讓人失望了QAQ
 
 {{< gallery cols="2" caption="右邊是路上小店賣的萊登帆布袋，超可愛！" >}}
 {{< figure src="images/medium-1*fU7GqJJRGuuMe69EjziGGg.jpg" alt="萊登大學紀念品店" >}}
@@ -53,7 +53,7 @@ episodeseries: ["一個女生的歐洲獨旅"]
 
 沒想到她是對的！因為吃到一半真的好膩，推薦加糖漿食用因為跟培根比較合。
 
-萊登這個小鎮真的不大，稍微逛了一下之後我就回到了海牙。從外面欣賞了國會大廈（Binnenhof）、騎士之館（Ridderzaal）跟旁邊的霍夫菲法湖（Hofvijver），天氣好時這裡真的很適合散步！
+萊登這個小鎮真的不大，稍微逛了一下之後我就回到了海牙。從外面欣賞了國會大廈 (Binnenhof)、騎士之館 (Ridderzaal) 跟旁邊的霍夫菲法湖 (Hofvijver)，天氣好時這裡真的很適合散步！
 
 ![海牙國會大廈 Binnenhof](images/medium-1*50KNZ2p6tQvcqdwZk8h0WA.jpg)
 

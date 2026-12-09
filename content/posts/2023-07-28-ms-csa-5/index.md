@@ -13,12 +13,12 @@ cover:
     photographer_url: "https://unsplash.com/@markusspiske"
     photo_url: "https://unsplash.com"
 images: ['images/medium-0*Sre5eGm5dFF7JeEH.jpg', 'images/medium-1*VS549NIHXaMLhE-uWxMEFw.png', 'images/medium-1*8FdXsGkwfRdYB3Utx04WDQ.png', 'images/medium-1*rPJ6z5tyTlYi-Y9HOHjSjg.png', 'images/medium-1*qkTZTIDoUHmGQuEiFoHSsA.png', 'images/medium-1*nFCwCRcRBsnWHyPQkg8YhQ.png']
-categories: ["澳洲職場"]
+categories: ["澳洲求職"]
 tags: ["微軟", "Solution Architect","雲端架構師"]
 episodeseries: ["微軟雲端架構師職位解析"]
 ---
 
-這篇文章是《[微軟雲端架構師 (Solution Architect) 職位解析]》系列的最終章。這個系列總共有五篇文章，以雲端架構師在日常工作中最主要的任務為例 :
+這篇文章是《[微軟雲端架構師 (Solution Architect) 職位解析]》系列的最終章。這個系列總共有五篇文章，以雲端架構師在日常工作中最主要的任務為例：
 
   1. [《[微軟雲端架構師 (Solution Architect) 職位解析] 1：Org Chart》](2023-07-28-ms-csa-1)
   2. [《[微軟雲端架構師 (Solution Architect) 職位解析] 2：Solution Architecting》](/posts/2023-07-28-ms-csa-2/)
@@ -34,7 +34,7 @@ episodeseries: ["微軟雲端架構師職位解析"]
 
 ### Sales Pipeline
 
-Solution Architect 這個職位在不同公司或是不同地方(例如 service companies like AWS/Microsoft、consulting companies like Accenture/EY 或是 customer side like 銀行/一般企業)，可能會有不一樣的職責。
+Solution Architect 這個職位在不同公司或是不同地方 (例如 service companies like AWS/Microsoft、consulting companies like Accenture/EY 或是 customer side like 銀行/一般企業)，可能會有不一樣的職責。
 
 但在微軟，Solution Architect 就是 technical sales，也就是說我們的薪資組成裡面有 25% 是 sales commission，實際計算的公式有點複雜，但裡面佔比例最高的要素我們叫做 Azure Consumption Revenue (ACR)。
 
@@ -42,7 +42,7 @@ Solution Architect 這個職位在不同公司或是不同地方(例如 service 
 本文澳幣換算台幣的金額以「1 澳幣≈22 台幣」粗略換算，方便讀者參考；實際匯率會隨時間變動，請以換匯當時的匯率為準。
 {{< /exchange-note >}}
 
-假設 ABC 銀行是微軟的客戶，ABC 銀行打算把他們的核心銀行系統從 on-premises data centre 搬到 Azure 上，上雲後他們一個月花在 Azure Infrastructure (例如 Azure VMs, ExpressRoute, VPN, storage accounts, SQL database etc)上的錢是 $100,000（約 2,200,000 台幣）/月，這 10 萬塊就是我這個 account 的 ACR。
+假設 ABC 銀行是微軟的客戶，ABC 銀行打算把他們的核心銀行系統從 on-premises data centre 搬到 Azure 上，上雲後他們一個月花在 Azure Infrastructure (例如 Azure VMs, ExpressRoute, VPN, storage accounts, SQL database etc) 上的錢是 $100,000 (約 2,200,000 台幣)/月，這 10 萬塊就是我這個 account 的 ACR。
 
 假設這個 migration project 的設計在三月談好了，預計七月開始部署到雲上，這個項目預計做到年底完成，所以我在 sales pipeline 上就必須要列出像下面這個表格，上面寫著客戶預計在哪個日期部署哪些服務、這些服務會花多少錢、以及每個 milestone 的進度。
 
@@ -50,13 +50,13 @@ Solution Architect 這個職位在不同公司或是不同地方(例如 service 
 
 ### 執行上的困難
 
-如果順利完成那就還好，如果有任何問題（例如進度不如預期、或是客戶突然發現有實行上的困難、或是客戶突然沒預算了），那就必須要在系統上寫筆記、寫原因，然後我就會開始被我的經理追殺，然後我的經理就會被微軟的高層追殺。
+如果順利完成那就還好，如果有任何問題 (例如進度不如預期、或是客戶突然發現有實行上的困難、或是客戶突然沒預算了)，那就必須要在系統上寫筆記、寫原因，然後我就會開始被我的經理追殺，然後我的經理就會被微軟的高層追殺。
 
 我前面說過 Microsoft ANZ (Australia & New Zealand) 追求的是 100% forecasting accuracy，也就是說這個我今年三月訂好的計畫只要有任何時間或是金額上的更動都不行。
 
 ![雲端移轉項目實際執行狀況](images/medium-1*8FdXsGkwfRdYB3Utx04WDQ.png "實際上的項目進度")
 
-  1. 例如客戶說「EC 啊～我們這個項目的進度有點延遲，八月的 migration 我們現在可能要延遲兩週，變成 9/15 才能部署」。我就要在系統裡做筆記，然後通知我的經理，然後我的經理就會問我說是什麼問題呢？微軟要怎麼幫助他們呢？我說客戶好像沒錢，不如你幫他出錢？XD (這是開玩笑的，但客戶很常有預算問題是真的，下面會更詳細說明)。
+  1. 例如客戶說「EC 啊～我們這個項目的進度有點延遲，八月的 migration 我們現在可能要延遲兩週，變成 9/15 才能部署」。我就要在系統裡做筆記，然後通知我的經理，然後我的經理就會問我說是什麼問題呢？微軟要怎麼幫助他們呢？我說客戶好像沒錢，不如你幫他出錢？XD(這是開玩笑的，但客戶很常有預算問題是真的，下面會更詳細說明)。
   2. 或是客戶說「EC 啊～我們這個項目的進度有點延遲，八月我們只能 migrate 50 個 VMs」，然後我的經理就會說「EC 啊～你八月的 ACR 怎麼只有一萬呢？這樣不行啊，快跟我解釋一下為什麼，我要去跟微軟高層解釋。」
 
 
@@ -92,11 +92,11 @@ SA 的工作除了要幫 ABC 銀行規劃他們在 Azure 雲上的 architecture 
 
 ### 工作時間分配
 
-如果讓我換一個圓餅圖來表示 SA 的工作時間分配，其實是長這樣子的（前提：這是以微軟的 SA 工作為例，聽說 AWS 的 SA 不需要花這麼多時間在 Sales Pipeline Management）
+如果讓我換一個圓餅圖來表示 SA 的工作時間分配，其實是長這樣子的 (前提：這是以微軟的 SA 工作為例，聽說 AWS 的 SA 不需要花這麼多時間在 Sales Pipeline Management)
 
 ![微軟雲端架構師工作內容分布圖](images/medium-1*nFCwCRcRBsnWHyPQkg8YhQ.png "Microsoft CSA Work Distribution")
 
-- **Task 1 Presentation/Workshops & Task 2 Technical Guidance/Customer Meeting**：算是技術相關的工作內容，合起來佔 30%。但我其實也很好奇，你們覺得提供 technical guidance、creating technical demo & poc、 presentation 這樣就算是一個技術職位嗎? 還是只有 hardcore programming 才算哈哈？ 我打算之後來寫一篇《Software Engineer、Cloud Engineer、DevOps Engineer，你寫的 code 跟我寫的到底有什麼不同?》，裡面會提供一些 code samples，來進一步跟大家解析這三個 engineer 職位的不同，有興趣的人請在下方加 1 XD
+- **Task 1 Presentation/Workshops & Task 2 Technical Guidance/Customer Meeting**：算是技術相關的工作內容，合起來佔 30%。但我其實也很好奇，你們覺得提供 technical guidance、creating technical demo & poc、 presentation 這樣就算是一個技術職位嗎？還是只有 hardcore programming 才算哈哈？ 我打算之後來寫一篇《Software Engineer、Cloud Engineer、DevOps Engineer，你寫的 code 跟我寫的到底有什麼不同？》，裡面會提供一些 code samples，來進一步跟大家解析這三個 engineer 職位的不同，有興趣的人請在下方加 1 XD
 
 - Task 3 Researching and Learning new technology： 佔 15%，算是工作上的福利，因為可以用工作時間學習新技術，這點我很喜歡。
 
@@ -106,10 +106,10 @@ SA 的工作除了要幫 ABC 銀行規劃他們在 Azure 雲上的 architecture 
 
 ### 結語
 
-如果你成功追完這個連載系列，我必須要幫你拍拍手！也請你們下方留言告訴我:
+如果你成功追完這個連載系列，我必須要幫你拍拍手！也請你們下方留言告訴我：
 
-  1. 如果你不是微軟雲端架構師 (Azure Cloud Solution Architect)，你覺得這個職位符合你對於技術職位 (technical role) 的想像嗎?
-  2. 如果你是微軟雲端架構師，你覺得我對於 CSA 的工作描述還算客觀嗎?
+  1. 如果你不是微軟雲端架構師 (Azure Cloud Solution Architect)，你覺得這個職位符合你對於技術職位 (technical role) 的想像嗎？
+  2. 如果你是微軟雲端架構師，你覺得我對於 CSA 的工作描述還算客觀嗎？
 
 
 希望這個系列可以幫助大家更了解這個職位～ 

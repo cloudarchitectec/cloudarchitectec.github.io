@@ -12,7 +12,7 @@ cover:
     photographer_url: "https://unsplash.com/@nunchakouy"
     photo_url: "https://unsplash.com"
 images: ['images/medium-0*-brIU6Z7a6AQFe6B.jpg', 'images/medium-1*dfEZmprhjLRQ-EhGWGVL9g.png', 'images/medium-1*uvMwEGVDyxV5k7f3r11mrg.png', 'images/medium-1*S6AtYTqhXWKoe6V9YXsGJg.png', 'images/medium-1*xeIZ_bTlaYfiXqpDIWnCFw.png', 'images/medium-1*rJfwKwq1-XkI3sCHPvHKVQ.png']
-categories: ["澳洲職場"]
+categories: ["澳洲求職"]
 tags: ["雲端架構師", "DevOps 工程師"]
 
 ---
@@ -20,7 +20,7 @@ tags: ["雲端架構師", "DevOps 工程師"]
 
 ### 前言
 
-除了 Solution Architect 這個職位之外，很多人也都會問我「EC，所謂的 Cloud Architect/Cloud Consultant/Cloud Engineer 又是怎樣的職位? 跟 Solution Architect 一樣嗎？」
+除了 Solution Architect 這個職位之外，很多人也都會問我「EC，所謂的 Cloud Architect/Cloud Consultant/Cloud Engineer 又是怎樣的職位？跟 Solution Architect 一樣嗎？」
 
 所以我決定要以我個人本身的經驗，透過一些實際的 code samples 來進一步跟大家解析這三個工程師職位的不同！
 
@@ -30,15 +30,15 @@ tags: ["雲端架構師", "DevOps 工程師"]
 
 [《[微軟雲端架構師 (Solution Architect) 職位解析] 1：Org Chart》](2023-07-28-ms-csa-1)
 
-跟讀者們或是朋友們聊天時，他們對我提出的第一個問題總是，「所以雲端架構師(Solution Architect) 到底是在做什麼?」但我每次解釋後，大家看起來還是一知半解…
+跟讀者們或是朋友們聊天時，他們對我提出的第一個問題總是，「所以雲端架構師 (Solution Architect) 到底是在做什麼？」但我每次解釋後，大家看起來還是一知半解⋯⋯
 
 ### 軟體工程師 (Software Engineer)
 
-其實這個分類裡又可以分成寫系統軟體跟寫網頁軟體的工程師。近年來掀起一陣轉職風潮的工程師職位主要屬於網頁軟體的類別，因為入門門檻比較低，其中又可以再細分成：前端工程師 (Frontend Engineer)、後端工程師(Backend Engineer)、全端工程師 (Full-Stack Engineer)。
+其實這個分類裡又可以分成寫系統軟體跟寫網頁軟體的工程師。近年來掀起一陣轉職風潮的工程師職位主要屬於網頁軟體的類別，因為入門門檻比較低，其中又可以再細分成：前端工程師 (Frontend Engineer)、後端工程師 (Backend Engineer)、全端工程師 (Full-Stack Engineer)。
 
   * **前端工程師** ：前端工程師所寫的程式通常跟網頁介面相關，也就是使用者可以看到、也可以互動的地方。例如說網站的首頁、表格等等。基本的技能樹有：HTML、CSS、JavaScript，跟常見的前端框架例如 React、Angular、 Vue。
   * **後端工程師** ：後端工程師所寫的程式通常跟網頁邏輯以及 API 相關，也就是使用者通常看不到的地方。後端工程師通常也會需要有資料庫 (database) 相關的知識跟技能，例如至少要會寫一點 SQL (Structured Query Language) 之類的。基本的技能樹有：REST API、GraphQL 等等。關於資料庫管理，其實這裡還有一個專門的職位叫 DBA (Database Admin)，但這跟我們今天的主題離得比較遠，所以我就不細談了。
-  * **全端工程師** ：顧名思義，也就是前端跟後端的工作都要會做。當年我轉職的時候(2020 年)，澳洲的 IT 業界普遍有個迷思，就是後端工程師 跟全端工程師 才是真正厲害的工程師，而前端工程師 就只是改改 HTML/CSS 而已。但我其實不這麼認為！我認為前端跟後端各有他們專精的地方跟有趣的地方，而所謂的全端，我覺得有時候也只是慣老闆們開不出兩個職位的薪水的藉口而已？XD
+  * **全端工程師** ：顧名思義，也就是前端跟後端的工作都要會做。當年我轉職的時候 (2020 年)，澳洲的 IT 業界普遍有個迷思，就是後端工程師 跟全端工程師 才是真正厲害的工程師，而前端工程師 就只是改改 HTML/CSS 而已。但我其實不這麼認為！我認為前端跟後端各有他們專精的地方跟有趣的地方，而所謂的全端，我覺得有時候也只是慣老闆們開不出兩個職位的薪水的藉口而已？XD
 
 
 
@@ -96,7 +96,7 @@ DevOps 工程師的技能樹有：
   * **infrastructure as code (IaC)** : 如果是 AWS 平台那就是 AWS CloudFormation in Json or YAML、SDK、CDK。如果是 Azure 平台那就是 Bicep 或 Azure Resource Manager。如果是要跨平台的話，目前業界最常用的工具是 Terraform。
   * **程式語言** ：最常見的是 TypeScript 或 Python。
   * CI/CD tools: AWS 的 CodePipeline 系列、Azure 的 Azure DevOps、第三方軟體像是 Jenkins、Octopus Deploy 等等
-  * Logging/monitoring： AWS CloudWatch、Azure Monitor、DataDog、Splunk 等等
+  * Logging/monitoring：AWS CloudWatch、Azure Monitor、DataDog、Splunk 等等
   * **Scripting** ：Bash script, PowerShell script
 
 
@@ -113,7 +113,7 @@ DevOps 工程師的技能樹有：
 
 後來第二份工作是在微軟當 Solution Architect，我覺得這個職位其實不是很適合我。如果看過我相關文章的讀者肯定知道為什麼，這裡就不多說了XD
 
-最近開始在能源公司當 DevOps Engineer，目前做了三個禮拜我天天都超級開心！因為我目前的技能樹只點在雲端技術跟雲端平台上(喔～還有軟體開發，我當年 coding bootcamp 學的是 JavaScript、React、MongoDB、 Express)，所以很多 DevOps 概念、技術跟工具對我來說都是新的，每天都在學習新東西！例如我最近在寫 PowerShell scripting 來改善我們的 deployment pipeline (我從來沒寫過 PowerShell，但是我當年學習的程式概念還在，所以邊學邊寫也是非常有趣)，我的第一個 PR 已經進 production 了，非常有成就感!!! 還收到來自 developer 的感謝XD
+最近開始在能源公司當 DevOps Engineer，目前做了三個禮拜我天天都超級開心！因為我目前的技能樹只點在雲端技術跟雲端平台上 (喔～還有軟體開發，我當年 coding bootcamp 學的是 JavaScript、React、MongoDB、 Express)，所以很多 DevOps 概念、技術跟工具對我來說都是新的，每天都在學習新東西！例如我最近在寫 PowerShell scripting 來改善我們的 deployment pipeline (我從來沒寫過 PowerShell，但是我當年學習的程式概念還在，所以邊學邊寫也是非常有趣)，我的第一個 PR 已經進 production 了，非常有成就感！！！還收到來自 developer 的感謝XD
 
 希望我可以繼續順利在 DevOps Engineer 的路上走下去～
 

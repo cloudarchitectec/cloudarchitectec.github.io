@@ -12,14 +12,14 @@ cover:
     photographer_url: "https://unsplash.com/@smartworkscoworking"
     photo_url: "https://unsplash.com"
 images: ['images/medium-0*K1HNZvbky5n_Ejol.jpg', 'images/medium-1*lyXDbo3hHfU9-jWc-dR0DA.png', 'images/medium-1*U4ue47g8V7hSuywpvW0e0w.png']
-categories: ["澳洲職場"]
+categories: ["澳洲求職"]
 tags: ["微軟", "Solution Architect","雲端架構師"]
 episodeseries: ["微軟雲端架構師職位解析"]
 ---
 
-跟讀者們或是朋友們聊天時，他們對我提出的第一個問題總是「所以雲端架構師 (Solution Architect) 到底是在做什麼?」但我每次解釋後，大家看起來還是一知半解。所以我決定用近期在工作上遇到的實際案例，來描述一下雲端架構師的日常工作內容，希望可以增進大家對於這個職位的了解。
+跟讀者們或是朋友們聊天時，他們對我提出的第一個問題總是「所以雲端架構師 (Solution Architect) 到底是在做什麼？」但我每次解釋後，大家看起來還是一知半解。所以我決定用近期在工作上遇到的實際案例，來描述一下雲端架構師的日常工作內容，希望可以增進大家對於這個職位的了解。
 
-這個系列預計會有五篇文章，以雲端架構師在日常工作中最主要的任務為例 :
+這個系列預計會有五篇文章，以雲端架構師在日常工作中最主要的任務為例：
 
   1. **Org Chart >> 你正在閱讀的文章**
   2. Solution Architecting
@@ -27,10 +27,10 @@ episodeseries: ["微軟雲端架構師職位解析"]
   4. Technical Presentation/Workshops
   5. Sales Pipeline Management
 
-**我希望大家在看完這個系列之後，可以留言告訴我:**
+**我希望大家在看完這個系列之後，可以留言告訴我：**
 
-  1. 如果你不是微軟雲端架構師 (Azure Cloud Solution Architect)，你覺得這個職位符合你對於技術職位 (technical role) 的想像嗎?
-  2. 如果你是微軟雲端架構師 (對，我最近發現有同事會看我的部落格! 太可怕了QAQ)，你覺得我對於 CSA 的工作描述還算客觀嗎?
+  1. 如果你不是微軟雲端架構師 (Azure Cloud Solution Architect)，你覺得這個職位符合你對於技術職位 (technical role) 的想像嗎？
+  2. 如果你是微軟雲端架構師 (對，我最近發現有同事會看我的部落格！太可怕了QAQ)，你覺得我對於 CSA 的工作描述還算客觀嗎？
 
 **當然，總是要先放一下免責聲明XD**
 
@@ -40,39 +40,39 @@ episodeseries: ["微軟雲端架構師職位解析"]
 
 ### 核心組織架構：ATU、STU、CSU
 
-開始這個系列前，為了讓大家更了解架構師這個職位的背景，先來簡單講一下微軟目前的組織架構圖(PS: 這個東西每年都在改，所以我現在是以 FY24 的配置來講，上一個財政年 FY23 是沒有 Technical Specialist 的。)
+開始這個系列前，為了讓大家更了解架構師這個職位的背景，先來簡單講一下微軟目前的組織架構圖 (PS: 這個東西每年都在改，所以我現在是以 FY24 的配置來講，上一個財政年 FY23 是沒有 Technical Specialist 的。)
 
-雲端架構師 (Cloud Solution Architect) 隸屬於 CSU (Customer Success Unit)，基本上分為三個領域: Core/Infrastructure、Application Innovation、Data & AI。CSA 跟 Specialist「通常來說」是一對一的關係，也就是說 Specialist 有哪些客戶 (accounts)，CSA 負責的就是那些客戶。
+雲端架構師 (Cloud Solution Architect) 隸屬於 CSU (Customer Success Unit)，基本上分為三個領域：Core/Infrastructure、Application Innovation、Data & AI。CSA 跟 Specialist「通常來說」是一對一的關係，也就是說 Specialist 有哪些客戶 (accounts)，CSA 負責的就是那些客戶。
 
-**微軟的銷售階段分為五個階段(我不能講太細，怕洩漏公司機密XD)，但簡單來說:**
+**微軟的銷售階段分為五個階段 (我不能講太細，怕洩漏公司機密XD)，但簡單來說：**
 
-  * 階段 1 是 ATU 負責： AE 負責 account management，ATS 是 AE 的 technical counterpart，負責技術相關的部分。
+  * 階段 1 是 ATU 負責：AE 負責 account management，ATS 是 AE 的 technical counterpart，負責技術相關的部分。
   * **階段 2 & 3 由 STU 負責**：Specialist 是銷售人員。FY24 之後會有一個 TS 職位，也就是 Specialist 的 technical counterpart，負責技術相關的部分。TS 雖然是 FY24 的新職缺，但其實微軟以前是有這個職位的，只不過他們五年前因為組織改革 (re-organisation) 的原因，把這個職位移除了。沒想到五年後這個職位又復活了XD
-  * 階段 4 & 5 由 CSU 負責：在沒有 TS 之前，CSA (也就是我)就是 Specialist 的 technical counterpart，也就是說當 Specialist 跟客戶談好，確定他們的 requirements, solution design, project plan & expected Azure costs 之後，就由 CSA 接手，負責確保客戶最終在 Azure 上的部署能順利完成。
+  * 階段 4 & 5 由 CSU 負責：在沒有 TS 之前，CSA (也就是我) 就是 Specialist 的 technical counterpart，也就是說當 Specialist 跟客戶談好，確定他們的 requirements, solution design, project plan & expected Azure costs 之後，就由 CSA 接手，負責確保客戶最終在 Azure 上的部署能順利完成。
 
 ![微軟核心組織架構圖](images/medium-1*lyXDbo3hHfU9-jWc-dR0DA.png "Core Org Chart")
 
-好，請大家靜下心來看一下這張圖，你們覺得上面這張圖有什麼問題?
+好，請大家靜下心來看一下這張圖，你們覺得上面這張圖有什麼問題？
 
 答案是，請問一個客戶到底需要多少個技術/sales/account management 職位來 carry? 哈哈
 
 ### 外核心組織架構：Corp CSA、FastTrack、GBB、Support、PG
 
-但這還沒有結束喔~ 其實上面那張圖並不是全貌，在我身為 Azure Infra CSA 的日常生活中，其實我還要跟這些人打交道。以下這五組人馬分別屬於不同的 organisation unit，但顯然我用來畫圖的顏色已經用完了XD:
+但這還沒有結束喔～其實上面那張圖並不是全貌，在我身為 Azure Infra CSA 的日常生活中，其實我還要跟這些人打交道。以下這五組人馬分別屬於不同的 organisation unit，但顯然我用來畫圖的顏色已經用完了XD:
 
 {{< exchange-note >}}
 本文澳幣換算台幣的金額以「1 澳幣≈20 台幣」粗略換算，方便讀者參考；實際匯率會隨時間變動，請以換匯當時的匯率為準。
 {{< /exchange-note >}}
 
   * Corp CSA: 技術職，但也只能提供 technical advisory。基本上如果一般 CSA 搞不定時，就可以在內部系統上 lodge requests 找 Corp CSA 幫忙。這個是按 request 算的，基本上解決完一個 request 的問題他們就走了。下次要再找他們，就得要在內部系統上再提一次 request。
-  * FastTrack: 技術職，但也只能提供 technical advisory。雖然請他們的門檻其實不高，一個月在 Azure 上花 1 萬澳幣（約 20 萬台幣）就可以了(一年 12 萬澳幣，約 240 萬台幣)。對於我負責的企業型客戶來說，根本小菜一碟(我的客戶一個月大概在 Azure 上花幾十萬澳幣到幾百萬澳幣都有可能)。但是 FTA 資源有限，基本上是大型的項目才有可能請到他們，FTA 算是比較長期的資源，沒有固定的時間長短。
-  * **GBB** : 技術職，但也只能提供 technical advisory。不過 GBB 可以說是微軟內部的技術菁英，雖然他們也是 advisory 的角色，但是他們通常都有豐富的業界實務經驗，而且 GBB 跟 PG 走得很近，他們常常可以獲得 Azure services 的第一手消息。所以如果你是一個 Azure 客戶，然後你的 Specialist/CSA 可以幫你找到 GBB，那你就有福了!
+  * FastTrack: 技術職，但也只能提供 technical advisory。雖然請他們的門檻其實不高，一個月在 Azure 上花 1 萬澳幣 (約 20 萬台幣) 就可以了 (一年 12 萬澳幣，約 240 萬台幣)。對於我負責的企業型客戶來說，根本小菜一碟 (我的客戶一個月大概在 Azure 上花幾十萬澳幣到幾百萬澳幣都有可能)。但是 FTA 資源有限，基本上是大型的項目才有可能請到他們，FTA 算是比較長期的資源，沒有固定的時間長短。
+  * **GBB** : 技術職，但也只能提供 technical advisory。不過 GBB 可以說是微軟內部的技術菁英，雖然他們也是 advisory 的角色，但是他們通常都有豐富的業界實務經驗，而且 GBB 跟 PG 走得很近，他們常常可以獲得 Azure services 的第一手消息。所以如果你是一個 Azure 客戶，然後你的 Specialist/CSA 可以幫你找到 GBB，那你就有福了！
   * Support: 技術職，Support 可以看到後端數據，這是上面三個組跟我本人都做不到的，所以如果客戶有 implementation 跟 troubleshooting 相關的問題，我們一律建議你直接在 Azure 平台上 raise support tickets 就可以了。你寄信給我是沒有用的，因為我沒有後台權限。而且說真的，不管是 CSA、Corp CSA、FastTrack、GBB 能給的都是 advisory guidance，實作上面你問我們真的是沒有用，我們最多也只能在自己的 Azure portal 上試圖模擬一下。但如果你是相關人士，你就知道企業客戶的 production scale deployment 豈是我在自己的 Azure portal 上能模擬的XD
-  * PG: 技術職，負責真正開發 Azure services 的工程師，通常都在西雅圖。基本上除非你的 CSA 有特殊關係，不然是找不到 PG 來幫忙的。(像我就沒有特殊關係lol)
+  * PG: 技術職，負責真正開發 Azure services 的工程師，通常都在西雅圖。基本上除非你的 CSA 有特殊關係，不然是找不到 PG 來幫忙的。(像我就沒有特殊關係😂)
 
 ![微軟擴展組織架構圖](images/medium-1*U4ue47g8V7hSuywpvW0e0w.png "Extended Core Org Chart")
 
-這也是為什麼我一開始加入微軟時總是昏頭轉向，因為光是技術職位就有 ATS、TS (這個是新的)、CSA x3、Corp CSA x 無限 (他們是分技術領域的，例如 networking、IoT、container 等等)、GBB x 10 (他們是分產品的，例如 networking、AVD、W365 等等)，還有 Support 跟 PG。一開始我遇到解決不了的技術問題，根本不知道要從哪個方向找資源，然後帶我的人也沒教。反正一切就是做中學，錯中學吧?XD
+這也是為什麼我一開始加入微軟時總是昏頭轉向，因為光是技術職位就有 ATS、TS (這個是新的)、CSA x3、Corp CSA x 無限 (他們是分技術領域的，例如 networking、IoT、container 等等)、GBB x 10 (他們是分產品的，例如 networking、AVD、W365 等等)，還有 Support 跟 PG。一開始我遇到解決不了的技術問題，根本不知道要從哪個方向找資源，然後帶我的人也沒教。反正一切就是做中學，錯中學吧？XD
 
 ### 結論
 
@@ -80,4 +80,4 @@ episodeseries: ["微軟雲端架構師職位解析"]
 
 下一篇要來講 Solution Architecting，也是我覺得 CSA 這個職位最專業，也最有技術力的地方，敬請期待吧～
 
-我上次在一個好朋友(他是台灣的高中英文老師，非 IT 專業)面前跟另一個資工所的學生聊完 solution architecting/solution design，他看我的眼神立刻就不一樣了XDD 可能是因為我之前只有在他面前抱怨過工作，沒有講過技術內容，我一講完我可以感受到他看我的眼神立刻充滿了崇拜哈哈哈哈
+我上次在一個好朋友 (他是台灣的高中英文老師，非 IT 專業) 面前跟另一個資工所的學生聊完 solution architecting/solution design，他看我的眼神立刻就不一樣了XDD 可能是因為我之前只有在他面前抱怨過工作，沒有講過技術內容，我一講完我可以感受到他看我的眼神立刻充滿了崇拜哈哈哈哈

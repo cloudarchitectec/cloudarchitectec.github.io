@@ -19,7 +19,11 @@
 {{- $alt := .Text -}}
 {{- $orientation := "" -}}
 {{- $figureClass := "post-figure" -}}
-{{- if $resource -}}
+{{- $isSVG := and $resource (eq $resource.MediaType.SubType "svg") -}}
+{{- if and $isSVG (eq $modifier "portrait") -}}
+  {{- $orientation = "portrait" -}}
+  {{- $figureClass = "post-figure post-figure--portrait" -}}
+{{- else if and $resource (not $isSVG) -}}
   {{- if gt $resource.Width $resource.Height -}}
     {{- $orientation = "landscape" -}}
   {{- else if lt $resource.Width $resource.Height -}}
@@ -62,7 +66,7 @@
 <source type="image/webp" srcset="{{ $webpSrcset }}" sizes="{{ $sizesAttr }}">
 {{- end }}
 <img src="{{ $src }}" alt="{{ $alt }}" loading="lazy" decoding="async"
-  {{- with $resource }} width="{{ .Width }}" height="{{ .Height }}"{{ end }}
+  {{- if and $resource (not $isSVG) }} width="{{ $resource.Width }}" height="{{ $resource.Height }}"{{ end }}
   {{- if eq $modifier "center" }} style="margin-inline:auto;display:block"{{ end }}>
 {{- if $webpSrcset }}
 </picture>

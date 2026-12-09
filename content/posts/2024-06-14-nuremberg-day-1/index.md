@@ -1,6 +1,6 @@
 ---
 
-title: "[一個女生的歐洲獨旅]： 2024.04.30 德國 紐倫堡 (Nuremberg) Day 1 — 第一個讓我想移居的德國城市"
+title: "[一個女生的歐洲獨旅]：2024.04.30 德國 紐倫堡 (Nuremberg) Day 1 — 第一個讓我想移居的德國城市"
 description: "德國紐倫堡第一天：紐倫堡香腸午餐、紐倫堡城堡，以及我整趟歐洲行最喜歡的市立博物館。"
 seoTitle: "一個女生的歐洲獨旅：紐倫堡 Day 1 — 第一個讓我想移居的德國城市"
 date: 2024-06-14
@@ -18,7 +18,7 @@ episodeseries: ["一個女生的歐洲獨旅"]
 
 住在法蘭克福的這兩個晚上我真的是很喜歡透過大窗戶觀察外面的行人XD
 
-覬覦了轉角那家麵包店兩天後，我在 check out 當天早上 6:35 下樓買了他們今天新鮮烤好的蝴蝶餅 (pretzel) ，外層鹹香香酥，內層有嚼勁又不會太硬！配上我的自製拿鐵，太好吃了~
+覬覦了轉角那家麵包店兩天後，我在 check out 當天早上 6:35 下樓買了他們今天新鮮烤好的蝴蝶餅 (pretzel)，外層鹹香香酥，內層有嚼勁又不會太硬！配上我的自製拿鐵，太好吃了～
 
 {{< gallery cols="3" >}}
 {{< figure src="images/medium-1*cEf2YgS2isLvWN_SxTaeiA.jpg" alt="德國傳統蝴蝶餅 Pretzel" >}}
@@ -30,15 +30,15 @@ episodeseries: ["一個女生的歐洲獨旅"]
 
 今天準備搭火車移動到紐倫堡 Nuremberg
 
-德國火車票購票時不會包含座位(不像台鐵，如果沒有特別指定的話系統都會自動幫你安排座位)，如果要預訂座位 (seat reservation)，需額外加上幾歐的手續費。如果不訂位，大家就是上車後先坐先得。
+德國火車票購票時不會包含座位 (不像台鐵，如果沒有特別指定的話系統都會自動幫你安排座位)，如果要預訂座位 (seat reservation)，需額外加上幾歐的手續費。如果不訂位，大家就是上車後先坐先得。
 
 上車後選好座位後，在德鐵 app 上輸入車廂及座位號碼即可完成 check in，就可以直接略過查票這個程序啦 (查票員可以從他們手上的機器看到你的 check in 狀態，查票時就會直接跳過你，我覺得滿方便的)
 
 ![德鐵 DB App 電子座位預訂](images/medium-1*T1_b9XnnBlV1YMe3VU3wXw.jpg)
 
-這趟火車行我特地加價了 4 歐想來看看一等車廂跟二等車廂的差別（根據距離跟行程，一等車廂跟二等車廂的加價價格不一定，以訂票時的價格為主）。
+這趟火車行我特地加價了 4 歐想來看看一等車廂跟二等車廂的差別 (根據距離跟行程，一等車廂跟二等車廂的加價價格不一定，以訂票時的價格為主)。
 
-體驗過後我覺得其實兩種車廂差異不大，主要的差別在於一等車廂裡的乘客少很多(以價制量？😂)，腿部空間更寬一點。
+體驗過後我覺得其實兩種車廂差異不大，主要的差別在於一等車廂裡的乘客少很多 (以價制量？😂)，腿部空間更寬一點。
 
 但我覺得這位姊姊才是一等車廂的極致直接帶酒上來喝！後來我仔細一看姊姊的手拿包是全黑的 LV，果然是低調奢華XDD
 
@@ -59,7 +59,7 @@ episodeseries: ["一個女生的歐洲獨旅"]
 
 他們有超多博物館、有中世紀的歷史、藝術、交通發展史，有沈重的納粹發展史，而且非常安全、氣氛也很好，我這次住了兩個晚上，以後也會考慮再訪！
 
-這裡推薦大家可以先上網買好[紐倫堡卡(Nürnberg CARD+Fürth)](https://tourismus.nuernberg.de/en/booking/nuernberg-card-city-card/?fbclid=IwZXh0bgNhZW0CMTAAAR0cNbhR7DTQX82gI294ylSOrtbjpZPBetqIJu5MtMwihbpbjSNVaP0vbrM_aem_ZmFrZWR1bW15MTZieXRlcw#/)
+這裡推薦大家可以先上網買好[紐倫堡卡 (Nürnberg CARD+Fürth)](https://tourismus.nuernberg.de/en/booking/nuernberg-card-city-card/?fbclid=IwZXh0bgNhZW0CMTAAAR0cNbhR7DTQX82gI294ylSOrtbjpZPBetqIJu5MtMwihbpbjSNVaP0vbrM_aem_ZmFrZWR1bW15MTZieXRlcw#/)
 
 *，一下火車即可開始使用。這個卡可以免費去紐倫堡跟 Fürth 的 40 個景點，加搭乘所有的大眾運輸交通免費，一張卡要價 33€ (我算了一下，兩天內我的交通費 22.9 跟景點門票 51.5，加起來 74.4，等於省了一半的費用！*
 
@@ -89,7 +89,7 @@ episodeseries: ["一個女生的歐洲獨旅"]
 {{< figure src="images/medium-1*_3GMGPqdMhCe6rOGWy1vyg.jpg" alt="Nuremberg 皇帝城堡" >}}
 {{< /gallery >}}
 
-這裡是個免費看市景的好地方! 如果不想要付費參觀博物館的話，我覺得光是上來看城堡外面的風景都很值得！
+這裡是個免費看市景的好地方！如果不想要付費參觀博物館的話，我覺得光是上來看城堡外面的風景都很值得！
 
 我的紐倫堡卡可以換紐倫堡城堡的套票，其中包含 Deep well 展示很有趣！從上面看真的看不出這個中世紀水井有這麼深，所以導覽員會倒水下去井裡，然後大概要過 5–10 秒你才會聽到水聲，很促咪。
 
@@ -97,7 +97,7 @@ Bell Tower 滿好爬的，約五分鐘，但不爬也可以。因為其實城堡
 
 紐倫堡城堡的博物館本身也很值得一看，入城剪影實在太可愛。
 
-### 紐倫堡市立博物館(City Museum in Fembo house)
+### 紐倫堡市立博物館 (City Museum in Fembo house)
 
 {{< gallery cols="3" caption="紐倫堡市立博物館" >}}
 {{< figure src="images/medium-1*w3v2ZrjBh5MV70OGUFrjMg.jpg" alt="Fembo House 市立博物館" >}}

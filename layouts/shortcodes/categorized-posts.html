@@ -32,6 +32,11 @@
   <a class="cat-jump-item" href="#cat-{{ . | anchorize }}">{{ partial "category_icon.html" . }}<span>{{ . }}</span></a>
   {{- end }}
 {{- end }}
+{{- range site.Data.categories.uncategorised_series | default slice }}
+  {{- if where $posts "Params.episodeseries" "intersect" (slice .) }}
+  <a class="cat-jump-item" href="#cat-{{ . | anchorize }}">{{ partial "category_icon.html" . }}<span>{{ . }}</span></a>
+  {{- end }}
+{{- end }}
 </nav>
 
 <div class="cat-posts">
@@ -50,4 +55,16 @@
 
   {{ end }}
 {{ end }}
+{{- range site.Data.categories.uncategorised_series | default slice }}
+  {{- $seriesPosts := where $posts "Params.episodeseries" "intersect" (slice .) }}
+  {{- if $seriesPosts }}
+
+<h3 id="cat-{{ . | anchorize }}"><a href="/episodeseries/{{ . | urlize }}/"><strong>{{ . }}</strong></a></h3>
+<ul>
+{{ range $seriesPosts.ByDate }}
+<li><a href="{{ .RelPermalink }}">{{ .Title | htmlEscape }}</a></li>
+{{ end }}
+</ul>
+  {{- end }}
+{{- end }}
 </div>

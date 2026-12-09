@@ -17,19 +17,19 @@ tags: ["AI", "Claude", "Gemini", "ChatGPT", "Copilot", "軟體工程師"]
 
 最近常跟朋友、同事聊 AI，才發現大家講的「ChatGPT」、「Claude」、「Gemini」、「Copilot」，其實指的可能完全不是同一件事。
 
-有人講的是 Web Chat 網頁聊天介面（打開瀏覽器就能聊天的版本），有人講的是 IDE（直接整合在 VS Code、Cursor 等開發工具裡），有人講的是 CLI（在 Terminal 裡用指令操作）。
+有人講的是 Web Chat 網頁聊天介面 (打開瀏覽器就能聊天的版本)，有人講的是 IDE (直接整合在 VS Code、Cursor 等開發工具裡)，有人講的是 CLI (在 Terminal 裡用指令操作)。
 
 明明都叫 Claude、都叫 ChatGPT，使用體驗卻完全是不同世界。
 
 所以我後來除了聊模型本身，也會先確認對方是從哪個「入口」使用，不然常常都是在雞同鴨講🤣
 
-> 很多工程師說自己在用 Claude，其實指的是 CLI（Command Line Interface），也就是在 Terminal 用文字指令跟 AI 協作；另一群人則是在 IDE（Integrated Development Environment，整合式開發環境），例如 VS Code 或 Cursor 裡，直接讓 AI 幫忙寫程式、修改檔案。跟一般人說「我跟 Claude 聊天」，其實是不同的概念。
+> 很多工程師說自己在用 Claude，其實指的是 CLI (Command Line Interface)，也就是在 Terminal 用文字指令跟 AI 協作；另一群人則是在 IDE (Integrated Development Environment，整合式開發環境)，例如 VS Code 或 Cursor 裡，直接讓 AI 幫忙寫程式、修改檔案。跟一般人說「我跟 Claude 聊天」，其實是不同的概念。
 
 我後來發現，AI 其實可以拆成三個層次：
 
-1. 模型（Model）：AI 工具背後的大語言模型，例如 GPT-5.5、Claude Opus、Gemini 3.5，也就是 AI 的「大腦」。
-2. 入口（Interface）：跟 AI 互動的介面，例如 Web Chat、IDE、CLI，也就是你跟 AI 溝通的方式。
-3. 產品（Product）：把 1 跟 2 結合起來，包裝成大家使用的服務，也算是 AI 工作的統稱，例如 Codex、Claude Code、GitHub Copilot、Cursor。
+1. 模型 (Model)：AI 工具背後的大語言模型，例如 GPT-5.5、Claude Opus、Gemini 3.5，也就是 AI 的「大腦」。
+2. 入口 (Interface)：跟 AI 互動的介面，例如 Web Chat、IDE、CLI，也就是你跟 AI 溝通的方式。
+3. 產品 (Product)：把 1 跟 2 結合起來，包裝成大家使用的服務，也算是 AI 工作的統稱，例如 Codex、Claude Code、GitHub Copilot、Cursor。
 
 很多人會把這三層混在一起，所以討論 AI 時，常常其實是在講不同東西。
 
@@ -107,7 +107,7 @@ Microsoft Copilot Web chat 的回答也是常常差強人意
 
 這時候 AI 不再只是聊天，而是：
 
-* 程式碼編輯: code generation, code refactoring, debug, test generation
+* 程式碼編輯：code generation, code refactoring, debug, test generation
 * 畫各式流程圖、data flow charts、wireframes
 * 專案架構與設計
 
@@ -147,7 +147,7 @@ Microsoft Copilot Web chat 的回答也是常常差強人意
 
 這個階段跟 IDE 最大差別是「Agent 感」開始出現了。
 
-AI 的效能開始成倍數成長，使用起來已經不像是我在跟一位工程師一起工作，而是我一個人就在指揮一群 AI 大軍(軟體工程師、測試工程師、UX/UI 設計師、Business Analyst 等等)，跟我一起衝鋒陷陣，我負責指揮，他們負責完成。
+AI 的效能開始成倍數成長，使用起來已經不像是我在跟一位工程師一起工作，而是我一個人就在指揮一群 AI 大軍 (軟體工程師、測試工程師、UX/UI 設計師、Business Analyst 等等)，跟我一起衝鋒陷陣，我負責指揮，他們負責完成。
 
 很多時候，比較簡單的任務，AI agents 甚至可以直接跑完整段流程 (end to end workflow)，完全不需要我給過多指示。
 
@@ -198,7 +198,7 @@ AI 的效能開始成倍數成長，使用起來已經不像是我在跟一位�
 
 大語言模型會持續進步，AI 模型排行榜也會持續變動。今天第一名的模型，明天可能就被另一個模型超越。
 
-但使用者真正留下來的，通常不是某個 benchmark（基準測試）上的分數，而是一套能穩定產生價值的工作流程。
+但使用者真正留下來的，通常不是某個 benchmark (基準測試) 上的分數，而是一套能穩定產生價值的工作流程。
 
 所以與其問「哪個 AI 最強」，也許更值得問的是：「哪個 AI 模型＋AI 介面最適合我的工作方式？」
 

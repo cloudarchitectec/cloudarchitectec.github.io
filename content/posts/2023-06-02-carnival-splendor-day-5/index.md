@@ -8,7 +8,7 @@ slug: "2023-06-02-carnival-splendor-day-5"
 cover:
   image: "images/medium-1*_py8lpX0RHKA53ZMEMP2bw.jpg"
   alt: "郵輪房務創意毛巾兔子"
-  caption: "今天的毛巾動物是什麼呢? (下文有答案)"
+  caption: "今天的毛巾動物是什麼呢？(下文有答案)"
 images: ['images/medium-1*_py8lpX0RHKA53ZMEMP2bw.jpg', 'images/medium-1*--9Pw_aiyqSGzhUf2ZieUQ.jpg', 'images/medium-1*QIggv6ObbyFwbpMKfAXchA.jpg', 'images/medium-1*7PgD26vI-d-yONvrGR-qEw.jpg', 'images/medium-1*KbwckbPHton3dvodP2-OQg.jpg', 'images/medium-1*pFEUKRkQrGBUcK7CPCSwxA.jpg', 'images/medium-1*PL5k02W0pByIHUcKRJ7ffw.jpg', 'images/medium-1*mW5U1eIHTAk5xFCjC0CE-g.jpg', 'images/medium-1*sj7OZg5di7AAyxWxN0KN1Q.jpg', 'images/medium-1*Kl99scnbT80o6Vyh5HnuGg.jpg']
 categories: ["旅行紀錄"]
 tags: ["新喀里多尼亞", "郵輪"]
@@ -31,7 +31,7 @@ episodeseries: ["Carnival Splendor 郵輪"]
 本文澳幣換算台幣的金額以「1 澳幣≈22 台幣」粗略換算，方便讀者參考；實際匯率會隨時間變動，請以換匯當時的匯率為準。
 {{< /exchange-note >}}
 
-這次我們一樣是上了島再訂 tour，我們訂的是三小時的 swimming tour $30（約 660 台幣） (說是 tour，但就是開車半小時載你到另一個海邊，然後把你放在那游泳，兩個小時後再回來接你)。跟我們同行的泰國情侶 Nan & Pattie 說，同樣的行程在郵輪上訂的話要 $150（約 3,300 台幣）!!!
+這次我們一樣是上了島再訂 tour，我們訂的是三小時的 swimming tour $30 (約 660 台幣) (說是 tour，但就是開車半小時載你到另一個海邊，然後把你放在那游泳，兩個小時後再回來接你)。跟我們同行的泰國情侶 Nan & Pattie 說，同樣的行程在郵輪上訂的話要 $150 (約 3,300 台幣)！！！
 
 ![Lifou島當地旅遊行程告示](images/medium-1*7PgD26vI-d-yONvrGR-qEw.jpg "Tour 告示牌")
 
@@ -41,7 +41,7 @@ episodeseries: ["Carnival Splendor 郵輪"]
 
 Ashley 在這裡買了一個雞肉咖哩便當，立刻成為野狗包圍的對象XDD
 
-![Lifou島野狗覬覦食物](images/medium-1*pFEUKRkQrGBUcK7CPCSwxA.jpg "野狗虎視眈眈!")
+![Lifou島野狗覬覦食物](images/medium-1*pFEUKRkQrGBUcK7CPCSwxA.jpg "野狗虎視眈眈！")
 
 ### Lifou vs Noumea
 
@@ -69,7 +69,7 @@ PS: 跟工作人員閒聊了一下，才知道原來我今天的毛巾動物是�
 
 ### 郵輪安全反思
 
-今天船非常 bumpy，聽說是因為附近有地震的關係。讓我突然覺得搭郵輪還是滿危險的!
+今天船非常 bumpy，聽說是因為附近有地震的關係。讓我突然覺得搭郵輪還是滿危險的！
 
 如果因為地震而引起海嘯，那郵輪上的人感覺也跑不掉。據說郵輪上載的油只夠在海上航行兩天，所以兩天後一定要停靠在港口補油。而且船上沒有信號，如果沒買網路的話，要是真的有事情發生，甚至不能傳最後的訊息給親朋好友XD
 

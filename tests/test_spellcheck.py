@@ -48,3 +48,22 @@ def test_exchange_rate_note_bold_survives_spellcheck_fix(tmp_path):
     content = post.read_text(encoding="utf-8")
     assert note in content
     assert "**house**" not in content
+
+
+def test_chinese_punctuation_is_full_width_without_touching_english():
+    fix = lambda s: spellcheck.apply_zh_punctuation(s, fix=True, changes=[])  # noqa: E731
+    assert fix("真的嗎? 好棒!!! 然後, 我說: 「好」") == "真的嗎？好棒！！！然後，我說：「好」"
+    assert fix("一起玩 Kahoot! 吧") == "一起玩 Kahoot! 吧"
+    assert fix("What did we (Mr. M & D) do well? Not bad, right?") == "What did we (Mr. M & D) do well? Not bad, right?"
+    assert fix("時間是 4:45，網址 https://x.com") == "時間是 4:45，網址 https://x.com"
+    assert fix("好吃~ OK~ 換你了，0.5~1 小時😆~") == "好吃～OK～換你了，0.5～1 小時😆～"
+    assert fix("(EC~ Good luck)") == "(EC~ Good luck)"
+
+
+def test_parentheses_are_half_width_and_spaced_outside_except_next_to_chinese_punctuation():
+    style = spellcheck.style_parentheses
+    assert style("就讀 Bootcamp（六個月）了") == "就讀 Bootcamp (六個月) 了"
+    assert style("我的位子（嗚嗚～）。") == "我的位子 (嗚嗚～)。"
+    assert style("「加油！（You are so close!）」") == "「加油！(You are so close!)」"
+    assert style("看了😂(笑)XD") == "看了😂(笑)XD"
+    assert style("工程師( SDE )的") == "工程師 (SDE) 的"
